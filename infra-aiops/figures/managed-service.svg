@@ -1,0 +1,111 @@
+<svg width="469pt" height="507pt"
+ viewBox="0.00 0.00 468.50 507.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 489)">
+<title>三菱汽车托管事件改进循环</title>
+<polygon fill="white" stroke="transparent" points="-18,18 -18,-489 450.5,-489 450.5,18 -18,18"/>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#587181" d="M335.5,-434.92C335.5,-427.81 335.5,-419.42 335.5,-411.66"/>
+<polygon fill="#587181" stroke="#587181" points="337.95,-411.19 335.5,-404.19 333.05,-411.19 337.95,-411.19"/>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#587181" d="M318.68,-367.92C310.96,-360.07 301.69,-350.66 293.42,-342.26"/>
+<polygon fill="#587181" stroke="#587181" points="295.08,-340.46 288.43,-337.19 291.59,-343.9 295.08,-340.46"/>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#587181" d="M264.93,-300.92C262.14,-293.66 258.84,-285.07 255.8,-277.18"/>
+<polygon fill="#587181" stroke="#587181" points="257.91,-275.84 253.11,-270.19 253.34,-277.6 257.91,-275.84"/>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#587181" d="M237.65,-233.75C233.56,-225.78 228.57,-216.06 223.83,-206.83"/>
+<polygon fill="#587181" stroke="#587181" points="225.98,-205.65 220.61,-200.54 221.62,-207.89 225.98,-205.65"/>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#587181" d="M174.53,-151.27C154.05,-137.77 127.84,-120.5 107.54,-107.11"/>
+<polygon fill="#587181" stroke="#587181" points="108.63,-104.9 101.44,-103.09 105.93,-108.99 108.63,-104.9"/>
+<text text-anchor="middle" x="153" y="-121.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">适用</text>
+</g>
+<!-- E&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#587181" d="M224.85,-147.84C233.28,-135.61 243.34,-121.03 251.57,-109.09"/>
+<polygon fill="#587181" stroke="#587181" points="253.74,-110.27 255.69,-103.12 249.7,-107.49 253.74,-110.27"/>
+<text text-anchor="middle" x="262.5" y="-121.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">不适用</text>
+</g>
+<!-- F&#45;&gt;H -->
+<g id="edge7" class="edge">
+<title>F&#45;&gt;H</title>
+<path fill="none" stroke="#587181" d="M125.95,-66.92C151.86,-58.15 183.54,-47.42 210.35,-38.35"/>
+<polygon fill="#587181" stroke="#587181" points="211.21,-40.64 217.06,-36.08 209.64,-36 211.21,-40.64"/>
+</g>
+<!-- G&#45;&gt;H -->
+<g id="edge8" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#587181" d="M267.5,-66.92C267.5,-59.81 267.5,-51.42 267.5,-43.66"/>
+<polygon fill="#587181" stroke="#587181" points="269.95,-43.19 267.5,-36.19 265.05,-43.19 269.95,-43.19"/>
+</g>
+<!-- H&#45;&gt;B -->
+<g id="edge9" class="edge">
+<title>H&#45;&gt;B</title>
+<path fill="none" stroke="#587181" d="M357.09,-35.82C379.11,-45.4 396.5,-60.43 396.5,-84 396.5,-320 396.5,-320 396.5,-320 396.5,-337.6 384.46,-352.4 371.07,-363.4"/>
+<polygon fill="#587181" stroke="#587181" points="369.32,-361.66 365.29,-367.88 372.32,-365.53 369.32,-361.66"/>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M399,-471C399,-471 272,-471 272,-471 266,-471 260,-465 260,-459 260,-459 260,-447 260,-447 260,-441 266,-435 272,-435 272,-435 399,-435 399,-435 405,-435 411,-441 411,-447 411,-447 411,-459 411,-459 411,-465 405,-471 399,-471"/>
+<text text-anchor="middle" x="335.5" y="-449.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">当月工单与资产遥测</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M420.5,-404C420.5,-404 250.5,-404 250.5,-404 244.5,-404 238.5,-398 238.5,-392 238.5,-392 238.5,-380 238.5,-380 238.5,-374 244.5,-368 250.5,-368 250.5,-368 420.5,-368 420.5,-368 426.5,-368 432.5,-374 432.5,-380 432.5,-380 432.5,-392 432.5,-392 432.5,-398 426.5,-404 420.5,-404"/>
+<text text-anchor="middle" x="335.5" y="-382.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">找重复事件和可自动化步骤</text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M342,-337C342,-337 201,-337 201,-337 195,-337 189,-331 189,-325 189,-325 189,-313 189,-313 189,-307 195,-301 201,-301 201,-301 342,-301 342,-301 348,-301 354,-307 354,-313 354,-313 354,-325 354,-325 354,-331 348,-337 342,-337"/>
+<text text-anchor="middle" x="271.5" y="-315.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">专门团队维护处置剧本</text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M281.5,-270C281.5,-270 211.5,-270 211.5,-270 205.5,-270 199.5,-264 199.5,-258 199.5,-258 199.5,-246 199.5,-246 199.5,-240 205.5,-234 211.5,-234 211.5,-234 281.5,-234 281.5,-234 287.5,-234 293.5,-240 293.5,-246 293.5,-246 293.5,-258 293.5,-258 293.5,-264 287.5,-270 281.5,-270"/>
+<text text-anchor="middle" x="246.5" y="-248.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">新事件到达</text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<polygon fill="#fff3d8" stroke="#a67731" stroke-width="1.25" points="207.5,-203 56.5,-174 207.5,-145 358.5,-174 207.5,-203"/>
+<text text-anchor="middle" x="207.5" y="-170.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">是否适用已有剧本？</text>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M139,-103C139,-103 12,-103 12,-103 6,-103 0,-97 0,-91 0,-91 0,-79 0,-79 0,-73 6,-67 12,-67 12,-67 139,-67 139,-67 145,-67 151,-73 151,-79 151,-79 151,-91 151,-91 151,-97 145,-103 139,-103"/>
+<text text-anchor="middle" x="75.5" y="-81.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">执行并记录恢复结果</text>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M346.5,-103C346.5,-103 188.5,-103 188.5,-103 182.5,-103 176.5,-97 176.5,-91 176.5,-91 176.5,-79 176.5,-79 176.5,-73 182.5,-67 188.5,-67 188.5,-67 346.5,-67 346.5,-67 352.5,-67 358.5,-73 358.5,-79 358.5,-79 358.5,-91 358.5,-91 358.5,-97 352.5,-103 346.5,-103"/>
+<text text-anchor="middle" x="267.5" y="-81.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">ChatOps 召集对应工程师</text>
+</g>
+<!-- H -->
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M345,-36C345,-36 190,-36 190,-36 184,-36 178,-30 178,-24 178,-24 178,-12 178,-12 178,-6 184,0 190,0 190,0 345,0 345,0 351,0 357,-6 357,-12 357,-12 357,-24 357,-24 357,-30 351,-36 345,-36"/>
+<text text-anchor="middle" x="267.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">按月核对事件与恢复数据</text>
+</g>
+</g>
+</svg>

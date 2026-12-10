@@ -1,0 +1,82 @@
+<svg width="299pt" height="284pt"
+ viewBox="0.00 0.00 299.00 284.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 266)">
+<title>一次授权怎样产生下一次请求</title>
+<polygon fill="white" stroke="transparent" points="-18,18 -18,-266 281,-266 281,18 -18,18"/>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#587181" d="M47,-211.92C47,-204.81 47,-196.42 47,-188.66"/>
+<polygon fill="#587181" stroke="#587181" points="49.45,-188.19 47,-181.19 44.55,-188.19 49.45,-188.19"/>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#587181" d="M23.49,-144.69C15.25,-136.52 9.49,-126.67 16,-118 30.5,-98.68 55.99,-90.49 78.79,-87.22"/>
+<polygon fill="#587181" stroke="#587181" points="79.12,-89.65 85.76,-86.35 78.52,-84.78 79.12,-89.65"/>
+<text text-anchor="middle" x="55.5" y="-121.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">申请或续申额度</text>
+</g>
+<!-- C&#45;&gt;B -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;B</title>
+<path fill="none" stroke="#587181" d="M117.01,-103.1C111.9,-111.8 104.95,-122.16 97,-130 93.08,-133.87 88.62,-137.52 84.01,-140.87"/>
+<polygon fill="#587181" stroke="#587181" points="82.48,-138.94 78.13,-144.95 85.28,-142.97 82.48,-138.94"/>
+<text text-anchor="middle" x="130" y="-121.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">返回额度</text>
+</g>
+<!-- C&#45;&gt;F -->
+<g id="edge6" class="edge">
+<title>C&#45;&gt;F</title>
+<path fill="none" stroke="#587181" d="M126,-66.92C126,-59.81 126,-51.42 126,-43.66"/>
+<polygon fill="#587181" stroke="#587181" points="128.45,-43.19 126,-36.19 123.55,-43.19 128.45,-43.19"/>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#587181" d="M202,-211.92C202,-204.81 202,-196.42 202,-188.66"/>
+<polygon fill="#587181" stroke="#587181" points="204.45,-188.19 202,-181.19 199.55,-188.19 204.45,-188.19"/>
+</g>
+<!-- E&#45;&gt;C -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;C</title>
+<path fill="none" stroke="#587181" d="M192.92,-144.99C187.79,-136.32 180.83,-125.95 173,-118 169.38,-114.33 165.28,-110.82 161.05,-107.56"/>
+<polygon fill="#587181" stroke="#587181" points="162.32,-105.45 155.22,-103.29 159.42,-109.4 162.32,-105.45"/>
+<text text-anchor="middle" x="205" y="-121.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">额度策略</text>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M75,-248C75,-248 19,-248 19,-248 13,-248 7,-242 7,-236 7,-236 7,-224 7,-224 7,-218 13,-212 19,-212 19,-212 75,-212 75,-212 81,-212 87,-218 87,-224 87,-224 87,-236 87,-236 87,-242 81,-248 75,-248"/>
+<text text-anchor="middle" x="47" y="-226.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">用网会话</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M82,-181C82,-181 12,-181 12,-181 6,-181 0,-175 0,-169 0,-169 0,-157 0,-157 0,-151 6,-145 12,-145 12,-145 82,-145 82,-145 88,-145 94,-151 94,-157 94,-157 94,-169 94,-169 94,-175 88,-181 82,-181"/>
+<text text-anchor="middle" x="47" y="-159.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">网络侧计量</text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M154,-103C154,-103 98,-103 98,-103 92,-103 86,-97 86,-91 86,-91 86,-79 86,-79 86,-73 92,-67 98,-67 98,-67 154,-67 154,-67 160,-67 166,-73 166,-79 166,-79 166,-91 166,-91 166,-97 160,-103 154,-103"/>
+<text text-anchor="middle" x="126" y="-81.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">在线计费</text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M251,-248C251,-248 153,-248 153,-248 147,-248 141,-242 141,-236 141,-236 141,-224 141,-224 141,-218 147,-212 153,-212 153,-212 251,-212 251,-212 257,-212 263,-218 263,-224 263,-224 263,-236 263,-236 263,-242 257,-248 251,-248"/>
+<text text-anchor="middle" x="202" y="-226.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">历史用量和标签</text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M244,-181C244,-181 160,-181 160,-181 154,-181 148,-175 148,-169 148,-169 148,-157 148,-157 148,-151 154,-145 160,-145 160,-145 244,-145 244,-145 250,-145 256,-151 256,-157 256,-157 256,-169 256,-169 256,-175 250,-181 244,-181"/>
+<text text-anchor="middle" x="202" y="-159.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">试点额度模型</text>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#ddf2e8" stroke="#3f7f6f" stroke-width="1.25" d="M168,-36C168,-36 84,-36 84,-36 78,-36 72,-30 72,-24 72,-24 72,-12 72,-12 72,-6 78,0 84,0 84,0 168,0 168,0 174,0 180,-6 180,-12 180,-12 180,-24 180,-24 180,-30 174,-36 168,-36"/>
+<text text-anchor="middle" x="126" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">计费处理记录</text>
+</g>
+</g>
+</svg>

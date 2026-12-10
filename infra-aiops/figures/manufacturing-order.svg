@@ -1,0 +1,94 @@
+<svg width="299pt" height="362pt"
+ viewBox="0.00 0.00 298.50 362.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 344)">
+<title>为什么备用功能没有接住订购业务</title>
+<polygon fill="white" stroke="transparent" points="-18,18 -18,-344 280.5,-344 280.5,18 -18,18"/>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#587181" d="M54.82,-222.75C55.89,-212.55 57.27,-199.47 58.45,-188.24"/>
+<polygon fill="#587181" stroke="#587181" points="60.9,-188.4 59.19,-181.18 56.02,-187.88 60.9,-188.4"/>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#587181" d="M75.07,-144.75C83.79,-134.07 95.09,-120.22 104.52,-108.65"/>
+<polygon fill="#587181" stroke="#587181" points="106.46,-110.15 108.99,-103.18 102.66,-107.05 106.46,-110.15"/>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#587181" d="M123,-66.92C123,-59.81 123,-51.42 123,-43.66"/>
+<polygon fill="#587181" stroke="#587181" points="125.45,-43.19 123,-36.19 120.55,-43.19 125.45,-43.19"/>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge4" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#587181" d="M187,-289.92C187,-282.81 187,-274.42 187,-266.66"/>
+<polygon fill="#587181" stroke="#587181" points="189.45,-266.19 187,-259.19 184.55,-266.19 189.45,-266.19"/>
+</g>
+<!-- F&#45;&gt;B -->
+<g id="edge5" class="edge">
+<title>F&#45;&gt;B</title>
+<path fill="none" stroke="#587181" d="M158.72,-222.94C140.13,-211.73 115.67,-196.97 95.87,-185.03"/>
+<polygon fill="#587181" stroke="#587181" points="96.88,-182.78 89.62,-181.26 94.35,-186.98 96.88,-182.78"/>
+<text text-anchor="middle" x="142.5" y="-199.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">中断</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#587181" d="M187,-222.75C187,-212.55 187,-199.47 187,-188.24"/>
+<polygon fill="#587181" stroke="#587181" points="189.45,-188.18 187,-181.18 184.55,-188.18 189.45,-188.18"/>
+<text text-anchor="middle" x="210" y="-199.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">同时影响</text>
+</g>
+<!-- G&#45;&gt;C -->
+<g id="edge7" class="edge">
+<title>G&#45;&gt;C</title>
+<path fill="none" stroke="#977240" stroke-dasharray="5,2" d="M172.48,-144.75C163.48,-134.07 151.81,-120.22 142.07,-108.65"/>
+<polygon fill="#977240" stroke="#977240" points="143.85,-106.95 137.47,-103.18 140.1,-110.11 143.85,-106.95"/>
+<text text-anchor="middle" x="192" y="-121.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#73562e">此次未能接管</text>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M81,-259C81,-259 25,-259 25,-259 19,-259 13,-253 13,-247 13,-247 13,-235 13,-235 13,-229 19,-223 25,-223 25,-223 81,-223 81,-223 87,-223 93,-229 93,-235 93,-235 93,-247 93,-247 93,-253 87,-259 81,-259"/>
+<text text-anchor="middle" x="53" y="-237.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">零件需求</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M110,-181C110,-181 12,-181 12,-181 6,-181 0,-175 0,-169 0,-169 0,-157 0,-157 0,-151 6,-145 12,-145 12,-145 110,-145 110,-145 116,-145 122,-151 122,-157 122,-157 122,-169 122,-169 122,-175 116,-181 110,-181"/>
+<text text-anchor="middle" x="61" y="-159.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">订单处理服务器</text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M165,-103C165,-103 81,-103 81,-103 75,-103 69,-97 69,-91 69,-91 69,-79 69,-79 69,-73 75,-67 81,-67 81,-67 165,-67 165,-67 171,-67 177,-73 177,-79 177,-79 177,-91 177,-91 177,-97 171,-103 165,-103"/>
+<text text-anchor="middle" x="123" y="-81.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">处理零件订单</text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#ddf2e8" stroke="#3f7f6f" stroke-width="1.25" d="M172,-36C172,-36 74,-36 74,-36 68,-36 62,-30 62,-24 62,-24 62,-12 62,-12 62,-6 68,0 74,0 74,0 172,0 172,0 178,0 184,-6 184,-12 184,-12 184,-24 184,-24 184,-30 178,-36 172,-36"/>
+<text text-anchor="middle" x="123" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">供料与产线运行</text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M250.5,-326C250.5,-326 123.5,-326 123.5,-326 117.5,-326 111.5,-320 111.5,-314 111.5,-314 111.5,-302 111.5,-302 111.5,-296 117.5,-290 123.5,-290 123.5,-290 250.5,-290 250.5,-290 256.5,-290 262.5,-296 262.5,-302 262.5,-302 262.5,-314 262.5,-314 262.5,-320 256.5,-326 250.5,-326"/>
+<text text-anchor="middle" x="187" y="-304.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">维护时磁盘空间不足</text>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M243.5,-259C243.5,-259 130.5,-259 130.5,-259 124.5,-259 118.5,-253 118.5,-247 118.5,-247 118.5,-235 118.5,-235 118.5,-229 124.5,-223 130.5,-223 130.5,-223 243.5,-223 243.5,-223 249.5,-223 255.5,-229 255.5,-235 255.5,-235 255.5,-247 255.5,-247 255.5,-253 249.5,-259 243.5,-259"/>
+<text text-anchor="middle" x="187" y="-237.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">共用系统发生故障</text>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M215,-181C215,-181 159,-181 159,-181 153,-181 147,-175 147,-169 147,-169 147,-157 147,-157 147,-151 153,-145 159,-145 159,-145 215,-145 215,-145 221,-145 227,-151 227,-157 227,-157 227,-169 227,-169 227,-175 221,-181 215,-181"/>
+<text text-anchor="middle" x="187" y="-159.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">备用功能</text>
+</g>
+</g>
+</svg>

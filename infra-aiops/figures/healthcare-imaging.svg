@@ -1,0 +1,78 @@
+<svg width="253pt" height="373pt"
+ viewBox="0.00 0.00 253.00 373.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 355)">
+<title>影像传输、归档承诺和临床回读</title>
+<polygon fill="white" stroke="transparent" points="-18,18 -18,-355 235,-355 235,18 -18,18"/>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#587181" d="M95,-300.92C95,-293.81 95,-285.42 95,-277.66"/>
+<polygon fill="#587181" stroke="#587181" points="97.45,-277.19 95,-270.19 92.55,-277.19 97.45,-277.19"/>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#587181" d="M58.16,-233.76C52.87,-229.68 48.17,-224.79 45,-219 40.44,-210.67 43.95,-203.16 50.81,-196.8"/>
+<polygon fill="#587181" stroke="#587181" points="52.69,-198.44 56.64,-192.17 49.64,-194.61 52.69,-198.44"/>
+<text text-anchor="middle" x="79" y="-210.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">发送检查图像</text>
+</g>
+<!-- C&#45;&gt;B -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;B</title>
+<path fill="none" stroke="#587181" d="M109.07,-192.11C113.96,-200.07 117.64,-209.8 115,-219 114.17,-221.9 112.98,-224.8 111.61,-227.6"/>
+<polygon fill="#587181" stroke="#587181" points="109.36,-226.59 108.11,-233.9 113.65,-228.97 109.36,-226.59"/>
+<text text-anchor="middle" x="166" y="-210.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">承担保存责任的回执</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge6" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#587181" d="M54,-155.95C48.4,-151.88 43.41,-146.94 40,-141 36.6,-135.09 36.37,-128.04 37.53,-121.32"/>
+<polygon fill="#587181" stroke="#587181" points="39.98,-121.63 39.25,-114.25 35.22,-120.47 39.98,-121.63"/>
+<text text-anchor="middle" x="85.5" y="-132.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">读取新片或历史片</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#587181" d="M56.68,-77.9C61.59,-69.59 67.81,-59.57 74,-51 76.23,-47.91 78.69,-44.74 81.18,-41.65"/>
+<polygon fill="#587181" stroke="#587181" points="83.09,-43.18 85.66,-36.22 79.31,-40.06 83.09,-43.18"/>
+<text text-anchor="middle" x="102.5" y="-54.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">按检查查询</text>
+</g>
+<!-- E&#45;&gt;C -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;C</title>
+<path fill="none" stroke="#587181" d="M122.82,-36.03C126.97,-40.42 130.71,-45.48 133,-51 148.31,-87.96 149.87,-104.73 133,-141 131.36,-144.52 129.13,-147.79 126.55,-150.79"/>
+<polygon fill="#587181" stroke="#587181" points="124.72,-149.16 121.61,-155.9 128.24,-152.57 124.72,-149.16"/>
+<text text-anchor="middle" x="179" y="-93.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">定位检查对象</text>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M156,-337C156,-337 34,-337 34,-337 28,-337 22,-331 22,-325 22,-325 22,-313 22,-313 22,-307 28,-301 34,-301 34,-301 156,-301 156,-301 162,-301 168,-307 168,-313 168,-313 168,-325 168,-325 168,-331 162,-337 156,-337"/>
+<text text-anchor="middle" x="95" y="-315.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">RIS 排程与工作列表</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M123,-270C123,-270 67,-270 67,-270 61,-270 55,-264 55,-258 55,-258 55,-246 55,-246 55,-240 61,-234 67,-234 67,-234 123,-234 123,-234 129,-234 135,-240 135,-246 135,-246 135,-258 135,-258 135,-264 129,-270 123,-270"/>
+<text text-anchor="middle" x="95" y="-248.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">影像设备</text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M141,-192C141,-192 49,-192 49,-192 43,-192 37,-186 37,-180 37,-180 37,-168 37,-168 37,-162 43,-156 49,-156 49,-156 141,-156 141,-156 147,-156 153,-162 153,-168 153,-168 153,-180 153,-180 153,-186 147,-192 141,-192"/>
+<text text-anchor="middle" x="95" y="-170.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">PACS 影像归档</text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M82,-114C82,-114 12,-114 12,-114 6,-114 0,-108 0,-102 0,-102 0,-90 0,-90 0,-84 6,-78 12,-78 12,-78 82,-78 82,-78 88,-78 94,-84 94,-90 94,-90 94,-102 94,-102 94,-108 88,-114 82,-114"/>
+<text text-anchor="middle" x="47" y="-92.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">临床查看器</text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M147,-36C147,-36 55,-36 55,-36 49,-36 43,-30 43,-24 43,-24 43,-12 43,-12 43,-6 49,0 55,0 55,0 147,0 147,0 153,0 159,-6 159,-12 159,-12 159,-24 159,-24 159,-30 153,-36 147,-36"/>
+<text text-anchor="middle" x="101" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">PACS 查询索引</text>
+</g>
+</g>
+</svg>

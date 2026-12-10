@@ -1,0 +1,87 @@
+<svg width="391pt" height="295pt"
+ viewBox="0.00 0.00 391.00 295.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 277)">
+<title>Rogers 的共同核心网与管理通道</title>
+<polygon fill="white" stroke="transparent" points="-18,18 -18,-277 373,-277 373,18 -18,18"/>
+<!-- A&#45;&gt;C -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#587181" d="M103.06,-155.94C118.36,-144.87 138.42,-130.36 154.8,-118.5"/>
+<polygon fill="#587181" stroke="#587181" points="156.42,-120.35 160.65,-114.26 153.54,-116.38 156.42,-120.35"/>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#587181" d="M162.94,-77.75C149.22,-66.77 131.32,-52.46 116.63,-40.71"/>
+<polygon fill="#587181" stroke="#587181" points="117.97,-38.64 110.97,-36.18 114.91,-42.46 117.97,-38.64"/>
+</g>
+<!-- C&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>C&#45;&gt;G</title>
+<path fill="none" stroke="#977240" stroke-dasharray="5,2" d="M206.06,-77.75C219.78,-66.77 237.68,-52.46 252.37,-40.71"/>
+<polygon fill="#977240" stroke="#977240" points="254.09,-42.46 258.03,-36.18 251.03,-38.64 254.09,-42.46"/>
+<text text-anchor="middle" x="271.5" y="-54.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#73562e">故障时被阻断</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#587181" d="M184.5,-155.75C184.5,-145.55 184.5,-132.47 184.5,-121.24"/>
+<polygon fill="#587181" stroke="#587181" points="186.95,-121.18 184.5,-114.18 182.05,-121.18 186.95,-121.18"/>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge4" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#587181" d="M289.5,-222.92C289.5,-215.81 289.5,-207.42 289.5,-199.66"/>
+<polygon fill="#587181" stroke="#587181" points="291.95,-199.19 289.5,-192.19 287.05,-199.19 291.95,-199.19"/>
+</g>
+<!-- F&#45;&gt;C -->
+<g id="edge5" class="edge">
+<title>F&#45;&gt;C</title>
+<path fill="none" stroke="#587181" d="M265.94,-155.94C250.64,-144.87 230.58,-130.36 214.2,-118.5"/>
+<polygon fill="#587181" stroke="#587181" points="215.46,-116.38 208.35,-114.26 212.58,-120.35 215.46,-116.38"/>
+<text text-anchor="middle" x="271" y="-132.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">事故时依赖</text>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M107.5,-192C107.5,-192 51.5,-192 51.5,-192 45.5,-192 39.5,-186 39.5,-180 39.5,-180 39.5,-168 39.5,-168 39.5,-162 45.5,-156 51.5,-156 51.5,-156 107.5,-156 107.5,-156 113.5,-156 119.5,-162 119.5,-168 119.5,-168 119.5,-180 119.5,-180 119.5,-186 113.5,-192 107.5,-192"/>
+<text text-anchor="middle" x="79.5" y="-170.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">无线用户</text>
+</g>
+<!-- C -->
+<g id="node2" class="node">
+<title>C</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M229,-114C229,-114 140,-114 140,-114 134,-114 128,-108 128,-102 128,-102 128,-90 128,-90 128,-84 134,-78 140,-78 140,-78 229,-78 229,-78 235,-78 241,-84 241,-90 241,-90 241,-102 241,-102 241,-108 235,-114 229,-114"/>
+<text text-anchor="middle" x="184.5" y="-92.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">公共 IP 核心网</text>
+</g>
+<!-- B -->
+<g id="node3" class="node">
+<title>B</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M212.5,-192C212.5,-192 156.5,-192 156.5,-192 150.5,-192 144.5,-186 144.5,-180 144.5,-180 144.5,-168 144.5,-168 144.5,-162 150.5,-156 156.5,-156 156.5,-156 212.5,-156 212.5,-156 218.5,-156 224.5,-162 224.5,-168 224.5,-168 224.5,-180 224.5,-180 224.5,-186 218.5,-192 212.5,-192"/>
+<text text-anchor="middle" x="184.5" y="-170.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">固网用户</text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#ddf2e8" stroke="#3f7f6f" stroke-width="1.25" d="M167,-36C167,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 167,0 167,0 173,0 179,-6 179,-12 179,-12 179,-24 179,-24 179,-30 173,-36 167,-36"/>
+<text text-anchor="middle" x="89.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">互联网及其他业务目的端</text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M331.5,-259C331.5,-259 247.5,-259 247.5,-259 241.5,-259 235.5,-253 235.5,-247 235.5,-247 235.5,-235 235.5,-235 235.5,-229 241.5,-223 247.5,-223 247.5,-223 331.5,-223 331.5,-223 337.5,-223 343.5,-229 343.5,-235 343.5,-235 343.5,-247 343.5,-247 343.5,-253 337.5,-259 331.5,-259"/>
+<text text-anchor="middle" x="289.5" y="-237.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">远程运维人员</text>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M317.5,-192C317.5,-192 261.5,-192 261.5,-192 255.5,-192 249.5,-186 249.5,-180 249.5,-180 249.5,-168 249.5,-168 249.5,-162 255.5,-156 261.5,-156 261.5,-156 317.5,-156 317.5,-156 323.5,-156 329.5,-162 329.5,-168 329.5,-168 329.5,-180 329.5,-180 329.5,-186 323.5,-192 317.5,-192"/>
+<text text-anchor="middle" x="289.5" y="-170.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">管理通道</text>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#ddf2e8" stroke="#3f7f6f" stroke-width="1.25" d="M343,-36C343,-36 216,-36 216,-36 210,-36 204,-30 204,-24 204,-24 204,-12 204,-12 204,-6 210,0 216,0 216,0 343,0 343,0 349,0 355,-6 355,-12 355,-12 355,-24 355,-24 355,-30 349,-36 343,-36"/>
+<text text-anchor="middle" x="279.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">远程设备观测与处置</text>
+</g>
+</g>
+</svg>
