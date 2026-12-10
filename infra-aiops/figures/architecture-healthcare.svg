@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1086" viewBox="0 0 1480 1086" role="img" aria-labelledby="title desc">
+<title id="title">山东省肿瘤医院｜PACS 存储架构</title>
+<desc id="desc">以影像采集、阅片报告、归档为范围　│　2025–2026 年改造，按院方及 CHIMA 披露复绘。公开来源　S14 CHIMA 图 2、4、5、6 及迁移章节 · S58 山东省肿瘤医院项目公告</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#386e91"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="0" y="0" width="1480" height="1086" rx="19" fill="#ffffff" stroke="#d4e1ea"/>
+<rect x="18" y="16" width="1444" height="100" rx="13" fill="#122940" stroke="none"/>
+<text x="42" y="46" fill="#a9d5ed" font-size="16" font-weight="600" text-anchor="start">医疗 / H1</text>
+<text x="42" y="80" fill="#ffffff" font-size="36" font-weight="700" text-anchor="start">山东省肿瘤医院｜PACS 存储架构</text>
+<text x="42" y="104" fill="#d6e6f3" font-size="16" font-weight="400" text-anchor="start">以影像采集、阅片报告、归档为范围　│　2025–2026 年改造，按院方及 CHIMA 披露复绘</text>
+<text x="29" y="148" fill="#415b70" font-size="17" font-weight="700" text-anchor="start">TOGAF 视图</text>
+<text x="187" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">设备上传</text>
+<text x="618" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">临床阅片与报告</text>
+<text x="1049" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">归档和回读</text>
+<rect x="24" y="164" width="137" height="98" rx="10" fill="#163d63" stroke="none"/>
+<text x="41" y="195" fill="white" font-size="23" font-weight="700" text-anchor="start">BA</text>
+<text x="41" y="223" fill="white" font-size="20" font-weight="700" text-anchor="start">业务架构</text>
+<text x="41" y="245" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM B</text>
+<rect x="177" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="192" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">影像检查</text>
+<text x="192" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">光子计数 CT 等设备产生影像</text>
+<text x="192" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">完成检查后需要及时上传</text>
+<path d="M 199 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">负责上传</text>
+<rect x="608" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="623" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">医技和临床阅片</text>
+<text x="623" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">工作站查看影像并签发报告</text>
+<text x="623" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">依赖实际调阅结果</text>
+<path d="M 630 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">负责影像服务</text>
+<rect x="1039" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="1054" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">历史影像保留</text>
+<text x="1054" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">归档历史检查，支撑后续调阅</text>
+<text x="1054" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">迁移后由真实阅片验证</text>
+<path d="M 1061 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="1074" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">负责归档</text>
+<rect x="24" y="296" width="137" height="98" rx="10" fill="#155651" stroke="none"/>
+<text x="41" y="327" fill="white" font-size="23" font-weight="700" text-anchor="start">AA</text>
+<text x="41" y="355" fill="white" font-size="20" font-weight="700" text-anchor="start">应用架构</text>
+<text x="41" y="377" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM C · IA</text>
+<rect x="177" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="192" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">影像设备至 PACS</text>
+<text x="192" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">影像设备上传影像</text>
+<text x="192" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">PACS 接收新增文件</text>
+<path d="M 199 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">形成新增影像</text>
+<rect x="608" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="623" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">PACS 与影像平台</text>
+<text x="623" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">向工作站提供影像调阅</text>
+<text x="623" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">PACS 数据库保留文件路径</text>
+<path d="M 630 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">保留引用路径</text>
+<rect x="1039" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="1054" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">自动归档与迁移工具</text>
+<text x="1054" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">迁移可错峰调度及限速</text>
+<text x="1054" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">院内 DNS 支持存储访问切换</text>
+<path d="M 1061 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="1074" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">记录校验结果</text>
+<rect x="24" y="428" width="137" height="98" rx="10" fill="#475687" stroke="none"/>
+<text x="41" y="459" fill="white" font-size="23" font-weight="700" text-anchor="start">DA</text>
+<text x="41" y="487" fill="white" font-size="20" font-weight="700" text-anchor="start">数据架构</text>
+<text x="41" y="509" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM C · IA</text>
+<rect x="177" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="192" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">新增活跃影像小文件</text>
+<text x="192" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">新设备投用后 PACS 增量</text>
+<text x="192" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">由约 10 TB/月到 30 TB/月</text>
+<path d="M 199 526 V 556" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="550" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">上传访问路径</text>
+<rect x="608" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="623" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">文件引用及活跃影像</text>
+<text x="623" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">PACS 数据库保留文件路径</text>
+<text x="623" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">在线影像经后端存储访问</text>
+<path d="M 630 526 V 556" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="550" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">读取活跃影像</text>
+<rect x="1039" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="1054" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">历史影像及迁移校验</text>
+<text x="1054" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">源目标文件数量、容量、校验和</text>
+<text x="1054" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">抽取 50 份不同时间段影像调阅</text>
+<path d="M 1061 526 V 556" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="1074" y="550" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">历史影像落点</text>
+<rect x="24" y="560" width="137" height="98" rx="10" fill="#774716" stroke="none"/>
+<text x="41" y="591" fill="white" font-size="23" font-weight="700" text-anchor="start">TA</text>
+<text x="41" y="619" fill="white" font-size="20" font-weight="700" text-anchor="start">技术架构</text>
+<text x="41" y="641" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM D</text>
+<rect x="177" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="192" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">业务网与独立存储网</text>
+<text x="192" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">虚拟机和物理服务器新增网卡</text>
+<text x="192" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">业务访问与后端存储访问分离</text>
+<rect x="608" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="623" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">全闪在线存储池</text>
+<text x="623" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">全 NVMe 存放活跃影像</text>
+<text x="623" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">支持上传、审片与报告</text>
+<rect x="1039" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="1054" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">混闪归档池</text>
+<text x="1054" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">长期保存历史影像及影像备份</text>
+<text x="1054" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">存储节点互联使用 RoCEv2</text>
+<rect x="24" y="680" width="1426" height="254" rx="12" fill="#f5f9fc" stroke="#d5e1eb"/>
+<text x="45" y="714" fill="#17334c" font-size="25" font-weight="700" text-anchor="start">部署视图：业务网、专用存储网与两级资源池</text>
+<text x="46" y="738" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">SMB 是文中披露的存储协议优化；RoCEv2 是存储节点互联。两个概念不放在同一条接口上。</text>
+<rect x="55" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="69" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">影像设备与临床工作站</text>
+<text x="69" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">院内业务网</text>
+<rect x="567" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="581" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">院内 PACS 服务器</text>
+<text x="581" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">应用与存储访问两侧分离</text>
+<rect x="1079" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="1093" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">全闪在线池</text>
+<text x="1093" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">新增及活跃影像</text>
+<rect x="567" y="857" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="581" y="883" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">独立存储网</text>
+<text x="581" y="907" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">服务器新增独立网卡</text>
+<rect x="1079" y="857" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="1093" y="883" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">混闪历史归档池</text>
+<text x="1093" y="907" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">长期保存历史影像</text>
+<path d="M 397 791.0 H 563" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="440.5" y="769.0" width="83.0" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="482.0" y="784.0" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">上传与调阅</text>
+<path d="M 738.0 822 V 853" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="783.6" y="828.5" width="68.8" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="818.0" y="843.5" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">存储访问</text>
+<path d="M 813.0 857 V 839.5 H 1250.0 V 826" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="997.1" y="819.5" width="68.8" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="1031.5" y="834.5" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">在线读写</text>
+<path d="M 909 888.0 H 1075" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="959.6" y="866.0" width="68.8" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="994.0" y="881.0" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">历史回读</text>
+<rect x="24" y="949" width="701" height="86" rx="10" fill="#eaf5f2" stroke="none"/>
+<text x="38" y="977" fill="#1e5b50" font-size="19" font-weight="700" text-anchor="start">改造前瓶颈</text>
+<text x="38" y="1000" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">上传、调阅与归档共用同一套存储，服务器会话汇聚到一个存储节点，且与业务共用物</text>
+<text x="38" y="1021" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">理链路。</text>
+<rect x="749" y="949" width="701" height="86" rx="10" fill="#eff2f9" stroke="none"/>
+<text x="763" y="977" fill="#39517a" font-size="19" font-weight="700" text-anchor="start">运维入口</text>
+<text x="763" y="1000" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">公开材料披露联合诊断、迁移监控、文件核对及人工调阅，未披露 AI 自动定界。</text>
+<text x="27" y="1066" fill="#415b70" font-size="15" font-weight="400" text-anchor="start">公开来源　S14 CHIMA 图 2、4、5、6 及迁移章节 · S58 山东省肿瘤医院项目公告</text>
+</g></svg>

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1086" viewBox="0 0 1480 1086" role="img" aria-labelledby="title desc">
+<title id="title">欧洲央行 TARGET 结算体系架构</title>
+<desc id="desc">用 T2、T2S 两条业务线和共享组件还原故障影响面　│　公开接口与 2025 年事故复盘。公开来源　S03 T2S 功能规范 · S04 TARGET 事故复盘 §3–4 · S05 年报 · S56 欧元体系共用组件</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#386e91"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="0" y="0" width="1480" height="1086" rx="19" fill="#ffffff" stroke="#d4e1ea"/>
+<rect x="18" y="16" width="1444" height="100" rx="13" fill="#122940" stroke="none"/>
+<text x="42" y="46" fill="#a9d5ed" font-size="16" font-weight="600" text-anchor="start">金融 / F2</text>
+<text x="42" y="80" fill="#ffffff" font-size="36" font-weight="700" text-anchor="start">欧洲央行 TARGET 结算体系架构</text>
+<text x="42" y="104" fill="#d6e6f3" font-size="16" font-weight="400" text-anchor="start">用 T2、T2S 两条业务线和共享组件还原故障影响面　│　公开接口与 2025 年事故复盘</text>
+<text x="29" y="148" fill="#415b70" font-size="17" font-weight="700" text-anchor="start">TOGAF 视图</text>
+<text x="187" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">T2　大额支付</text>
+<text x="618" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">T2S　证券交收</text>
+<text x="1049" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">欧元体系共享能力</text>
+<rect x="24" y="164" width="137" height="98" rx="10" fill="#163d63" stroke="none"/>
+<text x="41" y="195" fill="white" font-size="23" font-weight="700" text-anchor="start">BA</text>
+<text x="41" y="223" fill="white" font-size="20" font-weight="700" text-anchor="start">业务架构</text>
+<text x="41" y="245" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM B</text>
+<rect x="177" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="192" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">央行货币实时结算</text>
+<text x="192" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">参与行办理大额支付</text>
+<text x="192" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">使用 RTGS 专用现金账户</text>
+<path d="M 199 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">承载支付</text>
+<rect x="608" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="623" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">证券券款对付（DvP）</text>
+<text x="623" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">通过存管机构提交交收指令</text>
+<text x="623" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">在证券和现金账户完成交收</text>
+<path d="M 630 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">承载交收</text>
+<rect x="1039" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="1054" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">流动性及营业日管理</text>
+<text x="1054" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">参与行管理跨服务流动性</text>
+<text x="1054" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">服务方管理时点与营业日</text>
+<path d="M 1061 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="1074" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">提供共用能力</text>
+<rect x="24" y="296" width="137" height="98" rx="10" fill="#155651" stroke="none"/>
+<text x="41" y="327" fill="white" font-size="23" font-weight="700" text-anchor="start">AA</text>
+<text x="41" y="355" fill="white" font-size="20" font-weight="700" text-anchor="start">应用架构</text>
+<text x="41" y="377" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM C · IA</text>
+<rect x="177" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="192" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">T2 应用</text>
+<text x="192" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">RTGS 处理实时全额结算</text>
+<text x="192" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">CLM 管理流动性</text>
+<path d="M 199 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">处理指令</text>
+<rect x="608" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="623" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">T2S 应用</text>
+<text x="623" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">处理证券交收指令</text>
+<text x="623" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">结算引擎与报文处理职责不同</text>
+<path d="M 630 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">处理交收</text>
+<rect x="1039" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="1054" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">ESMIG、CRDM、BDM</text>
+<text x="1054" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">统一入口、参考数据及营业日</text>
+<text x="1054" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">业务接口使用 ISO 20022</text>
+<path d="M 1061 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="1074" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">共用数据</text>
+<rect x="24" y="428" width="137" height="98" rx="10" fill="#475687" stroke="none"/>
+<text x="41" y="459" fill="white" font-size="23" font-weight="700" text-anchor="start">DA</text>
+<text x="41" y="487" fill="white" font-size="20" font-weight="700" text-anchor="start">数据架构</text>
+<text x="41" y="509" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM C · IA</text>
+<rect x="177" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="192" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">支付与流动性数据</text>
+<text x="192" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">支付指令、主现金账户及</text>
+<text x="192" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">RTGS 专用现金账户</text>
+<path d="M 199 526 V 556" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="550" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">数据库运行</text>
+<rect x="608" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="623" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">证券与现金数据</text>
+<text x="623" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">交收指令、证券头寸及</text>
+<text x="623" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">T2S 专用现金账户</text>
+<path d="M 630 526 V 556" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="550" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">缓冲池分隔</text>
+<rect x="1039" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="1054" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">共用参考及归档数据</text>
+<text x="1054" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">机构、账户、规则与参数</text>
+<text x="1054" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">收发报文归档及历史数据</text>
+<rect x="24" y="560" width="137" height="98" rx="10" fill="#774716" stroke="none"/>
+<text x="41" y="591" fill="white" font-size="23" font-weight="700" text-anchor="start">TA</text>
+<text x="41" y="619" fill="white" font-size="20" font-weight="700" text-anchor="start">技术架构</text>
+<text x="41" y="641" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM D</text>
+<rect x="177" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="192" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">T2 数据库处理</text>
+<text x="192" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">复盘记录 DB2 缓冲池受压</text>
+<text x="192" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">按服务与 T2S 分隔</text>
+<rect x="608" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="623" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">T2S 数据库处理</text>
+<text x="623" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">A2A 报文处理初期受阻</text>
+<text x="623" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">已入系统指令一度仍可处理</text>
+<rect x="1039" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="1054" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">两个服务受同一存储故障影响</text>
+<text x="1054" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">控制单元两个冗余以太网端口</text>
+<text x="1054" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">同时故障，自动隔离未生效</text>
+<rect x="24" y="680" width="1426" height="254" rx="12" fill="#f5f9fc" stroke="#d5e1eb"/>
+<text x="45" y="714" fill="#17334c" font-size="25" font-weight="700" text-anchor="start">共享故障域与站点恢复</text>
+<text x="46" y="738" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">〔S04〕逻辑分隔的缓冲池仍受同一硬件故障影响。复盘未公开全部存储拓扑或部件型号。</text>
+<rect x="55" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="69" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">T2 / T2S 业务端</text>
+<text x="69" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">A2A 报文和已入系统指令</text>
+<rect x="567" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="581" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">DB2 分服务缓冲池</text>
+<text x="581" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">T2S 先出现报文处理异常</text>
+<rect x="1079" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="1093" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">故障存储控制单元</text>
+<text x="1093" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">两个冗余端口同时异常</text>
+<rect x="567" y="857" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="581" y="883" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">主、备数据库同步</text>
+<text x="581" y="907" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">最初推迟切换；后启用次站</text>
+<rect x="1079" y="857" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="1093" y="883" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">数据完整性核验</text>
+<text x="1093" y="907" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">恢复后处理积压指令</text>
+<path d="M 397 791.0 H 563" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="447.6" y="769.0" width="68.8" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="482.0" y="784.0" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">报文处理</text>
+<path d="M 909 791.0 H 1075" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="959.6" y="769.0" width="68.8" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="994.0" y="784.0" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">底层依赖</text>
+<path d="M 738.0 822 V 853" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="783.6" y="828.5" width="68.8" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="818.0" y="843.5" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">次站恢复</text>
+<path d="M 909 888.0 H 1075" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="952.5" y="866.0" width="83.0" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="994.0" y="881.0" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">校验后恢复</text>
+<rect x="24" y="949" width="701" height="86" rx="10" fill="#eaf5f2" stroke="none"/>
+<text x="38" y="977" fill="#1e5b50" font-size="19" font-weight="700" text-anchor="start">域间关系</text>
+<text x="38" y="1000" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">T2 的 CLM 主现金账户与 RTGS、T2S 的专用现金账户关联。第三列为共用能力。</text>
+<rect x="749" y="949" width="701" height="86" rx="10" fill="#eff2f9" stroke="none"/>
+<text x="763" y="977" fill="#39517a" font-size="19" font-weight="700" text-anchor="start">运维入口</text>
+<text x="763" y="1000" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">服务台、DB2 与存储专家协作。复盘披露原厂新增专门监测；未披露 AIOps 部署。</text>
+<text x="27" y="1066" fill="#415b70" font-size="15" font-weight="400" text-anchor="start">公开来源　S03 T2S 功能规范 · S04 TARGET 事故复盘 §3–4 · S05 年报 · S56 欧元体系共用组件</text>
+</g></svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1086" viewBox="0 0 1480 1086" role="img" aria-labelledby="title desc">
+<title id="title">河北移动｜计费与账管双中心架构</title>
+<desc id="desc">用在线计费、离线话单、账管受理三个入口解释双中心如何分工　│　2022 年商用案例。公开来源　S07 河北移动双中心案例：架构原图、核心应用容器化、账管负载均衡和话单双写章节</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#386e91"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="0" y="0" width="1480" height="1086" rx="19" fill="#ffffff" stroke="#d4e1ea"/>
+<rect x="18" y="16" width="1444" height="100" rx="13" fill="#122940" stroke="none"/>
+<text x="42" y="46" fill="#a9d5ed" font-size="16" font-weight="600" text-anchor="start">运营商 / T1</text>
+<text x="42" y="80" fill="#ffffff" font-size="36" font-weight="700" text-anchor="start">河北移动｜计费与账管双中心架构</text>
+<text x="42" y="104" fill="#d6e6f3" font-size="16" font-weight="400" text-anchor="start">用在线计费、离线话单、账管受理三个入口解释双中心如何分工　│　2022 年商用案例</text>
+<text x="29" y="148" fill="#415b70" font-size="17" font-weight="700" text-anchor="start">TOGAF 视图</text>
+<text x="187" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">在线计费</text>
+<text x="618" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">离线话单</text>
+<text x="1049" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">账管受理</text>
+<rect x="24" y="164" width="137" height="98" rx="10" fill="#163d63" stroke="none"/>
+<text x="41" y="195" fill="white" font-size="23" font-weight="700" text-anchor="start">BA</text>
+<text x="41" y="223" fill="white" font-size="20" font-weight="700" text-anchor="start">业务架构</text>
+<text x="41" y="245" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM B</text>
+<rect x="177" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="192" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">在线计费业务</text>
+<text x="192" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">响应省内用户实时计费请求</text>
+<text x="192" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">中心故障时保持业务受理</text>
+<path d="M 199 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">计费入口</text>
+<rect x="608" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="623" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">离线话单处理</text>
+<text x="623" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">处理计费过程中产生的文件</text>
+<text x="623" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">控制积压及处理时效</text>
+<path d="M 630 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">处理话单</text>
+<rect x="1039" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="1054" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">账务与客户服务</text>
+<text x="1054" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">帐详单、缴费、套餐查询</text>
+<text x="1054" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">以账管接口提供业务受理</text>
+<path d="M 1061 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="1074" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">受理入口</text>
+<rect x="24" y="296" width="137" height="98" rx="10" fill="#155651" stroke="none"/>
+<text x="41" y="327" fill="white" font-size="23" font-weight="700" text-anchor="start">AA</text>
+<text x="41" y="355" fill="white" font-size="20" font-weight="700" text-anchor="start">应用架构</text>
+<text x="41" y="377" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM C · IA</text>
+<rect x="177" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="192" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">按归属地路由在线消息</text>
+<text x="192" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">计费核心应用容器化</text>
+<text x="192" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">两中心同时运行</text>
+<path d="M 199 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">使用路由与核心资料</text>
+<rect x="608" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="623" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">计费应用处理话单</text>
+<text x="623" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">归属地决定消息指向</text>
+<text x="623" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">双中心应用可处理同一份话单数据</text>
+<path d="M 630 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">产生和处理话单</text>
+<rect x="1039" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="1054" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">前端负载均衡</text>
+<text x="1054" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">将账管请求分发至两中心</text>
+<text x="1054" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">单中心不可用时向另一中心分发</text>
+<path d="M 1061 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="1074" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">访问账务数据</text>
+<rect x="24" y="428" width="137" height="98" rx="10" fill="#475687" stroke="none"/>
+<text x="41" y="459" fill="white" font-size="23" font-weight="700" text-anchor="start">DA</text>
+<text x="41" y="487" fill="white" font-size="20" font-weight="700" text-anchor="start">数据架构</text>
+<text x="41" y="509" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM C · IA</text>
+<rect x="177" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="192" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">路由数据与核心资料</text>
+<text x="192" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">路由数据双中心写、应用就近读</text>
+<text x="192" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">核心资料可临时缓存</text>
+<path d="M 199 526 V 556" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="550" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">双中心运行</text>
+<rect x="608" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="623" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">离线话单文件</text>
+<text x="623" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">各处理环节按中心分流落队列</text>
+<text x="623" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">对应队列在两个中心保留</text>
+<path d="M 630 526 V 556" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="550" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">话单双中心存放</text>
+<rect x="1039" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="1054" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">计费主库与账务数据</text>
+<text x="1054" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">按奇偶地市划分主库归属</text>
+<text x="1054" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">数据访问服务优先同中心</text>
+<path d="M 1061 526 V 556" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="1074" y="550" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">主库分部部署</text>
+<rect x="24" y="560" width="137" height="98" rx="10" fill="#774716" stroke="none"/>
+<text x="41" y="591" fill="white" font-size="23" font-weight="700" text-anchor="start">TA</text>
+<text x="41" y="619" fill="white" font-size="20" font-weight="700" text-anchor="start">技术架构</text>
+<text x="41" y="641" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM D</text>
+<rect x="177" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="192" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">双中心应用主机</text>
+<text x="192" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">核心应用的主机归属同一 PaaS</text>
+<text x="192" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">一侧故障可由另一侧应用接管</text>
+<rect x="608" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="623" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">两个中心分别部署共享存储</text>
+<text x="623" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">两边应用主机双挂共享存储</text>
+<text x="623" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">应用接管与数据可读分开核实</text>
+<rect x="1039" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="1054" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">跨中心网络与数据库资源</text>
+<text x="1054" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">按地市分布主库与共享存储</text>
+<text x="1054" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">公开材料未给设备型号或复制协议</text>
+<rect x="24" y="680" width="1426" height="254" rx="12" fill="#f5f9fc" stroke="#d5e1eb"/>
+<text x="45" y="714" fill="#17334c" font-size="25" font-weight="700" text-anchor="start">同城两个生产中心与切换控制</text>
+<text x="46" y="738" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">〔S07〕两中心应用主机双挂载共享存储；蓝色虚线只表示跨中心挂载关系。</text>
+<rect x="55" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="69" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">生产中心一</text>
+<text x="69" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">容器、归属地市主库、共享存储</text>
+<rect x="567" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="581" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">账管前端负载均衡</text>
+<text x="581" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">面向两个中心的账管接口</text>
+<rect x="1079" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="1093" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">生产中心二</text>
+<text x="1093" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">容器、归属地市主库、共享存储</text>
+<rect x="55" y="857" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="69" y="883" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">中心一的共享存储</text>
+<text x="69" y="907" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">保存分流落地的话单</text>
+<rect x="567" y="857" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="581" y="883" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">双中心切换平台</text>
+<text x="581" y="907" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">统一编排切换流程和脚本</text>
+<rect x="1079" y="857" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="1093" y="883" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">中心二的共享存储</text>
+<text x="1093" y="907" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">保存分流落地的话单</text>
+<path d="M 567 791.0 H 401" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="461.8" y="769.0" width="40.4" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="482.0" y="784.0" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">分发</text>
+<path d="M 909 791.0 H 1075" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="973.8" y="769.0" width="40.4" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="994.0" y="784.0" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">分发</text>
+<path d="M 226.0 822 V 853" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="264.5" y="828.5" width="83.0" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="306.0" y="843.5" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">本中心挂载</text>
+<path d="M 1250.0 822 V 853" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="1288.5" y="828.5" width="83.0" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="1330.0" y="843.5" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">本中心挂载</text>
+<path d="M 226.0 822 L 1250.0 853" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)" stroke-dasharray="5 5"/>
+<path d="M 1250.0 822 L 226.0 853" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)" stroke-dasharray="5 5"/>
+<rect x="24" y="949" width="701" height="86" rx="10" fill="#eaf5f2" stroke="none"/>
+<text x="38" y="977" fill="#1e5b50" font-size="19" font-weight="700" text-anchor="start">域间关系</text>
+<text x="38" y="1000" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">三个业务入口最终都依赖中心应用；路由、话单文件与账管请求各有不同分流方式。</text>
+<rect x="749" y="949" width="701" height="86" rx="10" fill="#eff2f9" stroke="none"/>
+<text x="763" y="977" fill="#39517a" font-size="19" font-weight="700" text-anchor="start">运维入口</text>
+<text x="763" y="1000" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">已公开的是切换平台与应用接管，未披露 AI 模型参与。验收需分别查看在线应答、话</text>
+<text x="763" y="1021" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">单和账管请求。</text>
+<text x="27" y="1066" fill="#415b70" font-size="15" font-weight="400" text-anchor="start">公开来源　S07 河北移动双中心案例：架构原图、核心应用容器化、账管负载均衡和话单双写章节</text>
+</g></svg>

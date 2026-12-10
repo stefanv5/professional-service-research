@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1086" viewBox="0 0 1480 1086" role="img" aria-labelledby="title desc">
+<title id="title">广汽因湃｜质检数据湖与按码追溯架构</title>
+<desc id="desc">以切叠工序的图像生产、集中归档和质量追溯为范围　│　2025 年已公开。公开来源　S12 华为具名案例 · S55 案例公开日期 · S57 系统集成方披露的河图采集与管理</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#386e91"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="0" y="0" width="1480" height="1086" rx="19" fill="#ffffff" stroke="#d4e1ea"/>
+<rect x="18" y="16" width="1444" height="100" rx="13" fill="#122940" stroke="none"/>
+<text x="42" y="46" fill="#a9d5ed" font-size="16" font-weight="600" text-anchor="start">智能制造 / M2</text>
+<text x="42" y="80" fill="#ffffff" font-size="36" font-weight="700" text-anchor="start">广汽因湃｜质检数据湖与按码追溯架构</text>
+<text x="42" y="104" fill="#d6e6f3" font-size="16" font-weight="400" text-anchor="start">以切叠工序的图像生产、集中归档和质量追溯为范围　│　2025 年已公开</text>
+<text x="29" y="148" fill="#415b70" font-size="17" font-weight="700" text-anchor="start">TOGAF 视图</text>
+<text x="187" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">生产线质检</text>
+<text x="618" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">图像获取与归档</text>
+<text x="1049" y="148" fill="#17334c" font-size="20" font-weight="700" text-anchor="start">质量回查与留存管理</text>
+<rect x="24" y="164" width="137" height="98" rx="10" fill="#163d63" stroke="none"/>
+<text x="41" y="195" fill="white" font-size="23" font-weight="700" text-anchor="start">BA</text>
+<text x="41" y="223" fill="white" font-size="20" font-weight="700" text-anchor="start">业务架构</text>
+<text x="41" y="245" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM B</text>
+<rect x="177" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="192" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">切叠工位判定质量</text>
+<text x="192" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">机器视觉判断拍摄图片是否合格</text>
+<text x="192" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">生产端连续产出质检图</text>
+<path d="M 199 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">执行视觉质检</text>
+<rect x="608" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="623" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">质检图长期可用</text>
+<text x="623" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">将分散的机台数据集中保存</text>
+<text x="623" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">降低旧本地存储覆盖历史的风险</text>
+<path d="M 630 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">采图归档</text>
+<rect x="1039" y="164" width="411" height="98" rx="10" fill="#ecf4fb" stroke="#d9e5ed"/>
+<text x="1054" y="194" fill="#163d63" font-size="22" font-weight="700" text-anchor="start">质量团队复核与回溯</text>
+<text x="1054" y="222" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">按产品条码批量检索和在线预览</text>
+<text x="1054" y="245" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">一个条码关联超过 130 张图</text>
+<path d="M 1061 262 V 292" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="1074" y="286" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">提供检索能力</text>
+<rect x="24" y="296" width="137" height="98" rx="10" fill="#155651" stroke="none"/>
+<text x="41" y="327" fill="white" font-size="23" font-weight="700" text-anchor="start">AA</text>
+<text x="41" y="355" fill="white" font-size="20" font-weight="700" text-anchor="start">应用架构</text>
+<text x="41" y="377" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM C · IA</text>
+<rect x="177" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="192" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">下位机机器视觉系统</text>
+<text x="192" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">相机采图由下位机承接</text>
+<text x="192" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">检测判断在生产应用侧</text>
+<path d="M 199 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">产出质检图</text>
+<rect x="608" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="623" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">河图采集管理（集成方披露）</text>
+<text x="623" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">多品牌工控机采集与策略下发</text>
+<text x="623" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">压缩传输并协同中心存储</text>
+<path d="M 630 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">采集与业务标签</text>
+<rect x="1039" y="296" width="411" height="98" rx="10" fill="#e9f5f1" stroke="#d9e5ed"/>
+<text x="1054" y="326" fill="#155651" font-size="22" font-weight="700" text-anchor="start">iMaster DME 数据管理</text>
+<text x="1054" y="354" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">文件检索与来源定制留存策略</text>
+<text x="1054" y="377" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">条码查询为质量侧业务入口</text>
+<path d="M 1061 394 V 424" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="1074" y="418" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">管理留存规则</text>
+<rect x="24" y="428" width="137" height="98" rx="10" fill="#475687" stroke="none"/>
+<text x="41" y="459" fill="white" font-size="23" font-weight="700" text-anchor="start">DA</text>
+<text x="41" y="487" fill="white" font-size="20" font-weight="700" text-anchor="start">数据架构</text>
+<text x="41" y="509" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM C · IA</text>
+<rect x="177" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="192" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">CCD 图片</text>
+<text x="192" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">JPEG 缩略图为主，混有 RAW</text>
+<text x="192" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">仅切叠工序每天新增约 10 TB</text>
+<path d="M 199 526 V 556" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="212" y="550" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">产图位置</text>
+<rect x="608" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="623" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">业务标签与集中图像对象</text>
+<text x="623" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">采集与管理系统支持业务标签</text>
+<text x="623" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">图像集中落入质检数据湖</text>
+<path d="M 630 526 V 556" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="643" y="550" fill="#415b70" font-size="14" font-weight="400" text-anchor="start">落入质检数据湖</text>
+<rect x="1039" y="428" width="411" height="98" rx="10" fill="#eff1fb" stroke="#d9e5ed"/>
+<text x="1054" y="458" fill="#475687" font-size="22" font-weight="700" text-anchor="start">条码关联与留存策略</text>
+<text x="1054" y="486" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">按产品条码定位关联图像</text>
+<text x="1054" y="509" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">不同部件可设置不同留存期限</text>
+<rect x="24" y="560" width="137" height="98" rx="10" fill="#774716" stroke="none"/>
+<text x="41" y="591" fill="white" font-size="23" font-weight="700" text-anchor="start">TA</text>
+<text x="41" y="619" fill="white" font-size="20" font-weight="700" text-anchor="start">技术架构</text>
+<text x="41" y="641" fill="#e7edf5" font-size="15" font-weight="400" text-anchor="start">ADM D</text>
+<rect x="177" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="192" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">产线边缘设备</text>
+<text x="192" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">切叠 18 个机台、108 台下位机</text>
+<text x="192" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">共 216 台相机</text>
+<rect x="608" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="623" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">OceanStor Pacific 全闪</text>
+<text x="623" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">全对称分布式方式集中存储</text>
+<text x="623" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">全天候承接质检图像上传</text>
+<rect x="1039" y="560" width="411" height="98" rx="10" fill="#fbf3e8" stroke="#d9e5ed"/>
+<text x="1054" y="590" fill="#774716" font-size="22" font-weight="700" text-anchor="start">旧机台本地存储作对照</text>
+<text x="1054" y="618" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">公开案例称旧本地方案最多存 30 天</text>
+<text x="1054" y="641" fill="#17334c" font-size="17" font-weight="400" text-anchor="start">现网存储网络及接口未公开</text>
+<rect x="24" y="680" width="1426" height="254" rx="12" fill="#f5f9fc" stroke="#d5e1eb"/>
+<text x="45" y="714" fill="#17334c" font-size="25" font-weight="700" text-anchor="start">产线边缘、采集管理和中心存储的边界</text>
+<text x="46" y="738" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">华为与系统集成方独立披露现场能力。两套管理组件之间的调用方向、部署节点和接口未公开。</text>
+<rect x="55" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="69" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">产线侧相机 / 工控机</text>
+<text x="69" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">机器视觉判定与产图</text>
+<rect x="567" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="581" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">河图采集与管理系统</text>
+<text x="581" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">策略、压缩传输、业务标签</text>
+<rect x="1079" y="760" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="1093" y="786" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">Pacific 中心存储</text>
+<text x="1093" y="810" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">全闪质检数据湖</text>
+<rect x="55" y="857" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="69" y="883" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">质量人员按产品条码</text>
+<text x="69" y="907" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">批量检索和在线预览</text>
+<rect x="1079" y="857" width="342" height="62" rx="10" fill="white" stroke="#a0bacd"/>
+<text x="1093" y="883" fill="#17334c" font-size="18" font-weight="700" text-anchor="start">DME 数据管理</text>
+<text x="1093" y="907" fill="#415b70" font-size="16" font-weight="400" text-anchor="start">检索和按来源设置留存</text>
+<path d="M 397 791.0 H 563" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="461.8" y="769.0" width="40.4" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="482.0" y="784.0" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">采集</text>
+<path d="M 909 791.0 H 1075" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="924.1" y="769.0" width="139.8" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="994.0" y="784.0" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">压缩传输与存储协同</text>
+<path d="M 1250.0 857 V 826" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="1295.6" y="828.5" width="68.8" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="1330.0" y="843.5" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">归档管理</text>
+<path d="M 397 888.0 H 1075" fill="none" stroke="#386e91" stroke-width="1.7" marker-end="url(#arrow)" stroke-dasharray="5 5"/><rect x="703.6" y="866.0" width="68.8" height="20" rx="4" fill="#f9fbfd" stroke="none"/><text x="738.0" y="881.0" fill="#386e91" font-size="13" font-weight="600" text-anchor="middle">逻辑依赖</text>
+<rect x="24" y="949" width="701" height="86" rx="10" fill="#eaf5f2" stroke="none"/>
+<text x="38" y="977" fill="#1e5b50" font-size="19" font-weight="700" text-anchor="start">域间关系</text>
+<text x="38" y="1000" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">条码检索是业务入口。图中连接表示质量回查依赖数据检索能力，具体前端和 API 未披</text>
+<text x="38" y="1021" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">露。</text>
+<rect x="749" y="949" width="701" height="86" rx="10" fill="#eff2f9" stroke="none"/>
+<text x="763" y="977" fill="#39517a" font-size="19" font-weight="700" text-anchor="start">运维入口</text>
+<text x="763" y="1000" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">视觉检测属于生产应用。存储 AIOps 的候选核查点是产图、上传、归档和回查差异；案</text>
+<text x="763" y="1021" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">例未披露已部署。</text>
+<text x="27" y="1066" fill="#415b70" font-size="15" font-weight="400" text-anchor="start">公开来源　S12 华为具名案例 · S55 案例公开日期 · S57 系统集成方披露的河图采集与管理</text>
+</g></svg>
