@@ -1,5 +1,15 @@
-<svg width="378pt" height="360pt"
- viewBox="0.00 0.00 378.32 360.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="665" viewBox="0 0 1450 665" role="img" aria-labelledby="ops-title ops-description">
+<title id="ops-title">三菱汽车 · Kyndryl Bridge 运维与处置和 AIOps 位置</title><desc id="ops-description">〔S20〕三菱汽车与 Kyndryl 的公开运营实践。</desc>
+<defs><marker id="ops-collect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7556a8"/></marker><marker id="ops-approve" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#236b59"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1" y="1" width="1448" height="663" rx="9" fill="white" stroke="#d7e4ed" stroke-dasharray="6 4"/>
+<rect x="19" y="15" width="1412" height="73" rx="9" fill="#132d43" stroke="none"/>
+<text x="40" y="59" font-size="30" font-weight="700" fill="white">三菱汽车 · Kyndryl Bridge 运维与处置</text>
+<text x="40" y="122" font-size="19" font-weight="700" fill="#17364f">案例关系 / 业务与设备</text>
+<text x="927" y="122" font-size="19" font-weight="700" fill="#543c8b">公开部署 · AIOps 位置</text>
+<rect x="22" y="136" width="872" height="483" rx="12" fill="#f4f8fb" stroke="#dce6ef"/>
+<rect x="909" y="136" width="521" height="483" rx="12" fill="#f6f1fc" stroke="#ac97cb"/>
+<svg x="35" y="145" width="847" height="459" viewBox="0.00 0.00 378.32 360.32" preserveAspectRatio="xMidYMid meet">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 340.16)">
 <title>三菱汽车与 Kyndryl｜公开的运营流程</title>
 <polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-340.16 358.16,-340.16 358.16,20.16 -20.16,20.16"/>
@@ -50,7 +60,7 @@
 <!-- B -->
 <g id="node2" class="node">
 <title>B</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M311,-216C311,-216 40,-216 40,-216 34,-216 28,-210 28,-204 28,-204 28,-192 28,-192 28,-186 34,-180 40,-180 40,-180 311,-180 311,-180 317,-180 323,-186 323,-192 323,-192 323,-204 323,-204 323,-210 317,-216 311,-216"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M311,-216C311,-216 40,-216 40,-216 34,-216 28,-210 28,-204 28,-204 28,-192 28,-192 28,-186 34,-180 40,-180 40,-180 311,-180 311,-180 317,-180 323,-186 323,-192 323,-192 323,-204 323,-204 323,-210 317,-216 311,-216"/>
 <text text-anchor="middle" x="175.5" y="-194.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">Kyndryl Bridge 识别适合自动化的重复事件</text>
 </g>
 <!-- C -->
@@ -79,3 +89,20 @@
 </g>
 </g>
 </svg>
+<rect x="928" y="153" width="482" height="110" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="942" y="180" font-size="19" font-weight="700" fill="#543c8b">DA／TA · 输入证据</text>
+<text x="942" y="207" font-size="17" font-weight="400" fill="#17364f">结合客户工具中的服务器、存储、网络资产和监控信息。</text>
+<rect x="928" y="282" width="482" height="123" rx="9" fill="#eee6f9" stroke="#b6a1d3"/>
+<text x="942" y="309" font-size="19" font-weight="700" fill="#543c8b">AA · Kyndryl Bridge AIOps</text>
+<text x="942" y="336" font-size="17" font-weight="400" fill="#17364f">分析可自动处理的重复事件，并通过可视化和 ChatOps 支</text>
+<text x="942" y="360" font-size="17" font-weight="400" fill="#17364f">持定位与协调。</text>
+<rect x="928" y="425" width="482" height="121" rx="9" fill="#edf7f3" stroke="#a9cdbf"/>
+<text x="942" y="452" font-size="19" font-weight="700" fill="#236b59">BA · 责任人、处置与验收</text>
+<text x="942" y="479" font-size="17" font-weight="400" fill="#17364f">适用事件执行剧本，团队核对当月事件和恢复结果；未单列</text>
+<text x="942" y="503" font-size="17" font-weight="400" fill="#17364f">存储专项成效。</text>
+<path d="M 894 203 H 923" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)"/>
+<path d="M 1169 263 V 277" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)"/>
+<path d="M 1169 405 V 420" fill="none" stroke="#236b59" stroke-width="1.9" marker-end="url(#ops-approve)"/>
+<text x="929" y="574" font-size="15" font-weight="400" fill="#496279">紫框标出运维应用的关联对象。</text>
+<text x="26" y="644" font-size="14" font-weight="400" fill="#496279">〔S20〕三菱汽车与 Kyndryl 的公开运营实践。</text>
+</g></svg>

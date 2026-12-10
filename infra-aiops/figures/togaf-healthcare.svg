@@ -1,5 +1,15 @@
-<svg width="786pt" height="240pt"
- viewBox="0.00 0.00 786.32 240.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="665" viewBox="0 0 1450 665" role="img" aria-labelledby="ops-title ops-description">
+<title id="ops-title">H1 · PACS 上传、调阅与归档争用和 AIOps 位置</title><desc id="ops-description">〔S14、S51、S58〕改造与人工验收公开；AI 接入为建议。</desc>
+<defs><marker id="ops-collect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7556a8"/></marker><marker id="ops-approve" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#236b59"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1" y="1" width="1448" height="663" rx="9" fill="white" stroke="#d7e4ed" stroke-dasharray="6 4"/>
+<rect x="19" y="15" width="1412" height="73" rx="9" fill="#132d43" stroke="none"/>
+<text x="40" y="59" font-size="30" font-weight="700" fill="white">H1 · PACS 上传、调阅与归档争用</text>
+<text x="40" y="122" font-size="19" font-weight="700" fill="#17364f">案例关系 / 业务与设备</text>
+<text x="927" y="122" font-size="19" font-weight="700" fill="#543c8b">建议接入 · AIOps 位置</text>
+<rect x="22" y="136" width="872" height="483" rx="12" fill="#f4f8fb" stroke="#dce6ef"/>
+<rect x="909" y="136" width="521" height="483" rx="12" fill="#f6f1fc" stroke="#ac97cb" stroke-dasharray="6 4"/>
+<svg x="35" y="145" width="847" height="459" viewBox="0.00 0.00 786.32 240.32" preserveAspectRatio="xMidYMid meet">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 220.16)">
 <title>山东省肿瘤医院｜PACS 影像调阅改造前后</title>
 <polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-220.16 766.16,-220.16 766.16,20.16 -20.16,20.16"/>
@@ -44,7 +54,7 @@
 <!-- A -->
 <g id="node1" class="node">
 <title>A</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M276,-156C276,-156 19,-156 19,-156 13,-156 7,-150 7,-144 7,-144 7,-132 7,-132 7,-126 13,-120 19,-120 19,-120 276,-120 276,-120 282,-120 288,-126 288,-132 288,-132 288,-144 288,-144 288,-150 282,-156 276,-156"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M276,-156C276,-156 19,-156 19,-156 13,-156 7,-150 7,-144 7,-144 7,-132 7,-132 7,-126 13,-120 19,-120 19,-120 276,-120 276,-120 282,-120 288,-126 288,-132 288,-132 288,-144 288,-144 288,-150 282,-156 276,-156"/>
 <text text-anchor="middle" x="147.5" y="-134.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">改造前：影像上传、临床调阅和自动归档</text>
 </g>
 <!-- B -->
@@ -62,19 +72,19 @@
 <!-- D -->
 <g id="node4" class="node">
 <title>D</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M634.5,-156C634.5,-156 412.5,-156 412.5,-156 406.5,-156 400.5,-150 400.5,-144 400.5,-144 400.5,-132 400.5,-132 400.5,-126 406.5,-120 412.5,-120 412.5,-120 634.5,-120 634.5,-120 640.5,-120 646.5,-126 646.5,-132 646.5,-132 646.5,-144 646.5,-144 646.5,-150 640.5,-156 634.5,-156"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M634.5,-156C634.5,-156 412.5,-156 412.5,-156 406.5,-156 400.5,-150 400.5,-144 400.5,-144 400.5,-132 400.5,-132 400.5,-126 406.5,-120 412.5,-120 412.5,-120 634.5,-120 634.5,-120 640.5,-120 646.5,-126 646.5,-132 646.5,-132 646.5,-144 646.5,-144 646.5,-150 640.5,-156 634.5,-156"/>
 <text text-anchor="middle" x="523.5" y="-134.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">改造后：PACS 通过独立存储网访问</text>
 </g>
 <!-- E -->
 <g id="node5" class="node">
 <title>E</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M537,-96C537,-96 394,-96 394,-96 388,-96 382,-90 382,-84 382,-84 382,-72 382,-72 382,-66 388,-60 394,-60 394,-60 537,-60 537,-60 543,-60 549,-66 549,-72 549,-72 549,-84 549,-84 549,-90 543,-96 537,-96"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M537,-96C537,-96 394,-96 394,-96 388,-96 382,-90 382,-84 382,-84 382,-72 382,-72 382,-66 388,-60 394,-60 394,-60 537,-60 537,-60 543,-60 549,-66 549,-72 549,-72 549,-84 549,-84 549,-90 543,-96 537,-96"/>
 <text text-anchor="middle" x="465.5" y="-74.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">全闪在线池：活跃影像</text>
 </g>
 <!-- F -->
 <g id="node6" class="node">
 <title>F</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M734,-96C734,-96 591,-96 591,-96 585,-96 579,-90 579,-84 579,-84 579,-72 579,-72 579,-66 585,-60 591,-60 591,-60 734,-60 734,-60 740,-60 746,-66 746,-72 746,-72 746,-84 746,-84 746,-90 740,-96 734,-96"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M734,-96C734,-96 591,-96 591,-96 585,-96 579,-90 579,-84 579,-84 579,-72 579,-72 579,-66 585,-60 591,-60 591,-60 734,-60 734,-60 740,-60 746,-66 746,-72 746,-72 746,-84 746,-84 746,-90 740,-96 734,-96"/>
 <text text-anchor="middle" x="662.5" y="-74.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">混闪归档池：历史影像</text>
 </g>
 <!-- G -->
@@ -85,3 +95,19 @@
 </g>
 </g>
 </svg>
+<rect x="928" y="153" width="482" height="110" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="942" y="180" font-size="19" font-weight="700" fill="#543c8b">DA／TA · 输入证据</text>
+<text x="942" y="207" font-size="17" font-weight="400" fill="#17364f">合成影像探测，关联 PACS 应用、链路及活跃/归档池的信</text>
+<text x="942" y="231" font-size="17" font-weight="400" fill="#17364f">号。</text>
+<rect x="928" y="282" width="482" height="123" rx="9" fill="#eee6f9" stroke="#b6a1d3"/>
+<text x="942" y="309" font-size="19" font-weight="700" fill="#543c8b">AA · PACS 分段诊断</text>
+<text x="942" y="336" font-size="17" font-weight="400" fill="#17364f">分别判定上传积压、公共路径慢、仅历史层慢或有缺证。</text>
+<rect x="928" y="425" width="482" height="121" rx="9" fill="#edf7f3" stroke="#a9cdbf"/>
+<text x="942" y="452" font-size="19" font-weight="700" fill="#236b59">BA · 责任人、处置与验收</text>
+<text x="942" y="479" font-size="17" font-weight="400" fill="#17364f">信息中心派给对应团队；影像科复测在线和历史图组。</text>
+<path d="M 894 203 H 923" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1169 263 V 277" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1169 405 V 420" fill="none" stroke="#236b59" stroke-width="1.9" marker-end="url(#ops-approve)" stroke-dasharray="6 4"/>
+<text x="929" y="574" font-size="15" font-weight="400" fill="#496279">紫框标出候选取证对象。虚线表示接入设计。</text>
+<text x="26" y="644" font-size="14" font-weight="400" fill="#496279">〔S14、S51、S58〕改造与人工验收公开；AI 接入为建议。</text>
+</g></svg>

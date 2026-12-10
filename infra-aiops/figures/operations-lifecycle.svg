@@ -1,5 +1,15 @@
-<svg width="522pt" height="420pt"
- viewBox="0.00 0.00 522.32 420.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="665" viewBox="0 0 1450 665" role="img" aria-labelledby="ops-title ops-description">
+<title id="ops-title">试点流程 · AIOps 从证据到工单和 AIOps 位置</title><desc id="ops-description">参考方案。工具及实际案例见第二、三章。</desc>
+<defs><marker id="ops-collect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7556a8"/></marker><marker id="ops-approve" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#236b59"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1" y="1" width="1448" height="663" rx="9" fill="white" stroke="#d7e4ed" stroke-dasharray="6 4"/>
+<rect x="19" y="15" width="1412" height="73" rx="9" fill="#132d43" stroke="none"/>
+<text x="40" y="59" font-size="30" font-weight="700" fill="white">试点流程 · AIOps 从证据到工单</text>
+<text x="40" y="122" font-size="19" font-weight="700" fill="#17364f">案例关系 / 业务与设备</text>
+<text x="927" y="122" font-size="19" font-weight="700" fill="#543c8b">建议接入 · AIOps 位置</text>
+<rect x="22" y="136" width="872" height="483" rx="12" fill="#f4f8fb" stroke="#dce6ef"/>
+<rect x="909" y="136" width="521" height="483" rx="12" fill="#f6f1fc" stroke="#ac97cb" stroke-dasharray="6 4"/>
+<svg x="35" y="145" width="847" height="459" viewBox="0.00 0.00 522.32 420.32" preserveAspectRatio="xMidYMid meet">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 400.16)">
 <title>AIOps 试点与验收｜建议流程</title>
 <polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-400.16 502.16,-400.16 502.16,20.16 -20.16,20.16"/>
@@ -56,7 +66,7 @@
 <!-- C -->
 <g id="node3" class="node">
 <title>C</title>
-<path fill="#e9e9ff" stroke="#7775b2" stroke-width="1.3" d="M309.5,-216C309.5,-216 121.5,-216 121.5,-216 115.5,-216 109.5,-210 109.5,-204 109.5,-204 109.5,-192 109.5,-192 109.5,-186 115.5,-180 121.5,-180 121.5,-180 309.5,-180 309.5,-180 315.5,-180 321.5,-186 321.5,-192 321.5,-192 321.5,-204 321.5,-204 321.5,-210 315.5,-216 309.5,-216"/>
+<path fill="#e9e9ff" stroke="#7556a8" stroke-width="1.3" d="M309.5,-216C309.5,-216 121.5,-216 121.5,-216 115.5,-216 109.5,-210 109.5,-204 109.5,-204 109.5,-192 109.5,-192 109.5,-186 115.5,-180 121.5,-180 121.5,-180 309.5,-180 309.5,-180 315.5,-180 321.5,-186 321.5,-192 321.5,-192 321.5,-204 321.5,-204 321.5,-210 315.5,-216 309.5,-216"/>
 <text text-anchor="middle" x="215.5" y="-194.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">AA：分析工具给出候选责任域</text>
 </g>
 <!-- D -->
@@ -85,3 +95,18 @@
 </g>
 </g>
 </svg>
+<rect x="928" y="153" width="482" height="110" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="942" y="180" font-size="19" font-weight="700" fill="#543c8b">DA／TA · 输入证据</text>
+<text x="942" y="207" font-size="17" font-weight="400" fill="#17364f">受影响业务、对象映射、时间窗和原始信号。</text>
+<rect x="928" y="282" width="482" height="123" rx="9" fill="#eee6f9" stroke="#b6a1d3"/>
+<text x="942" y="309" font-size="19" font-weight="700" fill="#543c8b">AA · 只读诊断与责任域建议</text>
+<text x="942" y="336" font-size="17" font-weight="400" fill="#17364f">生成候选责任域、反证和缺项；保留首派及后续复核记录。</text>
+<rect x="928" y="425" width="482" height="121" rx="9" fill="#edf7f3" stroke="#a9cdbf"/>
+<text x="942" y="452" font-size="19" font-weight="700" fill="#236b59">BA · 责任人、处置与验收</text>
+<text x="942" y="479" font-size="17" font-weight="400" fill="#17364f">责任组确认，经审批处置；业务人员在原入口签认恢复。</text>
+<path d="M 894 203 H 923" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1169 263 V 277" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1169 405 V 420" fill="none" stroke="#236b59" stroke-width="1.9" marker-end="url(#ops-approve)" stroke-dasharray="6 4"/>
+<text x="929" y="574" font-size="15" font-weight="400" fill="#496279">紫框标出候选取证对象。虚线表示接入设计。</text>
+<text x="26" y="644" font-size="14" font-weight="400" fill="#496279">参考方案。工具及实际案例见第二、三章。</text>
+</g></svg>

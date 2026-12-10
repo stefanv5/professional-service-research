@@ -1,5 +1,15 @@
-<svg width="658pt" height="253pt"
- viewBox="0.00 0.00 658.32 253.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="665" viewBox="0 0 1450 665" role="img" aria-labelledby="ops-title ops-description">
+<title id="ops-title">T2 · Rogers 业务网与运维通道同时受阻和 AIOps 位置</title><desc id="ops-description">〔S09〕事故和管理网整改公开；AIOps 接入为建议。</desc>
+<defs><marker id="ops-collect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7556a8"/></marker><marker id="ops-approve" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#236b59"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1" y="1" width="1448" height="663" rx="9" fill="white" stroke="#d7e4ed" stroke-dasharray="6 4"/>
+<rect x="19" y="15" width="1412" height="73" rx="9" fill="#132d43" stroke="none"/>
+<text x="40" y="59" font-size="30" font-weight="700" fill="white">T2 · Rogers 业务网与运维通道同时受阻</text>
+<text x="40" y="122" font-size="19" font-weight="700" fill="#17364f">案例关系 / 业务与设备</text>
+<text x="927" y="122" font-size="19" font-weight="700" fill="#543c8b">建议接入 · AIOps 位置</text>
+<rect x="22" y="136" width="872" height="483" rx="12" fill="#f4f8fb" stroke="#dce6ef"/>
+<rect x="909" y="136" width="521" height="483" rx="12" fill="#f6f1fc" stroke="#ac97cb" stroke-dasharray="6 4"/>
+<svg x="35" y="145" width="847" height="459" viewBox="0.00 0.00 658.32 253.32" preserveAspectRatio="xMidYMid meet">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 233.16)">
 <title>Rogers 2022 年 7 月事故｜业务与管理的共同依赖</title>
 <polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-233.16 638.16,-233.16 638.16,20.16 -20.16,20.16"/>
@@ -57,19 +67,19 @@
 <!-- C -->
 <g id="node3" class="node">
 <title>C</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M351.5,-169C351.5,-169 236.5,-169 236.5,-169 230.5,-169 224.5,-163 224.5,-157 224.5,-157 224.5,-145 224.5,-145 224.5,-139 230.5,-133 236.5,-133 236.5,-133 351.5,-133 351.5,-133 357.5,-133 363.5,-139 363.5,-145 363.5,-145 363.5,-157 363.5,-157 363.5,-163 357.5,-169 351.5,-169"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M351.5,-169C351.5,-169 236.5,-169 236.5,-169 230.5,-169 224.5,-163 224.5,-157 224.5,-157 224.5,-145 224.5,-145 224.5,-139 230.5,-133 236.5,-133 236.5,-133 351.5,-133 351.5,-133 357.5,-133 363.5,-139 363.5,-145 363.5,-145 363.5,-157 363.5,-157 363.5,-163 357.5,-169 351.5,-169"/>
 <text text-anchor="middle" x="294" y="-147.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">远程运维管理网络</text>
 </g>
 <!-- D -->
 <g id="node4" class="node">
 <title>D</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M268.5,-97C268.5,-97 177.5,-97 177.5,-97 171.5,-97 165.5,-91 165.5,-85 165.5,-85 165.5,-73 165.5,-73 165.5,-67 171.5,-61 177.5,-61 177.5,-61 268.5,-61 268.5,-61 274.5,-61 280.5,-67 280.5,-73 280.5,-73 280.5,-85 280.5,-85 280.5,-91 274.5,-97 268.5,-97"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M268.5,-97C268.5,-97 177.5,-97 177.5,-97 171.5,-97 165.5,-91 165.5,-85 165.5,-85 165.5,-73 165.5,-73 165.5,-67 171.5,-61 177.5,-61 177.5,-61 268.5,-61 268.5,-61 274.5,-61 280.5,-67 280.5,-73 280.5,-73 280.5,-85 280.5,-85 280.5,-91 274.5,-97 268.5,-97"/>
 <text text-anchor="middle" x="223" y="-75.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">共同 IP 核心网</text>
 </g>
 <!-- E -->
 <g id="node5" class="node">
 <title>E</title>
-<path fill="#fff0e4" stroke="#c57a49" stroke-width="1.3" d="M606,-169C606,-169 406,-169 406,-169 400,-169 394,-163 394,-157 394,-157 394,-145 394,-145 394,-139 400,-133 406,-133 406,-133 606,-133 606,-133 612,-133 618,-139 618,-145 618,-145 618,-157 618,-157 618,-163 612,-169 606,-169"/>
+<path fill="#fff0e4" stroke="#7556a8" stroke-width="1.3" d="M606,-169C606,-169 406,-169 406,-169 400,-169 394,-163 394,-157 394,-157 394,-145 394,-145 394,-139 400,-133 406,-133 406,-133 606,-133 606,-133 612,-133 618,-139 618,-145 618,-145 618,-157 618,-157 618,-163 612,-169 606,-169"/>
 <text text-anchor="middle" x="506" y="-147.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">部分路由配置变更引发路由过载</text>
 </g>
 <!-- F -->
@@ -86,3 +96,20 @@
 </g>
 </g>
 </svg>
+<rect x="928" y="153" width="482" height="110" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="942" y="180" font-size="19" font-weight="700" fill="#543c8b">DA／TA · 输入证据</text>
+<text x="942" y="207" font-size="17" font-weight="400" fill="#17364f">独立管理通道可达性、分区的用户侧探测、核心路由事件。</text>
+<rect x="928" y="282" width="482" height="123" rx="9" fill="#eee6f9" stroke="#b6a1d3"/>
+<text x="942" y="309" font-size="19" font-weight="700" fill="#543c8b">AA · 观测失联与影响范围判断</text>
+<text x="942" y="336" font-size="17" font-weight="400" fill="#17364f">管理通道失联时标记观测中断，利用独立探测判断属于共用</text>
+<text x="942" y="360" font-size="17" font-weight="400" fill="#17364f">核心还是局部接入。</text>
+<rect x="928" y="425" width="482" height="121" rx="9" fill="#edf7f3" stroke="#a9cdbf"/>
+<text x="942" y="452" font-size="19" font-weight="700" fill="#236b59">BA · 责任人、处置与验收</text>
+<text x="942" y="479" font-size="17" font-weight="400" fill="#17364f">网络责任组接手，经独立管理网排查；固移业务从用户侧复</text>
+<text x="942" y="503" font-size="17" font-weight="400" fill="#17364f">测。</text>
+<path d="M 894 203 H 923" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1169 263 V 277" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1169 405 V 420" fill="none" stroke="#236b59" stroke-width="1.9" marker-end="url(#ops-approve)" stroke-dasharray="6 4"/>
+<text x="929" y="574" font-size="15" font-weight="400" fill="#496279">紫框标出候选取证对象。虚线表示接入设计。</text>
+<text x="26" y="644" font-size="14" font-weight="400" fill="#496279">〔S09〕事故和管理网整改公开；AIOps 接入为建议。</text>
+</g></svg>

@@ -14,8 +14,8 @@
 <rect x="23" y="129" width="978" height="745" rx="12" fill="#f4f8fb" stroke="#cfdeea"/>
 <rect x="1019" y="129" width="428" height="745" rx="12" fill="#f8f6fc" stroke="#8e7cb7" stroke-dasharray="7 5"/>
 <text x="40" y="163" font-size="22" fill="#163955" font-weight="700" text-anchor="start">公开架构  ·  河北移动双中心</text>
-<text x="1040" y="163" font-size="22" fill="#4d377f" font-weight="700" text-anchor="start">建议接入  ·  只读 AIOps</text>
-<text x="1040" y="187" font-size="15" fill="#5e4c83" font-weight="400" text-anchor="start">上海电信已有计费 AIOps 生产披露〔S59〕</text>
+<text x="1040" y="163" font-size="22" fill="#4d377f" font-weight="700" text-anchor="start">AA · AIOps 在运维侧</text>
+<text x="1040" y="187" font-size="15" fill="#5e4c83" font-weight="400" text-anchor="start">河北建议接入 · 上海电信为独立生产案例〔S59〕</text>
 <rect x="38" y="196" width="91" height="74" rx="10" fill="#1b4265" stroke="none"/>
 <text x="50" y="220" font-size="19" fill="white" font-weight="700" text-anchor="start">BA</text>
 <text x="50" y="241" font-size="16" fill="white" font-weight="700" text-anchor="start">业务</text>

@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1086" viewBox="0 0 1480 1086" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1086" viewBox="0 0 2000 1086" role="img" aria-labelledby="ops-title ops-description">
+<title id="ops-title">金融 · F2｜现网架构与 AIOps 接入</title><desc id="ops-description">TARGET 未公开 AIOps 接入。交通银行 DataMaster 是独立案例。 案例〔S04〕 · 独立落地参照〔S19、S54〕</desc>
+<defs><marker id="ops-collect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7556a8"/></marker><marker id="ops-approve" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#236b59"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1" y="1" width="1998" height="1084" rx="9" fill="white" stroke="#d7e4ed" stroke-dasharray="6 4"/>
+<svg x="0" y="0" width="1480" height="1086" viewBox="0 0 1480 1086" preserveAspectRatio="xMidYMid meet">
 <title id="title">欧洲央行 TARGET 结算体系架构</title>
 <desc id="desc">用 T2、T2S 两条业务线和共享组件还原故障影响面　│　公开接口与 2025 年事故复盘。公开来源　S03 T2S 功能规范 · S04 TARGET 事故复盘 §3–4 · S05 年报 · S56 欧元体系共用组件</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#386e91"/></marker></defs>
@@ -121,4 +126,43 @@
 <text x="763" y="977" fill="#39517a" font-size="19" font-weight="700" text-anchor="start">运维入口</text>
 <text x="763" y="1000" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">服务台、DB2 与存储专家协作。复盘披露原厂新增专门监测；未披露 AIOps 部署。</text>
 <text x="27" y="1066" fill="#415b70" font-size="15" font-weight="400" text-anchor="start">公开来源　S03 T2S 功能规范 · S04 TARGET 事故复盘 §3–4 · S05 年报 · S56 欧元体系共用组件</text>
+</g></svg>
+<rect x="1496" y="17" width="486" height="98" rx="9" fill="#4b377d" stroke="none"/>
+<text x="1519" y="48" font-size="16" font-weight="700" fill="#d9caf4">AIOps 在哪里</text>
+<text x="1519" y="82" font-size="28" font-weight="700" fill="white">AA · 结算故障定界</text>
+<text x="1519" y="103" font-size="16" font-weight="400" fill="#eee4ff">应用架构 AA · 运维侧／建议接入</text>
+<rect x="1495" y="129" width="487" height="912" rx="9" fill="#f6f1fc" stroke="#aa96c9" stroke-dasharray="6 4"/>
+<text x="1514" y="162" font-size="20" font-weight="700" fill="#543c8b">对照左侧业务、数据和基础设施测点</text>
+<rect x="1514" y="185" width="448" height="99" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="1528" y="212" font-size="19" font-weight="700" fill="#543c8b">业务触发</text>
+<text x="1528" y="239" font-size="17" font-weight="400" fill="#17364f">T2S 报文先受阻，随后 T2 受影响</text>
+<rect x="1514" y="312" width="448" height="131" rx="9" fill="#eee6f9" stroke="#b6a1d3"/>
+<text x="1528" y="339" font-size="19" font-weight="700" fill="#543c8b">AA · AIOps 的诊断</text>
+<text x="1528" y="366" font-size="17" font-weight="400" fill="#17364f">按 T2S、T2 先后顺序比较。缓冲池先告警只说明症状；</text>
+<text x="1528" y="390" font-size="17" font-weight="400" fill="#17364f">只有可追溯的共享部件与事件时间吻合，才提高存储优</text>
+<text x="1528" y="414" font-size="17" font-weight="400" fill="#17364f">先级。</text>
+<rect x="1514" y="472" width="448" height="144" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="1528" y="499" font-size="19" font-weight="700" fill="#543c8b">DA／TA · 拟读取的测点</text>
+<text x="1528" y="526" font-size="17" font-weight="400" fill="#17364f">按服务及时间窗关联 A2A 接收/处理进度、DB2 缓冲</text>
+<text x="1528" y="550" font-size="17" font-weight="400" fill="#17364f">池事件和实际存储控制单元的端口与隔离状态。</text>
+<rect x="1514" y="645" width="448" height="129" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="1528" y="672" font-size="19" font-weight="700" fill="#543c8b">运维工单与责任组</text>
+<text x="1528" y="699" font-size="17" font-weight="400" fill="#17364f">向 TARGET 服务台及 DB2／存储责任组提交受影响服</text>
+<text x="1528" y="723" font-size="17" font-weight="400" fill="#17364f">务、异常时间线、候选责任域和缺证项。</text>
+<rect x="1514" y="804" width="448" height="136" rx="9" fill="#edf7f3" stroke="#a9cdbf"/>
+<text x="1528" y="831" font-size="19" font-weight="700" fill="#236b59">BA · 处置后业务签认</text>
+<text x="1528" y="858" font-size="17" font-weight="400" fill="#17364f">站点恢复由事件管理流程决定。核一致性、积压指令和</text>
+<text x="1528" y="882" font-size="17" font-weight="400" fill="#17364f">实际结算；缺端口或对象映射时保留待定。</text>
+<path d="M 1736 284 V 307" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1736 472 V 448" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1962 364 H 1971 V 685 H 1967" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1736 774 V 799" fill="none" stroke="#236b59" stroke-width="1.9" marker-end="url(#ops-approve)" stroke-dasharray="6 4"/>
+<path d="M 1450 339 h 8 V 339 H 1483 V 494 H 1509" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1019 480 h 8 V 548 H 1487 V 526 H 1509" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1450 607 h 8 V 607 H 1491 V 570 H 1509" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1514 875 H 1489 V 991 H 1455" fill="none" stroke="#236b59" stroke-width="1.9" marker-end="url(#ops-approve)" stroke-dasharray="6 4"/>
+<text x="1515" y="967" font-size="15" font-weight="700" fill="#543c8b">TARGET 未公开 AIOps 接入。交通银行 DataMaster 是独</text>
+<text x="1515" y="987" font-size="15" font-weight="700" fill="#543c8b">立案例。</text>
+<text x="1515" y="1013" font-size="13" font-weight="400" fill="#496279">案例〔S04〕 · 独立落地参照〔S19、S54〕</text>
+<text x="1510" y="1065" font-size="15" font-weight="400" fill="#496279">虚线表示建议接入与处置交接，左侧为原案例公开架构。</text>
 </g></svg>

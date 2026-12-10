@@ -1,5 +1,15 @@
-<svg width="476pt" height="360pt"
- viewBox="0.00 0.00 476.32 360.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="665" viewBox="0 0 1450 665" role="img" aria-labelledby="ops-title ops-description">
+<title id="ops-title">T3 · 浙江移动传输网排障和 AIOps 位置</title><desc id="ops-description">〔S10、S21〕项目方及 GSMA 披露的生产能力。</desc>
+<defs><marker id="ops-collect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7556a8"/></marker><marker id="ops-approve" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#236b59"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1" y="1" width="1448" height="663" rx="9" fill="white" stroke="#d7e4ed" stroke-dasharray="6 4"/>
+<rect x="19" y="15" width="1412" height="73" rx="9" fill="#132d43" stroke="none"/>
+<text x="40" y="59" font-size="30" font-weight="700" fill="white">T3 · 浙江移动传输网排障</text>
+<text x="40" y="122" font-size="19" font-weight="700" fill="#17364f">案例关系 / 业务与设备</text>
+<text x="927" y="122" font-size="19" font-weight="700" fill="#543c8b">公开部署 · AIOps 位置</text>
+<rect x="22" y="136" width="872" height="483" rx="12" fill="#f4f8fb" stroke="#dce6ef"/>
+<rect x="909" y="136" width="521" height="483" rx="12" fill="#f6f1fc" stroke="#ac97cb"/>
+<svg x="35" y="145" width="847" height="459" viewBox="0.00 0.00 476.32 360.32" preserveAspectRatio="xMidYMid meet">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 340.16)">
 <title>浙江移动｜承载网 AIOps 实际处置分支</title>
 <polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-340.16 456.16,-340.16 456.16,20.16 -20.16,20.16"/>
@@ -50,13 +60,13 @@
 <!-- B -->
 <g id="node2" class="node">
 <title>B</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M271.5,-216C271.5,-216 156.5,-216 156.5,-216 150.5,-216 144.5,-210 144.5,-204 144.5,-204 144.5,-192 144.5,-192 144.5,-186 150.5,-180 156.5,-180 156.5,-180 271.5,-180 271.5,-180 277.5,-180 283.5,-186 283.5,-192 283.5,-192 283.5,-204 283.5,-204 283.5,-210 277.5,-216 271.5,-216"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M271.5,-216C271.5,-216 156.5,-216 156.5,-216 150.5,-216 144.5,-210 144.5,-204 144.5,-204 144.5,-192 144.5,-192 144.5,-186 150.5,-180 156.5,-180 156.5,-180 271.5,-180 271.5,-180 277.5,-180 283.5,-186 283.5,-192 283.5,-192 283.5,-204 283.5,-204 283.5,-210 277.5,-216 271.5,-216"/>
 <text text-anchor="middle" x="214" y="-194.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">过滤、聚类和关联</text>
 </g>
 <!-- C -->
 <g id="node3" class="node">
 <title>C</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M292.5,-156C292.5,-156 135.5,-156 135.5,-156 129.5,-156 123.5,-150 123.5,-144 123.5,-144 123.5,-132 123.5,-132 123.5,-126 129.5,-120 135.5,-120 135.5,-120 292.5,-120 292.5,-120 298.5,-120 304.5,-126 304.5,-132 304.5,-132 304.5,-144 304.5,-144 304.5,-150 298.5,-156 292.5,-156"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M292.5,-156C292.5,-156 135.5,-156 135.5,-156 129.5,-156 123.5,-150 123.5,-144 123.5,-144 123.5,-132 123.5,-132 123.5,-126 129.5,-120 135.5,-120 135.5,-120 292.5,-120 292.5,-120 298.5,-120 304.5,-126 304.5,-132 304.5,-132 304.5,-144 304.5,-144 304.5,-150 298.5,-156 292.5,-156"/>
 <text text-anchor="middle" x="214" y="-134.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">模型和网络信息识别根因</text>
 </g>
 <!-- D -->
@@ -85,3 +95,20 @@
 </g>
 </g>
 </svg>
+<rect x="928" y="153" width="482" height="110" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="942" y="180" font-size="19" font-weight="700" fill="#543c8b">DA／TA · 输入证据</text>
+<text x="942" y="207" font-size="17" font-weight="400" fill="#17364f">已披露输入为承载网告警及可用于关联的网络信息。</text>
+<rect x="928" y="282" width="482" height="123" rx="9" fill="#eee6f9" stroke="#b6a1d3"/>
+<text x="942" y="309" font-size="19" font-weight="700" fill="#543c8b">AA · 传输网智能诊断</text>
+<text x="942" y="336" font-size="17" font-weight="400" fill="#17364f">运维应用过滤、聚类并识别根因，将配置类与设备类交给不</text>
+<text x="942" y="360" font-size="17" font-weight="400" fill="#17364f">同处置路径。</text>
+<rect x="928" y="425" width="482" height="121" rx="9" fill="#edf7f3" stroke="#a9cdbf"/>
+<text x="942" y="452" font-size="19" font-weight="700" fill="#236b59">BA · 责任人、处置与验收</text>
+<text x="942" y="479" font-size="17" font-weight="400" fill="#17364f">配置类用数字孪生验证后按适用范围修复；设备类给现场人</text>
+<text x="942" y="503" font-size="17" font-weight="400" fill="#17364f">员维修指引。</text>
+<path d="M 894 203 H 923" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)"/>
+<path d="M 1169 263 V 277" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)"/>
+<path d="M 1169 405 V 420" fill="none" stroke="#236b59" stroke-width="1.9" marker-end="url(#ops-approve)"/>
+<text x="929" y="574" font-size="15" font-weight="400" fill="#496279">紫框标出运维应用的关联对象。</text>
+<text x="26" y="644" font-size="14" font-weight="400" fill="#496279">〔S10、S21〕项目方及 GSMA 披露的生产能力。</text>
+</g></svg>

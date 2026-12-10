@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1086" viewBox="0 0 1480 1086" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1086" viewBox="0 0 2000 1086" role="img" aria-labelledby="ops-title ops-description">
+<title id="ops-title">医疗 · H1｜现网架构与 AIOps 接入</title><desc id="ops-description">该院披露了联合定位、迁移监控和人工调阅；未披露 AI 定界。 院方改造及复测〔S14、S58〕 · 合成测试工具〔S51〕</desc>
+<defs><marker id="ops-collect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7556a8"/></marker><marker id="ops-approve" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#236b59"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1" y="1" width="1998" height="1084" rx="9" fill="white" stroke="#d7e4ed" stroke-dasharray="6 4"/>
+<svg x="0" y="0" width="1480" height="1086" viewBox="0 0 1480 1086" preserveAspectRatio="xMidYMid meet">
 <title id="title">山东省肿瘤医院｜PACS 存储架构</title>
 <desc id="desc">以影像采集、阅片报告、归档为范围　│　2025–2026 年改造，按院方及 CHIMA 披露复绘。公开来源　S14 CHIMA 图 2、4、5、6 及迁移章节 · S58 山东省肿瘤医院项目公告</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#386e91"/></marker></defs>
@@ -124,4 +129,44 @@
 <text x="763" y="977" fill="#39517a" font-size="19" font-weight="700" text-anchor="start">运维入口</text>
 <text x="763" y="1000" fill="#17334c" font-size="16" font-weight="400" text-anchor="start">公开材料披露联合诊断、迁移监控、文件核对及人工调阅，未披露 AI 自动定界。</text>
 <text x="27" y="1066" fill="#415b70" font-size="15" font-weight="400" text-anchor="start">公开来源　S14 CHIMA 图 2、4、5、6 及迁移章节 · S58 山东省肿瘤医院项目公告</text>
+</g></svg>
+<rect x="1496" y="17" width="486" height="98" rx="9" fill="#4b377d" stroke="none"/>
+<text x="1519" y="48" font-size="16" font-weight="700" fill="#d9caf4">AIOps 在哪里</text>
+<text x="1519" y="82" font-size="28" font-weight="700" fill="white">AA · PACS 调阅定界</text>
+<text x="1519" y="103" font-size="16" font-weight="400" fill="#eee4ff">应用架构 AA · 运维侧／建议接入</text>
+<rect x="1495" y="129" width="487" height="912" rx="9" fill="#f6f1fc" stroke="#aa96c9" stroke-dasharray="6 4"/>
+<text x="1514" y="162" font-size="20" font-weight="700" fill="#543c8b">对照左侧业务、数据和基础设施测点</text>
+<rect x="1514" y="185" width="448" height="99" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="1528" y="212" font-size="19" font-weight="700" fill="#543c8b">业务触发</text>
+<text x="1528" y="239" font-size="17" font-weight="400" fill="#17364f">分开观察上传、在线阅片和历史回读</text>
+<rect x="1514" y="312" width="448" height="131" rx="9" fill="#eee6f9" stroke="#b6a1d3"/>
+<text x="1528" y="339" font-size="19" font-weight="700" fill="#543c8b">AA · AIOps 的诊断</text>
+<text x="1528" y="366" font-size="17" font-weight="400" fill="#17364f">上传积压但在线读正常，优先核上传链。在线及历史同</text>
+<text x="1528" y="390" font-size="17" font-weight="400" fill="#17364f">时慢，核公共路径；只老片慢时核历史池与对应文件路</text>
+<text x="1528" y="414" font-size="17" font-weight="400" fill="#17364f">径。</text>
+<rect x="1514" y="472" width="448" height="144" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="1528" y="499" font-size="19" font-weight="700" fill="#543c8b">DA／TA · 拟读取的测点</text>
+<text x="1528" y="526" font-size="17" font-weight="400" fill="#17364f">用获准的合成检查获取上传和阅片结果；按脱敏检查标</text>
+<text x="1528" y="550" font-size="17" font-weight="400" fill="#17364f">识对齐 PACS 应用等待、业务网与独立存储网、全闪和</text>
+<text x="1528" y="574" font-size="17" font-weight="400" fill="#17364f">混闪资源。</text>
+<rect x="1514" y="645" width="448" height="129" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="1528" y="672" font-size="19" font-weight="700" fill="#543c8b">运维工单与责任组</text>
+<text x="1528" y="699" font-size="17" font-weight="400" fill="#17364f">向信息中心输出受影响环节、核查对象和缺证项，分别</text>
+<text x="1528" y="723" font-size="17" font-weight="400" fill="#17364f">交 PACS、网络或存储责任人。</text>
+<rect x="1514" y="804" width="448" height="136" rx="9" fill="#edf7f3" stroke="#a9cdbf"/>
+<text x="1528" y="831" font-size="19" font-weight="700" fill="#236b59">BA · 处置后业务签认</text>
+<text x="1528" y="858" font-size="17" font-weight="400" fill="#17364f">影像科从临床入口验证在线和历史检查的完整图组。由</text>
+<text x="1528" y="882" font-size="17" font-weight="400" fill="#17364f">业务方签认，设备可用与业务恢复分别计时。</text>
+<path d="M 1736 284 V 307" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1736 472 V 448" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1962 364 H 1971 V 685 H 1967" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1736 774 V 799" fill="none" stroke="#236b59" stroke-width="1.9" marker-end="url(#ops-approve)" stroke-dasharray="6 4"/>
+<path d="M 1019 339 h 8 V 417 H 1483 V 494 H 1509" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1019 479 h 8 V 546 H 1487 V 526 H 1509" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1450 606 h 8 V 606 H 1491 V 570 H 1509" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1514 875 H 1489 V 991 H 1455" fill="none" stroke="#236b59" stroke-width="1.9" marker-end="url(#ops-approve)" stroke-dasharray="6 4"/>
+<text x="1515" y="967" font-size="15" font-weight="700" fill="#543c8b">该院披露了联合定位、迁移监控和人工调阅；未披露 AI 定</text>
+<text x="1515" y="987" font-size="15" font-weight="700" fill="#543c8b">界。</text>
+<text x="1515" y="1013" font-size="13" font-weight="400" fill="#496279">院方改造及复测〔S14、S58〕 · 合成测试工具〔S51〕</text>
+<text x="1510" y="1065" font-size="15" font-weight="400" fill="#496279">虚线表示建议接入与处置交接，左侧为原案例公开架构。</text>
 </g></svg>

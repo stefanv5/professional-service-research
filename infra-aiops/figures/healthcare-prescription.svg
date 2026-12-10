@@ -1,5 +1,15 @@
-<svg width="411pt" height="253pt"
- viewBox="0.00 0.00 411.32 253.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="665" viewBox="0 0 1450 665" role="img" aria-labelledby="ops-title ops-description">
+<title id="ops-title">H2 · 两处数据中心停机与纸面处方和 AIOps 位置</title><desc id="ops-description">〔S16、S17〕停机及纸面运行公开；AIOps 核查为建议。</desc>
+<defs><marker id="ops-collect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7556a8"/></marker><marker id="ops-approve" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#236b59"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1" y="1" width="1448" height="663" rx="9" fill="white" stroke="#d7e4ed" stroke-dasharray="6 4"/>
+<rect x="19" y="15" width="1412" height="73" rx="9" fill="#132d43" stroke="none"/>
+<text x="40" y="59" font-size="30" font-weight="700" fill="white">H2 · 两处数据中心停机与纸面处方</text>
+<text x="40" y="122" font-size="19" font-weight="700" fill="#17364f">案例关系 / 业务与设备</text>
+<text x="927" y="122" font-size="19" font-weight="700" fill="#543c8b">建议接入 · AIOps 位置</text>
+<rect x="22" y="136" width="872" height="483" rx="12" fill="#f4f8fb" stroke="#dce6ef"/>
+<rect x="909" y="136" width="521" height="483" rx="12" fill="#f6f1fc" stroke="#ac97cb" stroke-dasharray="6 4"/>
+<svg x="35" y="145" width="847" height="459" viewBox="0.00 0.00 411.32 253.32" preserveAspectRatio="xMidYMid meet">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 233.16)">
 <title>伦敦 Guy’s and St Thomas’｜电子处方中断</title>
 <polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-233.16 391.16,-233.16 391.16,20.16 -20.16,20.16"/>
@@ -39,13 +49,13 @@
 <!-- C -->
 <g id="node3" class="node">
 <title>C</title>
-<path fill="#fff0e4" stroke="#c57a49" stroke-width="1.3" d="M359,-169C359,-169 216,-169 216,-169 210,-169 204,-163 204,-157 204,-157 204,-145 204,-145 204,-139 210,-133 216,-133 216,-133 359,-133 359,-133 365,-133 371,-139 371,-145 371,-145 371,-157 371,-157 371,-163 365,-169 359,-169"/>
+<path fill="#fff0e4" stroke="#7556a8" stroke-width="1.3" d="M359,-169C359,-169 216,-169 216,-169 210,-169 204,-163 204,-157 204,-157 204,-145 204,-145 204,-139 210,-133 216,-133 216,-133 359,-133 359,-133 365,-133 371,-139 371,-145 371,-145 371,-157 371,-157 371,-163 365,-169 359,-169"/>
 <text text-anchor="middle" x="287.5" y="-147.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">热浪影响两处数据中心</text>
 </g>
 <!-- D -->
 <g id="node4" class="node">
 <title>D</title>
-<path fill="#fff0e4" stroke="#c57a49" stroke-width="1.3" d="M352,-97C352,-97 223,-97 223,-97 217,-97 211,-91 211,-85 211,-85 211,-73 211,-73 211,-67 217,-61 223,-61 223,-61 352,-61 352,-61 358,-61 364,-67 364,-73 364,-73 364,-85 364,-85 364,-91 358,-97 352,-97"/>
+<path fill="#fff0e4" stroke="#7556a8" stroke-width="1.3" d="M352,-97C352,-97 223,-97 223,-97 217,-97 211,-91 211,-85 211,-85 211,-73 211,-73 211,-67 217,-61 223,-61 223,-61 352,-61 352,-61 358,-61 364,-67 364,-73 364,-73 364,-85 364,-85 364,-91 358,-97 352,-97"/>
 <text text-anchor="middle" x="287.5" y="-75.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">电子处方和发药受阻</text>
 </g>
 <!-- E -->
@@ -56,3 +66,21 @@
 </g>
 </g>
 </svg>
+<rect x="928" y="153" width="482" height="110" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="942" y="180" font-size="19" font-weight="700" fill="#543c8b">DA／TA · 输入证据</text>
+<text x="942" y="207" font-size="17" font-weight="400" fill="#17364f">获准的设施环境、可达性和接口状态；恢复后由药房核对停</text>
+<text x="942" y="231" font-size="17" font-weight="400" fill="#17364f">机记录。</text>
+<rect x="928" y="282" width="482" height="123" rx="9" fill="#eee6f9" stroke="#b6a1d3"/>
+<text x="942" y="309" font-size="19" font-weight="700" fill="#543c8b">AA · 电子接口中断与恢复核查</text>
+<text x="942" y="336" font-size="17" font-weight="400" fill="#17364f">提示共同故障、接口未恢复与待人工复核，保留缺证与时间</text>
+<text x="942" y="360" font-size="17" font-weight="400" fill="#17364f">线。</text>
+<rect x="928" y="425" width="482" height="121" rx="9" fill="#edf7f3" stroke="#a9cdbf"/>
+<text x="942" y="452" font-size="19" font-weight="700" fill="#236b59">BA · 责任人、处置与验收</text>
+<text x="942" y="479" font-size="17" font-weight="400" fill="#17364f">信息中心处置技术故障，药房和临床签认发药状态；不自动</text>
+<text x="942" y="503" font-size="17" font-weight="400" fill="#17364f">重发处方。</text>
+<path d="M 894 203 H 923" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1169 263 V 277" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1169 405 V 420" fill="none" stroke="#236b59" stroke-width="1.9" marker-end="url(#ops-approve)" stroke-dasharray="6 4"/>
+<text x="929" y="574" font-size="15" font-weight="400" fill="#496279">紫框标出候选取证对象。虚线表示接入设计。</text>
+<text x="26" y="644" font-size="14" font-weight="400" fill="#496279">〔S16、S17〕停机及纸面运行公开；AIOps 核查为建议。</text>
+</g></svg>

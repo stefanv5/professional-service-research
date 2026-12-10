@@ -1,5 +1,15 @@
-<svg width="498pt" height="458pt"
- viewBox="0.00 0.00 498.32 458.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="665" viewBox="0 0 1450 665" role="img" aria-labelledby="ops-title ops-description">
+<title id="ops-title">M2 · 广汽因湃按码检索与质检归档和 AIOps 位置</title><desc id="ops-description">〔S12、S57〕质检与数据管理公开；运维诊断为建议。</desc>
+<defs><marker id="ops-collect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7556a8"/></marker><marker id="ops-approve" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#236b59"/></marker></defs>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1" y="1" width="1448" height="663" rx="9" fill="white" stroke="#d7e4ed" stroke-dasharray="6 4"/>
+<rect x="19" y="15" width="1412" height="73" rx="9" fill="#132d43" stroke="none"/>
+<text x="40" y="59" font-size="30" font-weight="700" fill="white">M2 · 广汽因湃按码检索与质检归档</text>
+<text x="40" y="122" font-size="19" font-weight="700" fill="#17364f">案例关系 / 业务与设备</text>
+<text x="927" y="122" font-size="19" font-weight="700" fill="#543c8b">建议接入 · AIOps 位置</text>
+<rect x="22" y="136" width="872" height="483" rx="12" fill="#f4f8fb" stroke="#dce6ef"/>
+<rect x="909" y="136" width="521" height="483" rx="12" fill="#f6f1fc" stroke="#ac97cb" stroke-dasharray="6 4"/>
+<svg x="35" y="145" width="847" height="459" viewBox="0.00 0.00 498.32 458.32" preserveAspectRatio="xMidYMid meet">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 438.16)">
 <title>广汽因湃｜质检图从哪里来，质量人员怎样回查</title>
 <polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-438.16 478.16,-438.16 478.16,20.16 -20.16,20.16"/>
@@ -47,19 +57,19 @@
 <!-- B -->
 <g id="node2" class="node">
 <title>B</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M279,-313C279,-313 179,-313 179,-313 173,-313 167,-307 167,-301 167,-301 167,-289 167,-289 167,-283 173,-277 179,-277 179,-277 279,-277 279,-277 285,-277 291,-283 291,-289 291,-289 291,-301 291,-301 291,-307 285,-313 279,-313"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M279,-313C279,-313 179,-313 179,-313 173,-313 167,-307 167,-301 167,-301 167,-289 167,-289 167,-283 173,-277 179,-277 179,-277 279,-277 279,-277 285,-277 291,-283 291,-289 291,-289 291,-301 291,-301 291,-307 285,-313 279,-313"/>
 <text text-anchor="middle" x="229" y="-291.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">工控机视觉检测</text>
 </g>
 <!-- C -->
 <g id="node3" class="node">
 <title>C</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M316.5,-241C316.5,-241 141.5,-241 141.5,-241 135.5,-241 129.5,-235 129.5,-229 129.5,-229 129.5,-217 129.5,-217 129.5,-211 135.5,-205 141.5,-205 141.5,-205 316.5,-205 316.5,-205 322.5,-205 328.5,-211 328.5,-217 328.5,-217 328.5,-229 328.5,-229 328.5,-235 322.5,-241 316.5,-241"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M316.5,-241C316.5,-241 141.5,-241 141.5,-241 135.5,-241 129.5,-235 129.5,-229 129.5,-229 129.5,-217 129.5,-217 129.5,-211 135.5,-205 141.5,-205 141.5,-205 316.5,-205 316.5,-205 322.5,-205 328.5,-211 328.5,-217 328.5,-217 328.5,-229 328.5,-229 328.5,-235 322.5,-241 316.5,-241"/>
 <text text-anchor="middle" x="229" y="-219.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">OceanStor Pacific 集中保存</text>
 </g>
 <!-- D -->
 <g id="node4" class="node">
 <title>D</title>
-<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M309.5,-169C309.5,-169 148.5,-169 148.5,-169 142.5,-169 136.5,-163 136.5,-157 136.5,-157 136.5,-145 136.5,-145 136.5,-139 142.5,-133 148.5,-133 148.5,-133 309.5,-133 309.5,-133 315.5,-133 321.5,-139 321.5,-145 321.5,-145 321.5,-157 321.5,-157 321.5,-163 315.5,-169 309.5,-169"/>
+<path fill="#edf4f8" stroke="#7556a8" stroke-width="1.3" d="M309.5,-169C309.5,-169 148.5,-169 148.5,-169 142.5,-169 136.5,-163 136.5,-157 136.5,-157 136.5,-145 136.5,-145 136.5,-139 142.5,-133 148.5,-133 148.5,-133 309.5,-133 309.5,-133 315.5,-133 321.5,-139 321.5,-145 321.5,-145 321.5,-157 321.5,-157 321.5,-163 315.5,-169 309.5,-169"/>
 <text text-anchor="middle" x="229" y="-147.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">DME 提供数据管理和检索</text>
 </g>
 <!-- E -->
@@ -76,3 +86,21 @@
 </g>
 </g>
 </svg>
+<rect x="928" y="153" width="482" height="110" rx="9" fill="#ffffff" stroke="#d9cdea"/>
+<text x="942" y="180" font-size="19" font-weight="700" fill="#543c8b">DA／TA · 输入证据</text>
+<text x="942" y="207" font-size="17" font-weight="400" fill="#17364f">按条码和工位核应产清单、上传状态、存储对象及检索/留</text>
+<text x="942" y="231" font-size="17" font-weight="400" fill="#17364f">存结果。</text>
+<rect x="928" y="282" width="482" height="123" rx="9" fill="#eee6f9" stroke="#b6a1d3"/>
+<text x="942" y="309" font-size="19" font-weight="700" fill="#543c8b">AA · 条码图组缺图定界</text>
+<text x="942" y="336" font-size="17" font-weight="400" fill="#17364f">确定第一处差异，区分未采集、未上传、对象读写问题和搜</text>
+<text x="942" y="360" font-size="17" font-weight="400" fill="#17364f">索缺失。</text>
+<rect x="928" y="425" width="482" height="121" rx="9" fill="#edf7f3" stroke="#a9cdbf"/>
+<text x="942" y="452" font-size="19" font-weight="700" fill="#236b59">BA · 责任人、处置与验收</text>
+<text x="942" y="479" font-size="17" font-weight="400" fill="#17364f">工控、采集、存储或索引维护团队处理；质量人员回查原条</text>
+<text x="942" y="503" font-size="17" font-weight="400" fill="#17364f">码。</text>
+<path d="M 894 203 H 923" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1169 263 V 277" fill="none" stroke="#7556a8" stroke-width="1.9" marker-end="url(#ops-collect)" stroke-dasharray="6 4"/>
+<path d="M 1169 405 V 420" fill="none" stroke="#236b59" stroke-width="1.9" marker-end="url(#ops-approve)" stroke-dasharray="6 4"/>
+<text x="929" y="574" font-size="15" font-weight="400" fill="#496279">紫框标出候选取证对象。虚线表示接入设计。</text>
+<text x="26" y="644" font-size="14" font-weight="400" fill="#496279">〔S12、S57〕质检与数据管理公开；运维诊断为建议。</text>
+</g></svg>
