@@ -5,6 +5,7 @@
 每个领域先基于官方和客户资料展开业务路径，再从底层存储、访问接口、数据库或平台画到上层应用。客户案例沿同一条链交代实际问题、现网处置和 AIOps 证据。用 BA、AA、DA、TA 核对归属。外部资料统一列于末尾。
 
 - [第一章｜客户业务架构与存储运维洞察](#industry)
+  - [运维管理平台、指标和采集协议](#16-存储运维管理平台与采集链路)
 - [第二章｜存储 AIOps 的生产证据和能力对标](#market)
 - [第三章｜存储专业服务实施和验收](#delivery)
 - [附录｜公开资料](#sources)
@@ -294,6 +295,110 @@ TOGAF 用来核对同一客户的关系。BA 是参与者、任务与业务结�
 
 这些案例优先支持只读诊断、事实核验和人工复核。按对象建立依赖与事件记录后，再比较规则和 AI 是否减少取证时间、误派或漏判。设备动作与业务验收沿客户已有职责执行。
 
+## 1.6 存储运维管理平台与采集链路
+
+前面的四张架构图均补有「运维采集」视图。绿色条写客户已公开的现网能力，紫色链路写可实施的参考接入。看板上每条指标必须能回到设备、共享、卷、作业或业务探针。当前公开资料不能确认八个案例使用 Grafana 或 Prometheus。
+
+### 1.6.1 管理、采集、看板与工单如何连接
+
+| 环节 | 适合的组件 | 连接方式及交付物 |
+|---|---|---|
+| 原厂资源管理 | DME、存储 DeviceManager、GoldenDB 管理台、Veeam 或客户现有运维平台 | 设备或作业管理负责维护资源拓扑、告警和操作记录。可通过适配的北向 HTTPS REST 读状态和历史指标。对只支持 SNMP 的设备，核对型号、MIB 和监控权限后，可用只读 SNMPv3 采集。HTTP Metrics 与 SNMP 由不同一跳承载。〔S36、S79、S82、S83〕 |
+| 主机和业务采集 | 节点采集器、DB 只读驱动、设备适配器、只读业务探针 | Linux 节点可用 node_exporter，数据库经数据库客户端只读 SQL，PACS 文件访问走现场数据路径，探针结果单独暴露。具有应用埋点时，可将指标、日志或追踪经 OTLP/gRPC 或 OTLP/HTTP 发给 Collector。〔S74、S75、S76、S86、S87〕 |
+| 时序、看板 | Prometheus 或客户已有的等价能力；Grafana 可作统一视图 | Prometheus 经 HTTP(S) 定时拉取节点或适配器的 `/metrics`。Grafana 经 Prometheus HTTP 查询 API 读指标和时间序列，统一展示主机、数据库、存储和业务探针。设备厂商管理平台仍保留原生告警与操作能力。〔S73、S74〕 |
+| 告警与运维动作 | Prometheus 规则、Alertmanager、环境已有事件管理或 ITSM，按需要引入 AIOps | 规则生成告警，Alertmanager 按资源和故障窗分组并路由，可通过 HTTPS Webhook 或客户工单接口交接。AIOps 从时序、日志、拓扑和现有告警做只读取证并生成证据卡。切换、扩容和恢复按客户原有审批与平台执行。〔S19、S49〕 |
+
+**协议要按每一跳写。** 以 PACS 为例，设备或应用与 PACS 的影像交换可用 DICOM 或 HTTPS DICOMweb；山东案例的应用文件访问采用 SMB，存储集群节点间使用 RoCEv2。监控另外通过管理 API、主机只读统计和探针获得数据，之后再走 HTTP(S) 到时序库。广发的 BGP、OSPF、NQA 属于 NAS 访问路径，这些机制的状态作为运维证据。〔S14、S61、S72、S86〕
+
+### 1.6.2 金融运维接口与指标
+
+#### F2 欧洲央行 TARGET
+
+**公开现网。** 复盘披露 4CB 与原厂共同复核监控及故障。现网平台名、采集接口和协议未公开。〔S04〕
+
+| 采集对象 | 指标或事件 | 接入方式（参考） | 看板与处置如何使用 |
+|---|---|---|---|
+| 结算报文 | 积压条数、最旧消息年龄（秒）、拒绝数。 | 受权业务接口／指标代理，按服务、队列和故障窗保留计数。 | 两套服务先后受影响时，确认各自的业务影响和积压消化。 |
+| DB2 实例／缓冲池 | 物理读增量、累计物理读耗时增量、实例状态。IBM 文档项可选 `POOL_DATA_P_READS`、`POOL_READ_TIME`。 | 只读 SQL via DB2 驱动调用 `MON_GET_BUFFERPOOL`，适配器再输出 `/metrics`。计数的分子和分母必须同口径，不能直接把 `POOL_READ_TIME` 除以单一数据页读次数来代表阵列时延。〔S76〕 | 与服务时窗和设备 I/O 并排显示。DB2 读耗时包含应用侧路径，不判作阵列单点。 |
+| 控制单元／端口 | 端口链路状态、异常与隔离事件、设备侧读写时延（毫秒）和队列（有支持时）。 | 原厂管理 HTTPS REST、受支持的 SNMPv3 或原厂日志。ECB 设备型号和管理接口未公开，字段须确认。〔S04、S79〕 | 同一设备映射成立时，合并两条服务告警。缺端口证据时保留数据库到存储的候选原因。 |
+
+#### F1 广发证券
+
+**公开现网。** 披露存储 AI 可视化平台监控资源、容器和数据流，另有 SMART 预警。平台商品名、采样 API 及看板未公开。〔S61〕
+
+| 采集对象 | 指标或事件 | 接入方式（参考） | 看板与处置如何使用 |
+|---|---|---|---|
+| 应用与卷 | PVC 状态、PV 绑定对象、卷可用量（字节，可提供时）、受控挂载点读探针成功率。 | kube-state-metrics 读 Kubernetes API；对 CSI 支持的卷，通过 kubelet 取得卷统计；探针在批准的 NAS 分享路径执行。〔S77、S78〕 | 以 Pod 所用的 PVC/PV 对应共享与业务 VIP，区分资源供给、挂载、连通和实际文件访问。 |
+| 阵列、VIP 与保护 | 前端读写时延、IOPS、端口状态、复制对状态与告警；VIP 连通或路由探活事件。 | DME 适配后北向 API 或原厂设备端口管理接口，支持时用 HTTPS REST；BGP/OSPF/NQA 是业务路径侧机制，管理面读状态。〔S36、S61〕 | PVC 已绑定但应用读失败，检查 VIP 路径和两端探针。另核对复制状态，不用 SMART 告警推断应用受影响。 |
+
+### 1.6.3 运营商运维接口与指标
+
+#### T1 河北移动
+
+**公开现网。** 2022 披露切换编排。2024 GoldenDB B 集群具备告警和资源管理，产品白皮书接口与客户现网接口分开。〔S07、S69、S82〕
+
+| 采集对象 | 指标或事件 | 接入方式（参考） | 看板与处置如何使用 |
+|---|---|---|---|
+| 两中心主机／共享 | 有效挂载数、已完成受控测试文件读成功率、打开耗时（毫秒）、共享服务时延。 | 两端授权主机做 `findmnt` 与读探针；结果经 HTTPS `/metrics`；共享指标从厂商支持的管理接口读取。实际文件协议未披露。〔S07、S74〕 | 一端文件读失败、双端慢或双端正常分开归因。读测试保留地市、处理环节、端别与批准的共享标识。 |
+| 计费队列与 B 集群 | 各环节文件数和最旧文件年龄、GoldenDB 每秒事务数/查询数、平均响应时长及慢 SQL 统计。 | 应用指标 API 或埋点；GoldenDB V6 产品公开具备 API 拉取与 Kafka、Prometheus 对接能力，具体暴露方式、客户版本及使用情况须核对。〔S69、S82〕 | 共享双端可读而队列停滞时，把工单送消费或数据库维护方。 |
+| 切换动作 | 开始、脚本结果、接管后文件可读、后续消费和补处理完成。 | 通过现有切换平台记录或已授权的工单接口采集事件，客户协议未披露。〔S07〕 | 把脚本成功与两端可读和业务补处理独立确认。 |
+
+#### T2 One New Zealand
+
+**公开现网。** 客户明确 Veeam 告警入基础设施看板与事件平台，未公开看板品牌、Veeam ONE 部署或接口。〔S62〕
+
+| 采集对象 | 指标或事件 | 接入方式（参考） | 看板与处置如何使用 |
+|---|---|---|---|
+| 备份平台／仓库 | 会话状态、开始结束时间和恢复阶段；仓库空间；最近可验证恢复点年龄。 | 例如支持的 VBR 版本可用 HTTPS REST `GET /api/v1/sessions` 读取会话；仓库余量、恢复点时间和任务字段按版本及校验记录接入。API 是产品能力。〔S83〕 | 备份完成但最近恢复未验证，工单保留「可恢复性待验证」。 |
+| 恢复目标 | 每阶段读写耗时、目标数据库打开结果、报表复核完成时间。 | 仓库或目标导出器 + DB 校验 + 工单事件；保留独立的备份与恢复会话 ID。 | 按读源、写目标、数据库恢复和报表可用逐段核算。约 48 小时只代表公开的该次恢复。〔S62〕 |
+
+### 1.6.4 智能制造运维接口与指标
+
+#### M1 丰田
+
+**公开现网。** 公告披露例行数据库维护和空间耗尽，未公开监控平台、操作系统或采集接口。〔S11〕
+
+| 采集对象 | 指标或事件 | 接入方式（参考） | 看板与处置如何使用 |
+|---|---|---|---|
+| 服务器／实际维护卷 | 可用字节、可用 inode（适用时）、只读状态、作业前后增量。Linux 示例 `node_filesystem_avail_bytes`、`node_filesystem_files_free`。 | 按现场 OS 选择；在 Linux 用 node_exporter 的文件系统与磁盘统计采集器，Prometheus 拉取 `/metrics`。用 sysstat `iostat` 复核块设备。〔S48、S75〕 | 锁定维护写入目录及实际挂载，不用整机汇总掩盖目标卷不足。 |
+| DB 维护和备用 | 预计临时空间、实际峰值、作业时间窗、备用是否独立于当前故障域。 | 数据库作业/API 字段或经过批准的作业日志；运维台账给出主备映射。未公开 DB 引擎，现场选驱动。 | 维护前检查峰值预算和备用。恢复后分别验数据库写入与零件订单可处理。 |
+
+#### M2 广汽因湃
+
+**公开现网。** 披露河图采集、Pacific 集中存储和 iMaster DME 检索与生命周期策略。现网监控管道与指标 API 未公开。〔S12、S57〕
+
+| 采集对象 | 指标或事件 | 接入方式（参考） | 看板与处置如何使用 |
+|---|---|---|---|
+| 河图／质检文件 | 上传成功率、待上传图像数、最旧积压年龄（秒）、经批准的样本可读率和索引覆盖率。 | 河图日志/API、DME 检索结果与只读抽检。逐条条码保存在受控明细；指标标签使用工序、来源类别和存储池。〔S12、S57〕 | 区分没上传、未按策略留存、索引遗漏和文件读失败。 |
+| Pacific 容量与生命周期 | 可用字节、每日净增量与到期清理量，按产品实际提供的数据层取样。 | 候选为管理 HTTPS REST。公开集成插件用 `/system_capacity` 读系统容量，可用于接口选型；按设备版本与支持范围确认。源别的留存策略与过期行为另取。〔S36、S84〕 | 用趋势按来源估容量窗口，和条码抽检的业务结果对齐。 |
+
+### 1.6.5 医疗运维接口与指标
+
+#### H1 山东省肿瘤医院
+
+**公开现网。** 披露迁移可视化监控进度、速率、告警，自动核对文件数、容量和校验和。商品名及上报协议未公开。〔S14、S58〕
+
+| 采集对象 | 指标或事件 | 接入方式（参考） | 看板与处置如何使用 |
+|---|---|---|---|
+| PACS／临床调阅 | 查询成功率、取图成功率、授权样本取图耗时（秒）。P95 在具备足够样本与统一口径时统计。 | 按支持选 DCMTK 的 DICOM DIMSE 查询/调取，或通过 HTTPS 对接 DICOMweb QIDO-RS/WADO-RS；采集结果经独立 `/metrics` 暴露。〔S51、S86〕 | 业务路径探针用于真实阅片；患者标识和影像标识不进入指标标签。 |
+| SMB 客户端／池 | 共享请求失败变化、实际会话、在线池及归档池读写时延和吞吐。 | Linux CIFS 客户端可从 `/proc/fs/cifs/Stats` 读每挂载统计；Windows 用批准的主机性能采集。阵列走管理 API。客户 SMB 是数据协议。〔S14、S85〕 | 临床慢时对照 SMB 请求错误和在线池时延，同时核后台归档和迁移。 |
+| 迁移任务 | 迁移文件数、速率、校验差异、异常与抽样阅片。 | 现有迁移系统看板/任务日志，接入方式未披露。〔S14、S58〕 | 确认文件数、容量和 MD5/SHA 一致，再核临床端抽样能否读取。 |
+
+#### H2 南京鼓楼医院
+
+**公开现网。** 披露统一管理与实际归档改善，未公开 Grafana、上报协议、导出节奏和指标清单。〔S63〕
+
+| 采集对象 | 指标或事件 | 接入方式（参考） | 看板与处置如何使用 |
+|---|---|---|---|
+| 归档任务与在线池 | 未归档文件数、最旧文件年龄、归档作业时长、在线池容量变化、净释放量。 | 按 PACS 作业日志/受支持 API 与存储管理接口取数，再由适配器以 `/metrics` 输出。按同一业务日窗口关联。现网接入未披露。〔S63、S74〕 | 归档作业结束后检查在线余量是否真实改善，按净增长决定是否升级容量风险。 |
+| 归档影像读取 | 冷历史影像查询及取图成功率和耗时。 | 经批准的 PACS 查询/取图探针，视版本选 DICOM 或 HTTPS DICOMweb，指标与业务请求明细分存。〔S51、S86〕 | 确保已释放空间的数据仍可调阅；如取图失败先定位归档层或索引。 |
+
+### 1.6.6 接入验收
+
+- 建立「业务服务或任务 → 主机或实例 → PVC、共享或卷 → 池、控制单元或备份仓库」映射。用 `site`、`service`、`resource_id`、时间戳或作业 ID 串起证据。每个数据点保留单位、采样来源和缺测状态。
+- 从现场允许的 1 个测试对象开始比对设备原始值与 Grafana 结果。按已知正常、真实异常或批准的演练分别验证指标、趋势、告警、工单到复测的交接。检查采集失败与业务值为零能否区分。
+- 告警保留业务影响、对象、时间窗、原始证据和下一动作负责人。敏感业务明细留在受控的业务系统或事件库，时序只保留运维所需维度。出现证据缺口时明确缺失数据，而不是填默认值后自动定界。
+
 <a id="market"></a>
 
 # 第二章　存储 AIOps 的生产证据和能力对标
@@ -396,6 +501,7 @@ TOGAF 用来核对同一客户的关系。BA 是参与者、任务与业务结�
 | DME / DME IQ | 受管对象健康、容量、性能、故障告警，DME IQ 云端风险与原厂服务入口 | 验证型号、版本、字段与对象级颗粒度后做存储证据和原厂支持。云端连接按现场策略〔S36、S37〕 |
 | 厂商原生管理 / NetApp Harvest | 指定存储版型的容量和性能时间序列输出；适配 NetApp 才使用 Harvest | 留存按设备对象查得的采样时间和统计口径，逐项确认第三方采集支持〔S26、S47〕 |
 | sysstat iostat | 主机块设备的等待时长、吞吐、队列长度等 | 将主机设备映射到底层卷，关联同窗设备时延。NAS 按客户系统使用实际挂载与探针，避免用门限把主机等待直接判作阵列故障〔S48〕 |
+| Prometheus 与 Grafana | 适配器和主机 `/metrics` 拉取、PromQL 查询及客户看板 | 按设备、卷或共享、站点和业务时间窗验证图表与原始值一致。现场接入见[第 1.6 节](#16-存储运维管理平台与采集链路)〔S73、S74、S75〕 |
 | Prometheus Alertmanager | 告警合并、去重、路由与抑制 | 统计被合并后的工单数、重复单和漏路由，算法定界由分析层实现〔S49〕 |
 | AWX | 审批后的作业模板执行、状态和日志 | 将批准、设备任务、动作结果和复测关联。仅在设备厂商支持的方式与权限范围调用〔S50〕 |
 | DCMTK | 用受控样本执行 DICOM 查询、发送和调取并取得结果 | 为 PACS 业务复测提供证据，存储后端独立观察 NAS 和池，遵循样本授权〔S51〕 |
@@ -475,3 +581,16 @@ TOGAF 用来核对同一客户的关系。BA 是参与者、任务与业务结�
 | S70 | [OPC Foundation｜OPC UA ISA-95 通用对象模型，概念章节](https://reference.opcfoundation.org/specs/OPC-10030/4) | ERP 层、制造运营管理层和自动化控制层的功能分工。 |
 | S71 | [AWS｜Eigen 工业视觉质量架构图](https://d1.awsstatic.com/solutions/guidance/architecture-diagrams/predictive-quality-with-eigen-on-aws.pdf) | 说明现场设备、边缘采集、质量数据存储与追溯的一种参考实现。 |
 | S72 | [IHE｜Scheduled Workflow 影像工作流](https://wiki.ihe.net/index.php/Scheduled_Workflow) | 登记、开单、RIS 排程、DICOM 设备工作列表、存储责任交接和阅片。 |
+| S73 | [Grafana｜Prometheus 数据源](https://grafana.com/docs/grafana/latest/datasources/prometheus/) | Grafana 从 Prometheus 兼容查询接口获取数据。 |
+| S74 | [Prometheus｜概览](https://prometheus.io/docs/introduction/overview/) · [HTTP 查询接口](https://prometheus.io/docs/prometheus/latest/querying/api/) | 按 HTTP 拉取时序与查询的基本机制。 |
+| S75 | [Prometheus｜node_exporter 采集器](https://github.com/prometheus/node_exporter/blob/master/README.md) | 核对 Linux 文件系统、磁盘、挂载统计及文本指标采集能力。 |
+| S76 | [IBM｜Db2 数据对象监控](https://www.ibm.com/docs/en/db2-warehouse?topic=monitoring-data-objects-using-table-functions) · [缓冲池指标字段](https://www.ibm.com/docs/pl/db2/11.5.x?topic=functions-mon-get-bufferpool-get-buffer-pool-metrics) | Db2 提供对象监控函数，包括 MON_GET_BUFFERPOOL。 |
+| S77 | [Kubernetes｜kube-state-metrics PVC 指标](https://github.com/kubernetes/kube-state-metrics/blob/main/docs/metrics/storage/persistentvolumeclaim-metrics.md) | PVC 绑定状态及容量请求元数据。 |
+| S78 | [Kubernetes｜官方 Metrics Reference](https://kubernetes.io/docs/reference/instrumentation/metrics/) | kubelet 的卷可用量和容量等指标。 |
+| S79 | [Prometheus｜SNMP Exporter](https://github.com/prometheus/snmp_exporter) | 从 SNMP 设备读取支持的 OID 并导出给 Prometheus。 |
+| S82 | [中兴通讯｜GoldenDB V6 技术白皮书，监控告警章节](https://www.zte.com.cn/content/dam/zte-site/res-www-zte-com-cn/goldendb/260423-%E5%86%85%E5%AE%B9%E6%9B%B4%E6%96%B0%E7%B4%A0%E6%9D%90/%E4%B8%AD%E5%85%B4%E9%80%9A%E8%AE%AFGoldenDB%E6%95%B0%E6%8D%AE%E5%BA%93V6%E6%8A%80%E6%9C%AF%E7%99%BD%E7%9A%AE%E4%B9%A6.pdf#page=64) | 交易、SQL 与告警指标，以及 API、Kafka 和 Prometheus 对接作为产品能力。 |
+| S83 | [Veeam｜Backup & Replication 13 REST API，会话](https://helpcenter.veeam.com/references/vbr/13/rest/1.3-rev3/tag/Sessions/index.html) | 按版本查询备份、恢复和其他作业会话的产品接口。 |
+| S84 | [Linuxfabrik｜OceanStor Pacific 系统采集插件](https://linuxfabrik.github.io/monitoring-plugins/check-plugins/huawei-pacific-system/) | 公开集成例说明 Pacific REST 系统容量读取；客户端点和版本另核。 |
+| S85 | [Linux 内核｜CIFS/SMB 客户端使用说明](https://cdn.kernel.org/doc/html/latest/admin-guide/cifs/usage.html) | 每客户端挂载的 CIFS 统计及读取位置。 |
+| S86 | [NEMA｜DICOM PS3.18 Web Services](https://dicom.nema.org/medical/dicom/current/output/pdf/part18.pdf) | 图像及检查的搜索 QIDO-RS 与取回 WADO-RS。 |
+| S87 | [OpenTelemetry｜OTLP 规范](https://opentelemetry.io/docs/specs/otlp/) | 应用遥测通过 gRPC 或 HTTP 发送的协议。 |
