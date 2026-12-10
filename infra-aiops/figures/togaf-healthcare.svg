@@ -1,70 +1,160 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 542" width="1056" height="542" role="img" aria-labelledby="title desc">
-<title id="title">医疗行业参考架构</title><desc id="desc">技术恢复后，从临床入口确认记录可查且完整。依据 S13–S17、S56 综合整理，方案指标按对应材料的测试口径理解。</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6a8ba4"/></marker></defs>
-<g font-family="'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">
-<rect x="1" y="1" width="1054" height="540" rx="15" fill="#f6f8fb" stroke="#dae3ed"/>
-<text x="25" y="43" font-size="30" fill="#102b43" font-weight="700" text-anchor="start">医疗行业参考架构</text>
-<text x="25" y="72" font-size="17" fill="#45647c" font-weight="400" text-anchor="start">技术恢复后，从临床入口确认记录可查且完整</text>
-<rect x="166" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
-<text x="303" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">核心诊疗</text>
-<rect x="25" y="139" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
-<text x="41" y="160" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">BA</text>
-<text x="41" y="181" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">业务架构</text>
-<rect x="166" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="303" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">挂号、医嘱与收费</text>
-<path d="M 303 189 L 303 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="25" y="203" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
-<text x="41" y="224" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">AA</text>
-<text x="41" y="245" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">应用架构</text>
-<rect x="166" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="303" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">HIS、EMR</text>
-<path d="M 303 253 L 303 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="25" y="267" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
-<text x="41" y="288" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">DA</text>
-<text x="41" y="309" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">数据架构</text>
-<rect x="166" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="303" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">患者、医嘱与业务状态</text>
-<path d="M 303 317 L 303 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="25" y="331" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
-<text x="41" y="352" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">TA</text>
-<text x="41" y="373" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">技术架构</text>
-<rect x="166" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="303" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">临床终端、数据中心与存储</text>
-<rect x="458" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
-<text x="595" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">影像归档与调阅</text>
-<rect x="458" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="595" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">新片和历史影像回读</text>
-<path d="M 595 189 L 595 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="458" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="595" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">RIS、PACS 与临床查看器</text>
-<path d="M 595 253 L 595 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="458" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="595" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">检查号、归档承诺和图像</text>
-<path d="M 595 317 L 595 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="458" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="595" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">设备侧、影像池、历史归档</text>
-<rect x="750" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
-<text x="887" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">电子处方与发药</text>
-<rect x="750" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="887" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">发药及停机后的核对</text>
-<path d="M 887 189 L 887 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="750" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="887" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">电子处方、药房接口</text>
-<path d="M 887 253 L 887 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="750" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="887" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">已签发、已接收与发放状态</text>
-<path d="M 887 317 L 887 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="750" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="887" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">院内网络、应用与数据底座</text>
-<rect x="25" y="408" width="1005" height="86" rx="9" fill="#e6f4ef" stroke="#b0d7c9"/>
-<text x="42" y="433" font-size="17" fill="#215b4b" font-weight="700" text-anchor="start">AIOps 处置与业务验收</text>
-<rect x="42" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
-<text x="190" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">查交接状态及共享依赖</text>
-<path d="M 346 463 L 367 463" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="373" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
-<text x="521" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">验证历史回读或未决处方</text>
-<path d="M 677 463 L 698 463" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="704" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
-<text x="852" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">影像科或药房签认</text>
-<text x="25" y="522" font-size="14" fill="#4a6277" font-weight="400" text-anchor="start">依据 S13–S17、S56 综合整理，方案指标按对应材料的测试口径理解。</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 840" width="1340" height="840">
+<defs>
+  <linearGradient id="hdrGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#0F172A"/>
+    <stop offset="100%" stop-color="#047857"/>
+  </linearGradient>
+  <marker id="arrowDown" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#64748B"/>
+  </marker>
+  <marker id="arrowRight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#0369A1"/>
+  </marker>
+  <marker id="arrowLeft" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 9 1 L 1 5 L 9 9 z" fill="#0369A1"/>
+  </marker>
+</defs>
+<rect width="1340" height="840" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1340" height="74" fill="url(#hdrGrad)"/>
+<text x="26" y="33" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">医疗行业（三甲医院）TOGAF 四层全景架构与存储 AIOps 定位</text>
+<text x="26" y="56" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="400" fill="#CBD5E1">以华为医疗 HIS/PACS 双活全闪方案、中科院肿瘤医院及英国两家医院公开复盘为依据</text>
+<rect x="1050" y="18" width="264" height="38" rx="6" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.28)"/>
+<text x="1182" y="41" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC" text-anchor="middle">TOGAF BA · AA · DA · TA</text>
+<rect x="22" y="90" width="934" height="152" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+<rect x="22" y="90" width="114" height="152" rx="8" fill="#1D4ED8"/>
+<rect x="128" y="90" width="8" height="152" fill="#1D4ED8"/>
+<text x="79.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">BA</text>
+<text x="79.0" y="172.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">业务架构</text>
+<text x="79.0" y="191.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">做什么/组织分工</text>
+<rect x="150.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+<rect x="150.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
+<text x="160.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">门急诊与住院诊疗流程</text>
+<text x="160.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 挂号、问诊、医嘱、收费结算</text>
+<text x="160.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 头部医院日门诊超 15,000 人次</text>
+<text x="160.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：临床科室与医务处</text>
+<rect x="418.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+<rect x="418.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
+<text x="428.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">医学影像检查与临床阅片</text>
+<text x="428.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• RIS 排程 → 拍片 → 归档 → 阅片</text>
+<text x="428.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 需同时调阅本次与历史对照影像</text>
+<text x="428.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：放射/影像科与临床医生</text>
+<rect x="686.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+<rect x="686.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
+<text x="696.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">电子处方发药与停机应急</text>
+<text x="696.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 医生开方 → 药房审核发药核对</text>
+<text x="696.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 重大停机切换纸面运行与补录</text>
+<text x="696.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：药学部与信息中心</text>
+<line x1="270" y1="244" x2="270" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="540" y1="244" x2="540" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="810" y1="244" x2="810" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<rect x="22" y="260" width="934" height="152" rx="8" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.5"/>
+<rect x="22" y="260" width="114" height="152" rx="8" fill="#15803D"/>
+<rect x="128" y="260" width="8" height="152" fill="#15803D"/>
+<text x="79.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">AA</text>
+<text x="79.0" y="342.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">应用架构</text>
+<text x="79.0" y="361.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">哪些系统/如何交互</text>
+<rect x="150.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
+<rect x="150.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
+<text x="160.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">HIS 与 EMR 核心临床系统</text>
+<text x="160.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• HIS 医院信息系统、EMR 电子病历</text>
+<text x="160.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 挂号/医嘱/收费高并发联机交互</text>
+<text x="160.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 要求毫秒级响应，高峰零卡顿</text>
+<rect x="418.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
+<rect x="418.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
+<text x="428.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">RIS / PACS 影像交互系统</text>
+<text x="428.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 遵循 IHE 与 DICOM 标准协议</text>
+<text x="428.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 传输（C-STORE）与保存承诺分离</text>
+<text x="428.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 临床终端查看器全院并发调阅</text>
+<rect x="686.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
+<rect x="686.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
+<text x="696.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">ePMA 电子处方与药房系统</text>
+<text x="696.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• NHS 标准 ePMA 用药请求接口</text>
+<text x="696.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 处方签发、药房接收与库存扣减</text>
+<text x="696.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 停机恢复后需防纸电重复发药</text>
+<line x1="270" y1="414" x2="270" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="540" y1="414" x2="540" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="810" y1="414" x2="810" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<rect x="22" y="430" width="934" height="152" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+<rect x="22" y="430" width="114" height="152" rx="8" fill="#B45309"/>
+<rect x="128" y="430" width="8" height="152" fill="#B45309"/>
+<text x="79.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">DA</text>
+<text x="79.0" y="512.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">数据架构</text>
+<text x="79.0" y="531.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">数据组织/存储/治理</text>
+<rect x="150.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+<rect x="150.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
+<text x="160.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">结构化患者与医嘱数据</text>
+<text x="160.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 患者主索引、病历、医嘱与费用</text>
+<text x="160.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 强一致事务库，零数据丢失</text>
+<text x="160.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 严守医疗隐私与脱敏审计规范</text>
+<rect x="418.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+<rect x="418.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
+<text x="428.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">海量 DICOM 影像与冷热分层</text>
+<text x="428.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 海量小文件并发读写（500 张/s）</text>
+<text x="428.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 热片在线池 + 历史冷归档层</text>
+<text x="428.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• Storage Commitment 确立持久责任</text>
+<rect x="686.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+<rect x="686.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
+<text x="696.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">应急对账与防勒索副本</text>
+<text x="696.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 停机期纸单与电子接口差异清单</text>
+<text x="696.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• WORM 硬件防篡改不可变快照</text>
+<text x="696.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 抵御勒索病毒保障快速洁净恢复</text>
+<line x1="270" y1="584" x2="270" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="540" y1="584" x2="540" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="810" y1="584" x2="810" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<rect x="22" y="600" width="934" height="162" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+<rect x="22" y="600" width="114" height="162" rx="8" fill="#334155"/>
+<rect x="128" y="600" width="8" height="162" fill="#334155"/>
+<text x="79.0" y="667.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">TA</text>
+<text x="79.0" y="687.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">技术架构</text>
+<text x="79.0" y="706.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">底层设施如何支撑</text>
+<rect x="150.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="150.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
+<text x="160.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">医疗设备与临床终端网络</text>
+<text x="160.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• CT/MR/DR 检查设备与诊室 PC</text>
+<text x="160.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 院内高速骨干网与接口集成引擎</text>
+<text x="160.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 支持跨院区全院影像调阅</text>
+<rect x="418.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="418.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
+<text x="428.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">双活数据中心与主机集群</text>
+<text x="428.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 同城/院内双机房防单点失效</text>
+<text x="428.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 英国热浪教训：双机房共因断电/高温</text>
+<text x="428.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 需同步监控机房环控与主备独立性</text>
+<rect x="686.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="686.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
+<text x="696.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">全闪双活主存与备份防勒索</text>
+<text x="696.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• OceanStor Dorado 真 A-A 双活</text>
+<text x="696.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 端到端 NVMe，HIS 时延 &lt;1ms</text>
+<text x="696.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• OceanProtect 融合备份与防勒索</text>
+<rect x="992" y="90" width="326" height="672" rx="10" fill="#F0F9FF" stroke="#0369A1" stroke-width="2"/>
+<rect x="992" y="90" width="326" height="48" rx="10" fill="#0369A1"/>
+<rect x="992" y="128" width="326" height="10" fill="#0369A1"/>
+<text x="1155.0" y="113" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">医疗存储 AIOps 嵌入与闭环</text>
+<text x="1155.0" y="131" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#E2E8F0" text-anchor="middle">分段回读验证 + 停机恢复临床签认</text>
+<rect x="1004" y="150" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.2"/>
+<text x="1014" y="174" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0369A1">① 破解“系统好了但老片打不开”</text>
+<text x="1014" y="198.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 英国圣巴塞洛缪医院真实复盘教训</text>
+<text x="1014" y="219.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 用 DCMTK 合成检查分段验证：</text>
+<text x="1014" y="240.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">  发图 → 保存承诺 → 索引 → 临床回读</text>
+<line x1="960" y1="166.0" x2="988" y2="166.0" stroke="#0369A1" stroke-width="2" stroke-dasharray="5,3" marker-start="url(#arrowLeft)" marker-end="url(#arrowRight)"/>
+<rect x="1004" y="302" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.2"/>
+<text x="1014" y="326" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0369A1">② 精准区分故障域，减少临床等待</text>
+<text x="1014" y="350.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 查不到查索引；取不全查冷归档层</text>
+<text x="1014" y="371.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 取到打不开查终端查看器与权限</text>
+<text x="1014" y="392.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 仅对象映射与阵列异常吻合派存储</text>
+<line x1="958" y1="336.0" x2="988" y2="336.0" stroke="#0369A1" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
+<rect x="1004" y="454" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.2"/>
+<text x="1014" y="478" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0369A1">③ 双机房共因与纸电恢复核对</text>
+<text x="1014" y="502.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 监测双活机房环控/网络共因风险</text>
+<text x="1014" y="523.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 电子恢复后列出待核纸电处方差异</text>
+<text x="1014" y="544.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• AI 严禁自动重发处方，由药房签认</text>
+<line x1="958" y1="506.0" x2="988" y2="506.0" stroke="#0369A1" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
+<rect x="1004" y="606" width="302" height="144" rx="7" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.2"/>
+<text x="1014" y="630" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0369A1">④ 真实痛点为何产生</text>
+<text x="1014" y="654.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 索引命中 ≠ 历史冷对象实际可读</text>
+<text x="1014" y="675.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 技术绿灯未覆盖临床终端完整路径</text>
+<text x="1014" y="696.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 勒索与热浪等共因事故冲击双中心</text>
+<line x1="958" y1="681.0" x2="988" y2="681.0" stroke="#0369A1" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
+<rect x="22" y="778" width="1296" height="46" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="36" y="798" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">公开参考依据：IHE 放射手册〔S13〕；英国 CQC 医院报告〔S14〕；中科院肿瘤医院〔S15〕；NHS ePMA 与热浪复盘〔S16-S17〕；华为医疗全闪方案〔S56〕</text>
+<text x="36" y="815" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#475569">图例：实线箭头 = 企业业务/应用/数据/技术正常调用与支撑链；右侧虚线箭头 = AIOps 跨层取证、定界与业务端复测闭环。</text>
+</svg>

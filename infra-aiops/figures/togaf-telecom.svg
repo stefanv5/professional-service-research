@@ -1,70 +1,160 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 542" width="1056" height="542" role="img" aria-labelledby="title desc">
-<title id="title">运营商参考架构</title><desc id="desc">联合核对用户连接、在线额度和历史账单。依据 S07–S10 综合整理，覆盖不同运营商的公开案例。</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6a8ba4"/></marker></defs>
-<g font-family="'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">
-<rect x="1" y="1" width="1054" height="540" rx="15" fill="#f6f8fb" stroke="#dae3ed"/>
-<text x="25" y="43" font-size="30" fill="#102b43" font-weight="700" text-anchor="start">运营商参考架构</text>
-<text x="25" y="72" font-size="17" fill="#45647c" font-weight="400" text-anchor="start">联合核对用户连接、在线额度和历史账单</text>
-<rect x="166" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
-<text x="303" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">固移网络接入</text>
-<rect x="25" y="139" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
-<text x="41" y="160" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">BA</text>
-<text x="41" y="181" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">业务架构</text>
-<rect x="166" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="303" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">按区域保障用户访问</text>
-<path d="M 303 189 L 303 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="25" y="203" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
-<text x="41" y="224" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">AA</text>
-<text x="41" y="245" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">应用架构</text>
-<rect x="166" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="303" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">接入网管、核心路由</text>
-<path d="M 303 253 L 303 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="25" y="267" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
-<text x="41" y="288" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">DA</text>
-<text x="41" y="309" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">数据架构</text>
-<rect x="166" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="303" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">路由变更、可达性与遥测</text>
-<path d="M 303 317 L 303 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="25" y="331" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
-<text x="41" y="352" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">TA</text>
-<text x="41" y="373" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">技术架构</text>
-<rect x="166" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="303" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">共享核心及独立管理通道</text>
-<rect x="458" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
-<text x="595" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">在线计费</text>
-<rect x="458" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="595" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">及时授权与续申额度</text>
-<path d="M 595 189 L 595 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="458" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="595" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">网络计量、在线计费系统</text>
-<path d="M 595 253 L 595 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="458" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="595" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">会话、额度请求与应答</text>
-<path d="M 595 317 L 595 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="458" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="595" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">计费节点及持久化路径</text>
-<rect x="750" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
-<text x="887" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">详单查询</text>
-<rect x="750" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="887" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">按账期返回消费明细</text>
-<path d="M 887 189 L 887 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="750" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="887" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">装载、详单库、查询入口</text>
-<path d="M 887 253 L 887 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="750" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="887" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">账期、装载水位、详单</text>
-<path d="M 887 317 L 887 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="750" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
-<text x="887" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">分布式数据库及存储</text>
-<rect x="25" y="408" width="1005" height="86" rx="9" fill="#e6f4ef" stroke="#b0d7c9"/>
-<text x="42" y="433" font-size="17" fill="#215b4b" font-weight="700" text-anchor="start">AIOps 处置与业务验收</text>
-<rect x="42" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
-<text x="190" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">比对业务失败范围与水位</text>
-<path d="M 346 463 L 367 463" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="373" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
-<text x="521" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">核查接入、计费或读取链</text>
-<path d="M 677 463 L 698 463" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
-<rect x="704" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
-<text x="852" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">按区域、账期或应答复测</text>
-<text x="25" y="522" font-size="14" fill="#4a6277" font-weight="400" text-anchor="start">依据 S07–S10 综合整理，覆盖不同运营商的公开案例。</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 840" width="1340" height="840">
+<defs>
+  <linearGradient id="hdrGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#0F172A"/>
+    <stop offset="100%" stop-color="#0369A1"/>
+  </linearGradient>
+  <marker id="arrowDown" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#64748B"/>
+  </marker>
+  <marker id="arrowRight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#0E7490"/>
+  </marker>
+  <marker id="arrowLeft" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 9 1 L 1 5 L 9 9 z" fill="#0E7490"/>
+  </marker>
+</defs>
+<rect width="1340" height="840" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1340" height="74" fill="url(#hdrGrad)"/>
+<text x="26" y="33" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">运营商行业 TOGAF 四层全景架构与存储 AIOps 定位</text>
+<text x="26" y="56" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="400" fill="#CBD5E1">以中国移动/上海移动详单库、中国联通 5G OCS、浙江移动承载网数字孪生及 Rogers 复盘为依据</text>
+<rect x="1050" y="18" width="264" height="38" rx="6" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.28)"/>
+<text x="1182" y="41" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC" text-anchor="middle">TOGAF BA · AA · DA · TA</text>
+<rect x="22" y="90" width="934" height="152" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+<rect x="22" y="90" width="114" height="152" rx="8" fill="#1D4ED8"/>
+<rect x="128" y="90" width="8" height="152" fill="#1D4ED8"/>
+<text x="79.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">BA</text>
+<text x="79.0" y="172.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">业务架构</text>
+<text x="79.0" y="191.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">做什么/组织分工</text>
+<rect x="150.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+<rect x="150.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
+<text x="160.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">固移用户网络接入服务</text>
+<text x="160.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 5G 无线与宽带固网实时上网</text>
+<text x="160.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：网络运维中心（NOC）</text>
+<text x="160.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 目标：分区域高可用、快速排障</text>
+<rect x="418.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+<rect x="418.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
+<text x="428.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">实时在线计费与额度授权</text>
+<text x="428.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 流量/语音实时扣费与续申额度</text>
+<text x="428.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：计费业务与策略运营部</text>
+<text x="428.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 防止超额欠费或授权超时断网</text>
+<rect x="686.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+<rect x="686.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
+<text x="696.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">出账查询与客户争议核查</text>
+<text x="696.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 用户/客服按账期查消费详单</text>
+<text x="696.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：B/OSS 运营与客服中心</text>
+<text x="696.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 目标：月详单查询 &lt;3 秒且零漏单</text>
+<line x1="270" y1="244" x2="270" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="540" y1="244" x2="540" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="810" y1="244" x2="810" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<rect x="22" y="260" width="934" height="152" rx="8" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.5"/>
+<rect x="22" y="260" width="114" height="152" rx="8" fill="#15803D"/>
+<rect x="128" y="260" width="8" height="152" fill="#15803D"/>
+<text x="79.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">AA</text>
+<text x="79.0" y="342.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">应用架构</text>
+<text x="79.0" y="361.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">哪些系统/如何交互</text>
+<rect x="150.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
+<rect x="150.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
+<text x="160.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">5G 核心网与承载网管</text>
+<text x="160.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 5GC 网元（UPF/SMF/AMF）</text>
+<text x="160.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 承载网网管与路由配置系统</text>
+<text x="160.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 固移流量汇入公共 IP 核心网</text>
+<rect x="418.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
+<rect x="418.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
+<text x="428.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">在线计费系统（OCS）</text>
+<text x="428.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 受理网元信用控制请求（CCR）</text>
+<text x="428.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 联通山东试点日均 15.7 亿 CCR</text>
+<text x="428.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 策略引擎动态下发额度与续申</text>
+<rect x="686.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
+<rect x="686.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
+<text x="696.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">话单装载与详单查询平台</text>
+<text x="696.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 话单采集、预出账与按需查询</text>
+<text x="696.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 上海移动集装载/存储/查询一体</text>
+<text x="696.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 承接客服高并发点查与月度统计</text>
+<line x1="270" y1="414" x2="270" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="540" y1="414" x2="540" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="810" y1="414" x2="810" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<rect x="22" y="430" width="934" height="152" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+<rect x="22" y="430" width="114" height="152" rx="8" fill="#B45309"/>
+<rect x="128" y="430" width="8" height="152" fill="#B45309"/>
+<text x="79.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">DA</text>
+<text x="79.0" y="512.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">数据架构</text>
+<text x="79.0" y="531.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">数据组织/存储/治理</text>
+<rect x="150.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+<rect x="150.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
+<text x="160.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">网管拓扑与路由配置数据</text>
+<text x="160.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 全网设备拓扑、链路与路由表</text>
+<text x="160.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 告警事件流与变更操作审计库</text>
+<text x="160.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 需保留带外独立观测通道日志</text>
+<rect x="418.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+<rect x="418.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
+<text x="428.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">实时会话与计费流水数据</text>
+<text x="428.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 高并发低时延会话额度状态</text>
+<text x="428.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 资费套餐与用户行为聚合特征</text>
+<text x="428.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 严控用户明细隐私与账实一致</text>
+<rect x="686.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+<rect x="686.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
+<text x="696.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">海量按账期分区详单库</text>
+<text x="696.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 上海移动月增约 30 TB 话单</text>
+<text x="696.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 写链（装载水位）与读链（检索）</text>
+<text x="696.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 源端与入库记录对账防漏单</text>
+<line x1="270" y1="584" x2="270" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="540" y1="584" x2="540" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<line x1="810" y1="584" x2="810" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
+<rect x="22" y="600" width="934" height="162" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+<rect x="22" y="600" width="114" height="162" rx="8" fill="#334155"/>
+<rect x="128" y="600" width="8" height="162" fill="#334155"/>
+<text x="79.0" y="667.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">TA</text>
+<text x="79.0" y="687.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">技术架构</text>
+<text x="79.0" y="706.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">底层设施如何支撑</text>
+<rect x="150.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="150.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
+<text x="160.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">接入/汇聚与公共 IP 核心网</text>
+<text x="160.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 固网/无线共享 IP 核心路由</text>
+<text x="160.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 必须建设独立带外管理网</text>
+<text x="160.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 避免管理面随业务核心同失效</text>
+<rect x="418.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="418.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
+<text x="428.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">分布式数据库与计算集群</text>
+<text x="428.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 计费高并发集群与 GBase 详单库</text>
+<text x="428.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 多节点分区存储与并行计算</text>
+<text x="428.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 需防单节点倾斜与锁等待</text>
+<rect x="686.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="686.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
+<text x="696.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">全闪主存与大容量存储底座</text>
+<text x="696.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 计费核心：低时延全闪块存储</text>
+<text x="696.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 详单/日志：高吞吐分布式存储</text>
+<text x="696.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 跨域对时与多路径 I/O 监控</text>
+<rect x="992" y="90" width="326" height="672" rx="10" fill="#ECFEFF" stroke="#0E7490" stroke-width="2"/>
+<rect x="992" y="90" width="326" height="48" rx="10" fill="#0E7490"/>
+<rect x="992" y="128" width="326" height="10" fill="#0E7490"/>
+<text x="1155.0" y="113" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">网络 + 存储 AIOps 协同定位</text>
+<text x="1155.0" y="131" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#E2E8F0" text-anchor="middle">参考：浙江移动数字孪生 + 跨域定界</text>
+<rect x="1004" y="150" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.2"/>
+<text x="1014" y="174" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0E7490">① 业务层定界：先分清网还是后台</text>
+<text x="1014" y="198.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 接入断网先按区域查承载/核心网</text>
+<text x="1014" y="219.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 计费慢区分 CCR 放大 vs 写变慢</text>
+<text x="1014" y="240.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 查不到账单区分未装载 vs 超时</text>
+<line x1="960" y1="166.0" x2="988" y2="166.0" stroke="#0E7490" stroke-width="2" stroke-dasharray="5,3" marker-start="url(#arrowLeft)" marker-end="url(#arrowRight)"/>
+<rect x="1004" y="302" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.2"/>
+<text x="1014" y="326" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0E7490">② 网络 AIOps：告警聚类+数字孪生</text>
+<text x="1014" y="350.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 浙江移动：告警聚类与根因定位</text>
+<text x="1014" y="371.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 配置故障先在数字孪生模拟验证</text>
+<text x="1014" y="392.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 硬件故障派单移动端指导现场修</text>
+<line x1="958" y1="336.0" x2="988" y2="336.0" stroke="#0E7490" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
+<rect x="1004" y="454" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.2"/>
+<text x="1014" y="478" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0E7490">③ 存储 AIOps：对齐读写与节点链</text>
+<text x="1014" y="502.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 关联主机队列、单节点倾斜与卷时延</text>
+<text x="1014" y="523.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 剔除共享统计作业对查询的干扰</text>
+<text x="1014" y="544.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 集中日志断流时触发“观测中断”</text>
+<line x1="958" y1="506.0" x2="988" y2="506.0" stroke="#0E7490" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
+<rect x="1004" y="606" width="302" height="144" rx="7" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.2"/>
+<text x="1014" y="630" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0E7490">④ 真实痛点为何产生</text>
+<text x="1014" y="654.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 上游额度策略变化会放大存储负载</text>
+<text x="1014" y="675.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 装载与查询共用底座易互相争抢</text>
+<text x="1014" y="696.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 管理网与业务网共因导致失明</text>
+<line x1="958" y1="681.0" x2="988" y2="681.0" stroke="#0E7490" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
+<rect x="22" y="778" width="1296" height="46" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="36" y="798" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">公开参考依据：中国联通 5G 计费试点〔S07〕；上海移动 30TB/月详单库〔S08〕；Rogers 2022 复盘〔S09〕；浙江移动承载网 AIOps〔S10〕</text>
+<text x="36" y="815" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#475569">图例：实线箭头 = 企业业务/应用/数据/技术正常调用与支撑链；右侧虚线箭头 = AIOps 跨层取证、定界与业务端复测闭环。</text>
+</svg>
