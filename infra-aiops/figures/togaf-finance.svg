@@ -1,160 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 840" width="1340" height="840">
-<defs>
-  <linearGradient id="hdrGrad" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#0F172A"/>
-    <stop offset="100%" stop-color="#1E3A8A"/>
-  </linearGradient>
-  <marker id="arrowDown" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-    <path d="M 1 1 L 9 5 L 1 9 z" fill="#64748B"/>
-  </marker>
-  <marker id="arrowRight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-    <path d="M 1 1 L 9 5 L 1 9 z" fill="#0F766E"/>
-  </marker>
-  <marker id="arrowLeft" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-    <path d="M 9 1 L 1 5 L 9 9 z" fill="#0F766E"/>
-  </marker>
-</defs>
-<rect width="1340" height="840" fill="#F8FAFC"/>
-<rect x="0" y="0" width="1340" height="74" fill="url(#hdrGrad)"/>
-<text x="26" y="33" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">金融行业（商业银行）TOGAF 四层全景架构与存储 AIOps 定位</text>
-<text x="26" y="56" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="400" fill="#CBD5E1">以常熟农商银行全闪存双活底座、交通银行 DataMaster 智能运维及央行清算公开复盘为依据</text>
-<rect x="1050" y="18" width="264" height="38" rx="6" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.28)"/>
-<text x="1182" y="41" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC" text-anchor="middle">TOGAF BA · AA · DA · TA</text>
-<rect x="22" y="90" width="934" height="152" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
-<rect x="22" y="90" width="114" height="152" rx="8" fill="#1D4ED8"/>
-<rect x="128" y="90" width="8" height="152" fill="#1D4ED8"/>
-<text x="79.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">BA</text>
-<text x="79.0" y="172.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">业务架构</text>
-<text x="79.0" y="191.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">做什么/组织分工</text>
-<rect x="150.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
-<rect x="150.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
-<text x="160.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">零售与对公渠道业务</text>
-<text x="160.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 手机/网银/柜面高并发交易</text>
-<text x="160.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：渠道运营与客户服务部</text>
-<text x="160.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 目标：7×24 在线、交易无感中断</text>
-<rect x="418.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
-<rect x="418.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
-<text x="428.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">核心账务与大额支付清算</text>
-<text x="428.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 账务记账、大额支付（RTGS）</text>
-<text x="428.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：支付清算运营中心</text>
-<text x="428.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 终态：央行扣账/入账与结算回执</text>
-<rect x="686.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
-<rect x="686.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
-<text x="696.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">证券交收与监管合规报送</text>
-<text x="696.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 券款对付（DvP）、日终批次</text>
-<text x="696.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• EAST 监管报送加工与补录校验</text>
-<text x="696.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：金融市场部/风险合规部</text>
-<line x1="270" y1="244" x2="270" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="540" y1="244" x2="540" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="810" y1="244" x2="810" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<rect x="22" y="260" width="934" height="152" rx="8" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.5"/>
-<rect x="22" y="260" width="114" height="152" rx="8" fill="#15803D"/>
-<rect x="128" y="260" width="8" height="152" fill="#15803D"/>
-<text x="79.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">AA</text>
-<text x="79.0" y="342.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">应用架构</text>
-<text x="79.0" y="361.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">哪些系统/如何交互</text>
-<rect x="150.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
-<rect x="150.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
-<text x="160.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">渠道网关与核心银行系统</text>
-<text x="160.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 云原生微服务/容器平台（K8s）</text>
-<text x="160.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 核心账务应用、联机交易中间件</text>
-<text x="160.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 高并发短事务调用数据库层</text>
-<rect x="418.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
-<rect x="418.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
-<text x="428.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">支付清算与证券交收系统</text>
-<text x="428.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 支付前置、FIN Copy/SWIFT 网关</text>
-<text x="428.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 证券交收引擎与流动性划转接口</text>
-<text x="428.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 强依赖跨机构报文回执与对时</text>
-<rect x="686.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
-<rect x="686.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
-<text x="696.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">数据仓库与 EAST 报送平台</text>
-<text x="696.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 批量作业调度系统、ETL 加工引擎</text>
-<text x="696.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 规则校验与监管打包报送模块</text>
-<text x="696.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 夜间批处理窗口紧张（如 3h 口径）</text>
-<line x1="270" y1="414" x2="270" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="540" y1="414" x2="540" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="810" y1="414" x2="810" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<rect x="22" y="430" width="934" height="152" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
-<rect x="22" y="430" width="114" height="152" rx="8" fill="#B45309"/>
-<rect x="128" y="430" width="8" height="152" fill="#B45309"/>
-<text x="79.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">DA</text>
-<text x="79.0" y="512.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">数据架构</text>
-<text x="79.0" y="531.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">数据组织/存储/治理</text>
-<rect x="150.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
-<rect x="150.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
-<text x="160.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">联机核心账务数据</text>
-<text x="160.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 强一致结构化交易库（RPO=0）</text>
-<text x="160.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 关键键：交易流水号、业务日期</text>
-<text x="160.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 严禁重复记账与数据丢失</text>
-<rect x="418.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
-<rect x="418.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
-<text x="428.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">清算报文与在途状态数据</text>
-<text x="428.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 入站报文、结算确认、交收状态</text>
-<text x="428.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 跨系统报文键映射与对账真值</text>
-<text x="428.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 需区分“未结算”与“回执未到”</text>
-<rect x="686.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
-<rect x="686.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
-<text x="696.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">历史集市与合规备份数据</text>
-<text x="696.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• T+1 监管报送明细与统计表</text>
-<text x="696.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 多层快照与不可变防勒索副本</text>
-<text x="696.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 满足金融留存与审计合规标准</text>
-<line x1="270" y1="584" x2="270" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="540" y1="584" x2="540" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="810" y1="584" x2="810" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<rect x="22" y="600" width="934" height="162" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
-<rect x="22" y="600" width="114" height="162" rx="8" fill="#334155"/>
-<rect x="128" y="600" width="8" height="162" fill="#334155"/>
-<text x="79.0" y="667.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">TA</text>
-<text x="79.0" y="687.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">技术架构</text>
-<text x="79.0" y="706.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">底层设施如何支撑</text>
-<rect x="150.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="150.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
-<text x="160.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">计算与容器底座</text>
-<text x="160.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 国产/通用服务器集群与 K8s 平台</text>
-<text x="160.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• CSI/CDR/CSM 容器存储容灾接口</text>
-<text x="160.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 节点多路径与主机 I/O 队列管理</text>
-<rect x="418.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="418.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
-<text x="428.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">高速交易与互联网络</text>
-<text x="428.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 数据中心 SAN / 低时延 IP 网络</text>
-<text x="428.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 跨站点双活复制链路与外部专线</text>
-<text x="428.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 需防交换设备缺陷波及双站点</text>
-<rect x="686.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="686.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
-<text x="696.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">两地三中心全闪存储底座</text>
-<text x="696.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 同城双活全闪存（Dorado，6 个 9）</text>
-<text x="696.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 数十万 IOPS、毫秒级提交时延</text>
-<text x="696.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 异地灾备 + 备份一体机（OceanProtect）</text>
-<rect x="992" y="90" width="326" height="672" rx="10" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
-<rect x="992" y="90" width="326" height="48" rx="10" fill="#0F766E"/>
-<rect x="992" y="128" width="326" height="10" fill="#0F766E"/>
-<text x="1155.0" y="113" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">存储 AIOps 嵌入位置与闭环</text>
-<text x="1155.0" y="131" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#E2E8F0" text-anchor="middle">参考：交通银行 DataMaster「1+1+N」</text>
-<rect x="1004" y="150" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.2"/>
-<text x="1014" y="174" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F766E">① 业务层对齐：看清业务停在哪</text>
-<text x="1014" y="198.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 采集结算回执、交收/批次水位</text>
-<text x="1014" y="219.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 区分本行故障 vs 外部清算中断</text>
-<text x="1014" y="240.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 业务复核签认后才算真正关单</text>
-<line x1="960" y1="166.0" x2="988" y2="166.0" stroke="#0F766E" stroke-width="2" stroke-dasharray="5,3" marker-start="url(#arrowLeft)" marker-end="url(#arrowRight)"/>
-<rect x="1004" y="302" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.2"/>
-<text x="1014" y="326" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F766E">② 应用/数据层关联：排除假存储锅</text>
-<text x="1014" y="350.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 对齐 SQL 提交等待、队列与锁</text>
-<text x="1014" y="371.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 比对上游迟到 vs 共享卷争用</text>
-<text x="1014" y="392.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 关联最近变更（防配置变更误派）</text>
-<line x1="958" y1="336.0" x2="988" y2="336.0" stroke="#0F766E" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
-<rect x="1004" y="454" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.2"/>
-<text x="1014" y="478" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F766E">③ 技术层智能定界：快慢思考双轨</text>
-<text x="1014" y="502.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 1 大脑（图谱+RAG）+ 1 中枢 + N Agent</text>
-<text x="1014" y="523.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 快思考：规则秒级响应常见故障</text>
-<text x="1014" y="544.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 深思考：分钟级锁定百亿日志线索</text>
-<line x1="958" y1="506.0" x2="988" y2="506.0" stroke="#0F766E" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
-<rect x="1004" y="606" width="302" height="144" rx="7" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.2"/>
-<text x="1014" y="630" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F766E">④ 真实痛点为何产生</text>
-<text x="1014" y="654.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 跨机构/双站点依赖复杂，告警风暴</text>
-<text x="1014" y="675.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 存储时延恢复 ≠ 账务/在途指令清零</text>
-<text x="1014" y="696.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 批处理与联机共享底层池易互扰</text>
-<line x1="958" y1="681.0" x2="988" y2="681.0" stroke="#0F766E" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
-<rect x="22" y="778" width="1296" height="46" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
-<text x="36" y="798" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">公开参考依据：常熟农商银行云原生全闪存底座〔S54〕；交通银行 DataMaster〔S19〕；英格兰银行 RTGS 复盘〔S01-S02〕；欧洲央行 TARGET2/T2S〔S03-S05〕；银行 EAST 案例〔S06〕</text>
-<text x="36" y="815" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#475569">图例：实线箭头 = 企业业务/应用/数据/技术正常调用与支撑链；右侧虚线箭头 = AIOps 跨层取证、定界与业务端复测闭环。</text>
+<svg width="451pt" height="375pt"
+ viewBox="0.00 0.00 451.32 375.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 355.16)">
+<title>欧洲央行 2025 年 2 月 27 日｜存储故障怎样影响交收</title>
+<polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-355.16 431.16,-355.16 431.16,20.16 -20.16,20.16"/>
+<text text-anchor="middle" x="205.5" y="-318.2" font-family="Noto Sans CJK SC" font-size="16.00" fill="#14324a">欧洲央行 2025 年 2 月 27 日｜存储故障怎样影响交收</text>
+<text text-anchor="middle" x="205.5" y="-300.2" font-family="Noto Sans CJK SC" font-size="16.00" fill="#14324a">事故及实际恢复，依据 TARGET 正式复盘 〔S04、S05〕</text>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#597d94" d="M205.5,-254.93C205.5,-249.48 205.5,-243.33 205.5,-237.45"/>
+<polygon fill="#597d94" stroke="#597d94" points="208.02,-237.43 205.5,-230.23 202.98,-237.43 208.02,-237.43"/>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#597d94" d="M205.5,-193.93C205.5,-188.48 205.5,-182.33 205.5,-176.45"/>
+<polygon fill="#597d94" stroke="#597d94" points="208.02,-176.43 205.5,-169.23 202.98,-176.43 208.02,-176.43"/>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#597d94" d="M205.5,-132.7C205.5,-124.14 205.5,-113.66 205.5,-104.3"/>
+<polygon fill="#597d94" stroke="#597d94" points="208.02,-104.3 205.5,-97.1 202.98,-104.3 208.02,-104.3"/>
+<text text-anchor="middle" x="234" y="-112.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#364e61">专家定界后</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#597d94" d="M205.5,-60.93C205.5,-55.48 205.5,-49.33 205.5,-43.45"/>
+<polygon fill="#597d94" stroke="#597d94" points="208.02,-43.43 205.5,-36.23 202.98,-43.43 208.02,-43.43"/>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#fff0e4" stroke="#c57a49" stroke-width="1.3" d="M341,-291C341,-291 70,-291 70,-291 64,-291 58,-285 58,-279 58,-279 58,-267 58,-267 58,-261 64,-255 70,-255 70,-255 341,-255 341,-255 347,-255 353,-261 353,-267 353,-267 353,-279 353,-279 353,-285 347,-291 341,-291"/>
+<text text-anchor="middle" x="205.5" y="-269.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">存储控制单元两个冗余以太网端口同时失效</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M334.5,-230C334.5,-230 76.5,-230 76.5,-230 70.5,-230 64.5,-224 64.5,-218 64.5,-218 64.5,-206 64.5,-206 64.5,-200 70.5,-194 76.5,-194 76.5,-194 334.5,-194 334.5,-194 340.5,-194 346.5,-200 346.5,-206 346.5,-206 346.5,-218 346.5,-218 346.5,-224 340.5,-230 334.5,-230"/>
+<text text-anchor="middle" x="205.5" y="-208.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">设备未能自动隔离，DB2 缓冲池陆续饱和</text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M321.5,-169C321.5,-169 89.5,-169 89.5,-169 83.5,-169 77.5,-163 77.5,-157 77.5,-157 77.5,-145 77.5,-145 77.5,-139 83.5,-133 89.5,-133 89.5,-133 321.5,-133 321.5,-133 327.5,-133 333.5,-139 333.5,-145 333.5,-145 333.5,-157 333.5,-157 333.5,-163 327.5,-169 321.5,-169"/>
+<text text-anchor="middle" x="205.5" y="-147.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">T2S 先出现报文异常，T2 随后受影响</text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#e0f5ec" stroke="#528b76" stroke-width="1.3" d="M320,-97C320,-97 91,-97 91,-97 85,-97 79,-91 79,-85 79,-85 79,-73 79,-73 79,-67 85,-61 91,-61 91,-61 320,-61 320,-61 326,-61 332,-67 332,-73 332,-73 332,-85 332,-85 332,-91 326,-97 320,-97"/>
+<text text-anchor="middle" x="205.5" y="-75.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">切换次站并校验数据一致性与完整性</text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#e0f5ec" stroke="#528b76" stroke-width="1.3" d="M333.5,-36C333.5,-36 77.5,-36 77.5,-36 71.5,-36 65.5,-30 65.5,-24 65.5,-24 65.5,-12 65.5,-12 65.5,-6 71.5,0 77.5,0 77.5,0 333.5,0 333.5,0 339.5,0 345.5,-6 345.5,-12 345.5,-12 345.5,-24 345.5,-24 345.5,-30 339.5,-36 333.5,-36"/>
+<text text-anchor="middle" x="205.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">恢复后处理积压，T2S 券款对付截止延后</text>
+</g>
+</g>
 </svg>

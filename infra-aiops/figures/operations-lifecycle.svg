@@ -1,157 +1,87 @@
-<svg width="603pt" height="707pt"
- viewBox="0.00 0.00 603.00 707.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 689)">
-<title>从业务告警到业务签认</title>
-<polygon fill="white" stroke="transparent" points="-18,18 -18,-689 585,-689 585,18 -18,18"/>
-<!-- A&#45;&gt;C -->
+<svg width="522pt" height="420pt"
+ viewBox="0.00 0.00 522.32 420.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 400.16)">
+<title>AIOps 试点与验收｜建议流程</title>
+<polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-400.16 502.16,-400.16 502.16,20.16 -20.16,20.16"/>
+<text text-anchor="middle" x="241" y="-363.2" font-family="Noto Sans CJK SC" font-size="16.00" fill="#14324a">AIOps 试点与验收｜建议流程</text>
+<text text-anchor="middle" x="241" y="-345.2" font-family="Noto Sans CJK SC" font-size="16.00" fill="#14324a">依据第二章公开实践设计，须在客户环境验证 〔S10、S19、S20〕</text>
+<!-- A&#45;&gt;B -->
 <g id="edge1" class="edge">
-<title>A&#45;&gt;C</title>
-<path fill="none" stroke="#587181" d="M291.8,-634.92C304.7,-626.7 320.29,-616.77 333.92,-608.08"/>
-<polygon fill="#587181" stroke="#587181" points="335.44,-610.02 340.03,-604.19 332.81,-605.89 335.44,-610.02"/>
-</g>
-<!-- C&#45;&gt;D -->
-<g id="edge3" class="edge">
-<title>C&#45;&gt;D</title>
-<path fill="none" stroke="#587181" d="M340.07,-567.94C323.93,-557.72 303.14,-544.56 285.31,-533.26"/>
-<polygon fill="#587181" stroke="#587181" points="286.61,-531.19 279.39,-529.51 283.99,-535.33 286.61,-531.19"/>
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#597d94" d="M215.5,-299.91C215.5,-294.77 215.5,-289.01 215.5,-283.49"/>
+<polygon fill="#597d94" stroke="#597d94" points="218.02,-283.37 215.5,-276.17 212.98,-283.37 218.02,-283.37"/>
 </g>
 <!-- B&#45;&gt;C -->
 <g id="edge2" class="edge">
 <title>B&#45;&gt;C</title>
-<path fill="none" stroke="#587181" d="M442.94,-634.92C429.91,-626.7 414.17,-616.77 400.41,-608.08"/>
-<polygon fill="#587181" stroke="#587181" points="401.47,-605.85 394.24,-604.19 398.85,-610 401.47,-605.85"/>
+<path fill="none" stroke="#597d94" d="M215.5,-239.91C215.5,-234.77 215.5,-229.01 215.5,-223.49"/>
+<polygon fill="#597d94" stroke="#597d94" points="218.02,-223.37 215.5,-216.17 212.98,-223.37 218.02,-223.37"/>
 </g>
-<!-- D&#45;&gt;E -->
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#597d94" d="M179.26,-179.91C165.62,-173.48 149.97,-166.1 135.75,-159.4"/>
+<polygon fill="#597d94" stroke="#597d94" points="136.49,-156.96 128.9,-156.17 134.34,-161.52 136.49,-156.96"/>
+</g>
+<!-- C&#45;&gt;E -->
 <g id="edge4" class="edge">
-<title>D&#45;&gt;E</title>
-<path fill="none" stroke="#587181" d="M289.85,-489.18C316.6,-474.89 346,-451.92 346,-420 346,-420 346,-420 346,-106 346,-84.8 347.79,-60.77 349.42,-43.34"/>
-<polygon fill="#587181" stroke="#587181" points="351.87,-43.51 350.1,-36.31 346.99,-43.04 351.87,-43.51"/>
-<text text-anchor="middle" x="357.5" y="-249.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">缺证</text>
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#597d94" d="M252.03,-179.91C265.79,-173.48 281.56,-166.1 295.89,-159.4"/>
+<polygon fill="#597d94" stroke="#597d94" points="297.35,-161.5 302.8,-156.17 295.21,-156.93 297.35,-161.5"/>
 </g>
-<!-- D&#45;&gt;F -->
-<g id="edge6" class="edge">
-<title>D&#45;&gt;F</title>
-<path fill="none" stroke="#587181" d="M234.56,-481.84C228.58,-469.73 221.44,-455.3 215.58,-443.42"/>
-<polygon fill="#587181" stroke="#587181" points="217.76,-442.31 212.46,-437.12 213.37,-444.48 217.76,-442.31"/>
-<text text-anchor="middle" x="237.5" y="-455.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">可以</text>
-</g>
-<!-- E&#45;&gt;C -->
+<!-- E&#45;&gt;F -->
 <g id="edge5" class="edge">
-<title>E&#45;&gt;C</title>
-<path fill="none" stroke="#587181" d="M370.93,-36.01C386.84,-52.25 407,-78.3 407,-106 407,-509 407,-509 407,-509 407,-528.44 396.63,-547.79 386.44,-562.1"/>
-<polygon fill="#587181" stroke="#587181" points="384.33,-560.83 382.12,-567.91 388.27,-563.76 384.33,-560.83"/>
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#597d94" d="M339.5,-119.91C339.5,-114.77 339.5,-109.01 339.5,-103.49"/>
+<polygon fill="#597d94" stroke="#597d94" points="342.02,-103.37 339.5,-96.17 336.98,-103.37 342.02,-103.37"/>
 </g>
 <!-- F&#45;&gt;G -->
-<g id="edge7" class="edge">
+<g id="edge6" class="edge">
 <title>F&#45;&gt;G</title>
-<path fill="none" stroke="#587181" d="M199.92,-400.75C198.15,-393.29 196.01,-384.28 193.96,-375.59"/>
-<polygon fill="#587181" stroke="#587181" points="196.33,-374.97 192.33,-368.72 191.56,-376.1 196.33,-374.97"/>
-</g>
-<!-- G&#45;&gt;H -->
-<g id="edge8" class="edge">
-<title>G&#45;&gt;H</title>
-<path fill="none" stroke="#587181" d="M192.11,-313.42C194.77,-301.86 197.86,-288.42 200.45,-277.14"/>
-<polygon fill="#587181" stroke="#587181" points="202.89,-277.47 202.07,-270.09 198.11,-276.37 202.89,-277.47"/>
-<text text-anchor="middle" x="210.5" y="-288.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">涉及</text>
-</g>
-<!-- G&#45;&gt;I -->
-<g id="edge9" class="edge">
-<title>G&#45;&gt;I</title>
-<path fill="none" stroke="#587181" d="M134.66,-324.15C108.89,-313.31 80.04,-296.07 65,-270 57.01,-256.14 56.9,-247.8 65,-234 71.78,-222.45 82.47,-213.47 94.03,-206.57"/>
-<polygon fill="#587181" stroke="#587181" points="95.23,-208.71 100.14,-203.16 92.84,-204.44 95.23,-208.71"/>
-<text text-anchor="middle" x="88" y="-249.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">无需变更</text>
-</g>
-<!-- H&#45;&gt;I -->
-<g id="edge10" class="edge">
-<title>H&#45;&gt;I</title>
-<path fill="none" stroke="#587181" d="M191.55,-233.92C185.03,-226.22 177.24,-217.01 170.24,-208.74"/>
-<polygon fill="#587181" stroke="#587181" points="171.94,-206.95 165.55,-203.19 168.2,-210.12 171.94,-206.95"/>
-</g>
-<!-- I&#45;&gt;J -->
-<g id="edge11" class="edge">
-<title>I&#45;&gt;J</title>
-<path fill="none" stroke="#587181" d="M151,-166.75C151,-159.85 151,-151.62 151,-143.54"/>
-<polygon fill="#587181" stroke="#587181" points="153.45,-143.21 151,-136.21 148.55,-143.21 153.45,-143.21"/>
-</g>
-<!-- J&#45;&gt;E -->
-<g id="edge13" class="edge">
-<title>J&#45;&gt;E</title>
-<path fill="none" stroke="#587181" d="M195.86,-86.58C228.72,-72.36 273.18,-53.11 306.26,-38.8"/>
-<polygon fill="#587181" stroke="#587181" points="307.26,-41.03 312.71,-36.01 305.32,-36.54 307.26,-41.03"/>
-<text text-anchor="middle" x="282" y="-54.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">否</text>
-</g>
-<!-- J&#45;&gt;K -->
-<g id="edge12" class="edge">
-<title>J&#45;&gt;K</title>
-<path fill="none" stroke="#587181" d="M147.52,-78.47C146.1,-67.23 144.47,-54.33 143.09,-43.43"/>
-<polygon fill="#587181" stroke="#587181" points="145.49,-42.88 142.18,-36.24 140.63,-43.49 145.49,-42.88"/>
-<text text-anchor="middle" x="152" y="-54.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">是</text>
+<path fill="none" stroke="#597d94" d="M339.5,-59.91C339.5,-54.77 339.5,-49.01 339.5,-43.49"/>
+<polygon fill="#597d94" stroke="#597d94" points="342.02,-43.37 339.5,-36.17 336.98,-43.37 342.02,-43.37"/>
 </g>
 <!-- A -->
 <g id="node1" class="node">
 <title>A</title>
-<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M335.5,-671C335.5,-671 194.5,-671 194.5,-671 188.5,-671 182.5,-665 182.5,-659 182.5,-659 182.5,-647 182.5,-647 182.5,-641 188.5,-635 194.5,-635 194.5,-635 335.5,-635 335.5,-635 341.5,-635 347.5,-641 347.5,-647 347.5,-647 347.5,-659 347.5,-659 347.5,-665 341.5,-671 335.5,-671"/>
-<text text-anchor="middle" x="265" y="-649.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">业务探针、批次和回执</text>
-</g>
-<!-- C -->
-<g id="node2" class="node">
-<title>C</title>
-<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M430.5,-604C430.5,-604 303.5,-604 303.5,-604 297.5,-604 291.5,-598 291.5,-592 291.5,-592 291.5,-580 291.5,-580 291.5,-574 297.5,-568 303.5,-568 303.5,-568 430.5,-568 430.5,-568 436.5,-568 442.5,-574 442.5,-580 442.5,-580 442.5,-592 442.5,-592 442.5,-598 436.5,-604 430.5,-604"/>
-<text text-anchor="middle" x="367" y="-582.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">对齐业务对象与时间</text>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M308.5,-336C308.5,-336 122.5,-336 122.5,-336 116.5,-336 110.5,-330 110.5,-324 110.5,-324 110.5,-312 110.5,-312 110.5,-306 116.5,-300 122.5,-300 122.5,-300 308.5,-300 308.5,-300 314.5,-300 320.5,-306 320.5,-312 320.5,-312 320.5,-324 320.5,-324 320.5,-330 314.5,-336 308.5,-336"/>
+<text text-anchor="middle" x="215.5" y="-314.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">业务入口报障或设备发现风险</text>
 </g>
 <!-- B -->
-<g id="node3" class="node">
+<g id="node2" class="node">
 <title>B</title>
-<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M555,-671C555,-671 385,-671 385,-671 379,-671 373,-665 373,-659 373,-659 373,-647 373,-647 373,-641 379,-635 385,-635 385,-635 555,-635 555,-635 561,-635 567,-641 567,-647 567,-647 567,-659 567,-659 567,-665 561,-671 555,-671"/>
-<text text-anchor="middle" x="470" y="-649.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">主机、交换机、阵列和变更</text>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M322.5,-276C322.5,-276 108.5,-276 108.5,-276 102.5,-276 96.5,-270 96.5,-264 96.5,-264 96.5,-252 96.5,-252 96.5,-246 102.5,-240 108.5,-240 108.5,-240 322.5,-240 322.5,-240 328.5,-240 334.5,-246 334.5,-252 334.5,-252 334.5,-264 334.5,-264 334.5,-270 328.5,-276 322.5,-276"/>
+<text text-anchor="middle" x="215.5" y="-254.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">采集时间窗、对象映射和原始证据</text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#e9e9ff" stroke="#7775b2" stroke-width="1.3" d="M309.5,-216C309.5,-216 121.5,-216 121.5,-216 115.5,-216 109.5,-210 109.5,-204 109.5,-204 109.5,-192 109.5,-192 109.5,-186 115.5,-180 121.5,-180 121.5,-180 309.5,-180 309.5,-180 315.5,-180 321.5,-186 321.5,-192 321.5,-192 321.5,-204 321.5,-204 321.5,-210 315.5,-216 309.5,-216"/>
+<text text-anchor="middle" x="215.5" y="-194.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">AA：分析工具给出候选责任域</text>
 </g>
 <!-- D -->
 <g id="node4" class="node">
 <title>D</title>
-<polygon fill="#fff3d8" stroke="#a67731" stroke-width="1.25" points="247,-537 125,-508 247,-479 369,-508 247,-537"/>
-<text text-anchor="middle" x="247" y="-504.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">证据足以定界？</text>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M164,-156C164,-156 21,-156 21,-156 15,-156 9,-150 9,-144 9,-144 9,-132 9,-132 9,-126 15,-120 21,-120 21,-120 164,-120 164,-120 170,-120 176,-126 176,-132 176,-132 176,-144 176,-144 176,-150 170,-156 164,-156"/>
+<text text-anchor="middle" x="92.5" y="-134.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">缺证：待查字段与反证</text>
 </g>
 <!-- E -->
 <g id="node5" class="node">
 <title>E</title>
-<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M429.5,-36C429.5,-36 274.5,-36 274.5,-36 268.5,-36 262.5,-30 262.5,-24 262.5,-24 262.5,-12 262.5,-12 262.5,-6 268.5,0 274.5,0 274.5,0 429.5,0 429.5,0 435.5,0 441.5,-6 441.5,-12 441.5,-12 441.5,-24 441.5,-24 441.5,-30 435.5,-36 429.5,-36"/>
-<text text-anchor="middle" x="352" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">工单列明缺口，人工补证</text>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M461,-156C461,-156 218,-156 218,-156 212,-156 206,-150 206,-144 206,-144 206,-132 206,-132 206,-126 212,-120 218,-120 218,-120 461,-120 461,-120 467,-120 473,-126 473,-132 473,-132 473,-144 473,-144 473,-150 467,-156 461,-156"/>
+<text text-anchor="middle" x="339.5" y="-134.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">有证：责任组确认，必要时经审批处置</text>
 </g>
 <!-- F -->
 <g id="node6" class="node">
 <title>F</title>
-<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M289,-437C289,-437 119,-437 119,-437 113,-437 107,-431 107,-425 107,-425 107,-413 107,-413 107,-407 113,-401 119,-401 119,-401 289,-401 289,-401 295,-401 301,-407 301,-413 301,-413 301,-425 301,-425 301,-431 295,-437 289,-437"/>
-<text text-anchor="middle" x="204" y="-415.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">责任组确认对象和处置方案</text>
+<path fill="#e0f5ec" stroke="#528b76" stroke-width="1.3" d="M439.5,-96C439.5,-96 239.5,-96 239.5,-96 233.5,-96 227.5,-90 227.5,-84 227.5,-84 227.5,-72 227.5,-72 227.5,-66 233.5,-60 239.5,-60 239.5,-60 439.5,-60 439.5,-60 445.5,-60 451.5,-66 451.5,-72 451.5,-72 451.5,-84 451.5,-84 451.5,-90 445.5,-96 439.5,-96"/>
+<text text-anchor="middle" x="339.5" y="-74.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">业务人员复测并在工单记录终态</text>
 </g>
 <!-- G -->
 <g id="node7" class="node">
 <title>G</title>
-<polygon fill="#fff3d8" stroke="#a67731" stroke-width="1.25" points="186,-370 64,-341 186,-312 308,-341 186,-370"/>
-<text text-anchor="middle" x="186" y="-337.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">涉及生产变更？</text>
-</g>
-<!-- H -->
-<g id="node8" class="node">
-<title>H</title>
-<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M276.5,-270C276.5,-270 135.5,-270 135.5,-270 129.5,-270 123.5,-264 123.5,-258 123.5,-258 123.5,-246 123.5,-246 123.5,-240 129.5,-234 135.5,-234 135.5,-234 276.5,-234 276.5,-234 282.5,-234 288.5,-240 288.5,-246 288.5,-246 288.5,-258 288.5,-258 288.5,-264 282.5,-270 276.5,-270"/>
-<text text-anchor="middle" x="206" y="-248.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">审批并执行已验证剧本</text>
-</g>
-<!-- I -->
-<g id="node9" class="node">
-<title>I</title>
-<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M200,-203C200,-203 102,-203 102,-203 96,-203 90,-197 90,-191 90,-191 90,-179 90,-179 90,-173 96,-167 102,-167 102,-167 200,-167 200,-167 206,-167 212,-173 212,-179 212,-179 212,-191 212,-191 212,-197 206,-203 200,-203"/>
-<text text-anchor="middle" x="151" y="-181.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">从业务入口复测</text>
-</g>
-<!-- J -->
-<g id="node10" class="node">
-<title>J</title>
-<polygon fill="#fff3d8" stroke="#a67731" stroke-width="1.25" points="151,-136 0,-107 151,-78 302,-107 151,-136"/>
-<text text-anchor="middle" x="151" y="-103.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">积压和差异已核清？</text>
-</g>
-<!-- K -->
-<g id="node11" class="node">
-<title>K</title>
-<path fill="#ddf2e8" stroke="#3f7f6f" stroke-width="1.25" d="M225,-36C225,-36 55,-36 55,-36 49,-36 43,-30 43,-24 43,-24 43,-12 43,-12 43,-6 49,0 55,0 55,0 225,0 225,0 231,0 237,-6 237,-12 237,-12 237,-24 237,-24 237,-30 231,-36 225,-36"/>
-<text text-anchor="middle" x="140" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">业务签认，结论进入回放库</text>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M425.5,-36C425.5,-36 253.5,-36 253.5,-36 247.5,-36 241.5,-30 241.5,-24 241.5,-24 241.5,-12 241.5,-12 241.5,-6 247.5,0 253.5,0 253.5,0 425.5,0 425.5,0 431.5,0 437.5,-6 437.5,-12 437.5,-12 437.5,-24 437.5,-24 437.5,-30 431.5,-36 425.5,-36"/>
+<text text-anchor="middle" x="339.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">回放误派与复发，更新规则</text>
 </g>
 </g>
 </svg>

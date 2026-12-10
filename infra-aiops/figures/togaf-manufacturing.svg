@@ -1,160 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 840" width="1340" height="840">
-<defs>
-  <linearGradient id="hdrGrad" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#0F172A"/>
-    <stop offset="100%" stop-color="#B45309"/>
-  </linearGradient>
-  <marker id="arrowDown" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-    <path d="M 1 1 L 9 5 L 1 9 z" fill="#64748B"/>
-  </marker>
-  <marker id="arrowRight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-    <path d="M 1 1 L 9 5 L 1 9 z" fill="#C2410C"/>
-  </marker>
-  <marker id="arrowLeft" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-    <path d="M 9 1 L 1 5 L 9 9 z" fill="#C2410C"/>
-  </marker>
-</defs>
-<rect width="1340" height="840" fill="#F8FAFC"/>
-<rect x="0" y="0" width="1340" height="74" fill="url(#hdrGrad)"/>
-<text x="26" y="33" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">智能制造行业 TOGAF 四层全景架构与存储 AIOps 定位</text>
-<text x="26" y="56" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="400" fill="#CBD5E1">以丰田汽车零件订购系统停产复盘、广汽因湃动力电池工业质检数据湖为依据</text>
-<rect x="1050" y="18" width="264" height="38" rx="6" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.28)"/>
-<text x="1182" y="41" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC" text-anchor="middle">TOGAF BA · AA · DA · TA</text>
-<rect x="22" y="90" width="934" height="152" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
-<rect x="22" y="90" width="114" height="152" rx="8" fill="#1D4ED8"/>
-<rect x="128" y="90" width="8" height="152" fill="#1D4ED8"/>
-<text x="79.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">BA</text>
-<text x="79.0" y="172.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">业务架构</text>
-<text x="79.0" y="191.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">做什么/组织分工</text>
-<rect x="150.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
-<rect x="150.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
-<text x="160.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">生产计划与 JIT 零件订购</text>
-<text x="160.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 按排产精准订购零部件与供料</text>
-<text x="160.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：生产计划与供应链部门</text>
-<text x="160.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 痛点代价：订购中断致产线停产</text>
-<rect x="418.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
-<rect x="418.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
-<text x="428.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">产线 AOI 视觉质量检测</text>
-<text x="428.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 切叠等核心工序全量拍照质检</text>
-<text x="428.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：制造工程与产线运营部</text>
-<text x="428.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 要求：7×24 连续采集零丢帧</text>
-<rect x="686.0" y="102" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
-<rect x="686.0" y="102" width="256.0" height="4" rx="2" fill="#1D4ED8"/>
-<text x="696.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">产品全生命周期条码追溯</text>
-<text x="696.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 质量复核与客诉按条码调全组图</text>
-<text x="696.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 组织：质量管理部（QA）</text>
-<text x="696.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 目标：跨周/月完整回溯防覆盖</text>
-<line x1="270" y1="244" x2="270" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="540" y1="244" x2="540" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="810" y1="244" x2="810" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<rect x="22" y="260" width="934" height="152" rx="8" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.5"/>
-<rect x="22" y="260" width="114" height="152" rx="8" fill="#15803D"/>
-<rect x="128" y="260" width="8" height="152" fill="#15803D"/>
-<text x="79.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">AA</text>
-<text x="79.0" y="342.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">应用架构</text>
-<text x="79.0" y="361.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">哪些系统/如何交互</text>
-<rect x="150.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
-<rect x="150.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
-<text x="160.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">ERP / MES 与零件订购系统</text>
-<text x="160.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 生产排程、零件订单处理系统</text>
-<text x="160.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 定期执行数据库清理与维护作业</text>
-<text x="160.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 主备订购服务需严格物理隔离</text>
-<rect x="418.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
-<rect x="418.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
-<text x="428.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">工控机视觉检测与上传服务</text>
-<text x="428.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 工业相机接入边缘工控机（IPC）</text>
-<text x="428.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 本地初检并持续上传至中心湖</text>
-<text x="428.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 断点续传与上传积压监控</text>
-<rect x="686.0" y="272" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
-<rect x="686.0" y="272" width="256.0" height="4" rx="2" fill="#15803D"/>
-<text x="696.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">质检检索与 AI 训练平台</text>
-<text x="696.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 按产品条码批量预览与检索服务</text>
-<text x="696.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• AI 质检模型训练平台（ModelArts）</text>
-<text x="696.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 生命周期策略管理（DME 联动）</text>
-<line x1="270" y1="414" x2="270" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="540" y1="414" x2="540" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="810" y1="414" x2="810" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<rect x="22" y="430" width="934" height="152" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
-<rect x="22" y="430" width="114" height="152" rx="8" fill="#B45309"/>
-<rect x="128" y="430" width="8" height="152" fill="#B45309"/>
-<text x="79.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">DA</text>
-<text x="79.0" y="512.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">数据架构</text>
-<text x="79.0" y="531.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">数据组织/存储/治理</text>
-<rect x="150.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
-<rect x="150.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
-<text x="160.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">生产订单与主数据（结构化）</text>
-<text x="160.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 订单表、BOM、供应商发运记录</text>
-<text x="160.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 维护清理作业产生瞬时临时数据</text>
-<text x="160.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 必须保障订单唯一性与可交付</text>
-<rect x="418.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
-<rect x="418.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
-<text x="428.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">海量质检图像（非结构化）</text>
-<text x="428.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 广汽因湃单工序 &gt;2,000 万图/日</text>
-<text x="428.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 日增 &gt;10 TB，每条码 &gt;130 张图</text>
-<text x="428.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 边缘仅留 30 天，极易循环覆盖</text>
-<rect x="686.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
-<rect x="686.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
-<text x="696.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">条码元数据索引与分级留存</text>
-<text x="696.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 条码 ↔ 图像对象映射索引库</text>
-<text x="696.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 按组件设定热/温/冷留存周期</text>
-<text x="696.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 区分“对象存在”与“索引可查”</text>
-<line x1="270" y1="584" x2="270" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="540" y1="584" x2="540" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="810" y1="584" x2="810" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<rect x="22" y="600" width="934" height="162" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
-<rect x="22" y="600" width="114" height="162" rx="8" fill="#334155"/>
-<rect x="128" y="600" width="8" height="162" fill="#334155"/>
-<text x="79.0" y="667.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">TA</text>
-<text x="79.0" y="687.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">技术架构</text>
-<text x="79.0" y="706.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">底层设施如何支撑</text>
-<rect x="150.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="150.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
-<text x="160.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">产线边缘相机与工控机</text>
-<text x="160.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 车间工业相机、工控机本地盘</text>
-<text x="160.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 工厂工业以太网汇聚上行</text>
-<text x="160.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 边缘容量受限且运维触达难</text>
-<rect x="418.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="418.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
-<text x="428.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">订购服务器与数据库存储</text>
-<text x="428.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 业务主机、文件系统配额与卷</text>
-<text x="428.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 丰田教训：主备共用同套系统</text>
-<text x="428.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 临时空间打满导致主备同失效</text>
-<rect x="686.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="686.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
-<text x="696.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">全闪分布式质检数据湖</text>
-<text x="696.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 广汽因湃：OceanStor Pacific 全闪</text>
-<text x="696.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• EB 级弹性扩展 + 混合负载适配</text>
-<text x="696.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 配套 DME 统一纳管与智算服务器</text>
-<rect x="992" y="90" width="326" height="672" rx="10" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
-<rect x="992" y="90" width="326" height="48" rx="10" fill="#C2410C"/>
-<rect x="992" y="128" width="326" height="10" fill="#C2410C"/>
-<text x="1155.0" y="113" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">制造存储 AIOps 嵌入与闭环</text>
-<text x="1155.0" y="131" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#E2E8F0" text-anchor="middle">防停产变更预检 + 防漏图水位对账</text>
-<rect x="1004" y="150" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#C2410C" stroke-width="1.2"/>
-<text x="1014" y="174" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#C2410C">① 变更前预检：防丰田式满盘停产</text>
-<text x="1014" y="198.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 打通作业→临时区→文件系统→卷</text>
-<text x="1014" y="219.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 结合历史峰值预测维护空间缺口</text>
-<text x="1014" y="240.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 强制识别主备共因依赖，提前拦停</text>
-<line x1="960" y1="166.0" x2="988" y2="166.0" stroke="#C2410C" stroke-width="2" stroke-dasharray="5,3" marker-start="url(#arrowLeft)" marker-end="url(#arrowRight)"/>
-<rect x="1004" y="302" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#C2410C" stroke-width="1.2"/>
-<text x="1014" y="326" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#C2410C">② 条码四段水位：防质检图黑洞</text>
-<text x="1014" y="350.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 核对：工位应产 → 上传 → 对象 → 索引</text>
-<text x="1014" y="371.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 精准区分未上传、未索引、已过期</text>
-<text x="1014" y="392.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 避免只看总字节漏掉小图缺失</text>
-<line x1="958" y1="336.0" x2="988" y2="336.0" stroke="#C2410C" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
-<rect x="1004" y="454" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#C2410C" stroke-width="1.2"/>
-<text x="1014" y="478" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#C2410C">③ 责任域分流与受控处置</text>
-<text x="1014" y="502.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 配额/文件系统满派主机或 DBA 组</text>
-<text x="1014" y="523.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 池容量与对象读写异常派存储组</text>
-<text x="1014" y="544.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 清理策略须经质量负责人审批</text>
-<line x1="958" y1="506.0" x2="988" y2="506.0" stroke="#C2410C" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
-<rect x="1004" y="606" width="302" height="144" rx="7" fill="#FFFFFF" stroke="#C2410C" stroke-width="1.2"/>
-<text x="1014" y="630" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#C2410C">④ 真实痛点为何产生</text>
-<text x="1014" y="654.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 存储池有余量但主机临时区已满</text>
-<text x="1014" y="675.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 边缘 30 天循环覆盖造成不可逆丢图</text>
-<text x="1014" y="696.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 对象落地与检索索引异步脱节</text>
-<line x1="958" y1="681.0" x2="988" y2="681.0" stroke="#C2410C" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
-<rect x="22" y="778" width="1296" height="46" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
-<text x="36" y="798" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">公开参考依据：丰田 2023 订购系统故障官方说明〔S11〕；广汽因湃电池质检数据平台〔S12〕；华为工业 AI 质检方案〔S55〕</text>
-<text x="36" y="815" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#475569">图例：实线箭头 = 企业业务/应用/数据/技术正常调用与支撑链；右侧虚线箭头 = AIOps 跨层取证、定界与业务端复测闭环。</text>
+<svg width="498pt" height="458pt"
+ viewBox="0.00 0.00 498.32 458.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 438.16)">
+<title>广汽因湃｜质检图从哪里来，质量人员怎样回查</title>
+<polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-438.16 478.16,-438.16 478.16,20.16 -20.16,20.16"/>
+<text text-anchor="middle" x="229" y="-401.2" font-family="Noto Sans CJK SC" font-size="16.00" fill="#14324a">广汽因湃｜质检图从哪里来，质量人员怎样回查</text>
+<text text-anchor="middle" x="229" y="-383.2" font-family="Noto Sans CJK SC" font-size="16.00" fill="#14324a">案例报道的业务与数据交接，未披露完整 API 调用顺序 〔S12〕</text>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#597d94" d="M229,-337.93C229,-332.48 229,-326.33 229,-320.45"/>
+<polygon fill="#597d94" stroke="#597d94" points="231.52,-320.43 229,-313.23 226.48,-320.43 231.52,-320.43"/>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#597d94" d="M229,-276.7C229,-268.14 229,-257.66 229,-248.3"/>
+<polygon fill="#597d94" stroke="#597d94" points="231.52,-248.3 229,-241.1 226.48,-248.3 231.52,-248.3"/>
+<text text-anchor="middle" x="274.5" y="-256.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#364e61">生成的质检图归档</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#597d94" d="M229,-204.7C229,-196.14 229,-185.66 229,-176.3"/>
+<polygon fill="#597d94" stroke="#597d94" points="231.52,-176.3 229,-169.1 226.48,-176.3 231.52,-176.3"/>
+<text text-anchor="middle" x="252" y="-184.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#364e61">支持检索</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#597d94" d="M229,-132.7C229,-124.14 229,-113.66 229,-104.3"/>
+<polygon fill="#597d94" stroke="#597d94" points="231.52,-104.3 229,-97.1 226.48,-104.3 231.52,-104.3"/>
+<text text-anchor="middle" x="263" y="-112.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#364e61">提供检索能力</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#597d94" d="M229,-60.93C229,-55.48 229,-49.33 229,-43.45"/>
+<polygon fill="#597d94" stroke="#597d94" points="231.52,-43.43 229,-36.23 226.48,-43.43 231.52,-43.43"/>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M315,-374C315,-374 143,-374 143,-374 137,-374 131,-368 131,-362 131,-362 131,-350 131,-350 131,-344 137,-338 143,-338 143,-338 315,-338 315,-338 321,-338 327,-344 327,-350 327,-350 327,-362 327,-362 327,-368 321,-374 315,-374"/>
+<text text-anchor="middle" x="229" y="-352.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">工业相机捕捉切叠工序图像</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M279,-313C279,-313 179,-313 179,-313 173,-313 167,-307 167,-301 167,-301 167,-289 167,-289 167,-283 173,-277 179,-277 179,-277 279,-277 279,-277 285,-277 291,-283 291,-289 291,-289 291,-301 291,-301 291,-307 285,-313 279,-313"/>
+<text text-anchor="middle" x="229" y="-291.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">工控机视觉检测</text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M316.5,-241C316.5,-241 141.5,-241 141.5,-241 135.5,-241 129.5,-235 129.5,-229 129.5,-229 129.5,-217 129.5,-217 129.5,-211 135.5,-205 141.5,-205 141.5,-205 316.5,-205 316.5,-205 322.5,-205 328.5,-211 328.5,-217 328.5,-217 328.5,-229 328.5,-229 328.5,-235 322.5,-241 316.5,-241"/>
+<text text-anchor="middle" x="229" y="-219.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">OceanStor Pacific 集中保存</text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M309.5,-169C309.5,-169 148.5,-169 148.5,-169 142.5,-169 136.5,-163 136.5,-157 136.5,-157 136.5,-145 136.5,-145 136.5,-139 142.5,-133 148.5,-133 148.5,-133 309.5,-133 309.5,-133 315.5,-133 321.5,-139 321.5,-145 321.5,-145 321.5,-157 321.5,-157 321.5,-163 315.5,-169 309.5,-169"/>
+<text text-anchor="middle" x="229" y="-147.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">DME 提供数据管理和检索</text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M322,-97C322,-97 136,-97 136,-97 130,-97 124,-91 124,-85 124,-85 124,-73 124,-73 124,-67 130,-61 136,-61 136,-61 322,-61 322,-61 328,-61 334,-67 334,-73 334,-73 334,-85 334,-85 334,-91 328,-97 322,-97"/>
+<text text-anchor="middle" x="229" y="-75.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">质量人员按产品条码批量回查</text>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#e0f5ec" stroke="#528b76" stroke-width="1.3" d="M272,-36C272,-36 186,-36 186,-36 180,-36 174,-30 174,-24 174,-24 174,-12 174,-12 174,-6 180,0 186,0 186,0 272,0 272,0 278,0 284,-6 284,-12 284,-12 284,-24 284,-24 284,-30 278,-36 272,-36"/>
+<text text-anchor="middle" x="229" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">复核关联图组</text>
+</g>
+</g>
 </svg>

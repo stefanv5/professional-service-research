@@ -1,178 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 840" width="1340" height="840">
-<defs>
-  <linearGradient id="hdrGrad" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#0F172A"/>
-    <stop offset="100%" stop-color="#312E81"/>
-  </linearGradient>
-  <marker id="arrowDown" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-    <path d="M 1 1 L 9 5 L 1 9 z" fill="#64748B"/>
-  </marker>
-  <marker id="arrowRight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-    <path d="M 1 1 L 9 5 L 1 9 z" fill="#4338CA"/>
-  </marker>
-  <marker id="arrowLeft" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-    <path d="M 9 1 L 1 5 L 9 9 z" fill="#4338CA"/>
-  </marker>
-</defs>
-<rect width="1340" height="840" fill="#F8FAFC"/>
-<rect x="0" y="0" width="1340" height="74" fill="url(#hdrGrad)"/>
-<text x="26" y="33" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">业界 AIOps 总体参考架构（TOGAF 四层全景视图）</text>
-<text x="26" y="56" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="400" fill="#CBD5E1">打通“设备主动支持 → 跨域故障定界 → 受控变更执行 → 业务入口复测”的端到端闭环</text>
-<rect x="1050" y="18" width="264" height="38" rx="6" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.28)"/>
-<text x="1182" y="41" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC" text-anchor="middle">TOGAF 全局参考蓝图</text>
-<rect x="22" y="90" width="934" height="152" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
-<rect x="22" y="90" width="114" height="152" rx="8" fill="#1D4ED8"/>
-<rect x="128" y="90" width="8" height="152" fill="#1D4ED8"/>
-<text x="79.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">BA</text>
-<text x="79.0" y="172.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">业务架构</text>
-<text x="79.0" y="191.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">运维组织与场景闭环</text>
-<rect x="150.0" y="102" width="189.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
-<rect x="150.0" y="102" width="189.0" height="4" rx="2" fill="#1D4ED8"/>
-<text x="160.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">场景 1：设备主动支持</text>
-<text x="160.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 硬件/容量风险提前预警</text>
-<text x="160.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• Call Home 自动开原厂支持单</text>
-<text x="160.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 代表：土耳其 İşbank（DME IQ）</text>
-<line x1="340.0" y1="166.0" x2="350.0" y2="166.0" stroke="#1D4ED8" stroke-width="1.8"/>
-<rect x="351.0" y="102" width="189.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
-<rect x="351.0" y="102" width="189.0" height="4" rx="2" fill="#1D4ED8"/>
-<text x="361.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">场景 2：跨域故障定界</text>
-<text x="361.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 业务变慢时分清应用/网/存责任</text>
-<text x="361.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 给出反证，缺证据时主动拒判</text>
-<text x="361.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 代表：交通银行 / FreedomPay</text>
-<line x1="541.0" y1="166.0" x2="551.0" y2="166.0" stroke="#1D4ED8" stroke-width="1.8"/>
-<rect x="552.0" y="102" width="189.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
-<rect x="552.0" y="102" width="189.0" height="4" rx="2" fill="#1D4ED8"/>
-<text x="562.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">场景 3：重复事件自动化</text>
-<text x="562.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 托管团队按月提炼高频重复单</text>
-<text x="562.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• ChatOps + 剧本自动恢复</text>
-<text x="562.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 代表：三菱汽车（Kyndryl）</text>
-<line x1="742.0" y1="166.0" x2="752.0" y2="166.0" stroke="#1D4ED8" stroke-width="1.8"/>
-<rect x="753.0" y="102" width="189.0" height="128" rx="6" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
-<rect x="753.0" y="102" width="189.0" height="4" rx="2" fill="#1D4ED8"/>
-<text x="763.0" y="128" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">业务级验收与治理</text>
-<text x="763.0" y="152.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 业务方用原入口复测签认</text>
-<text x="763.0" y="173.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 核算首派正确率与业务恢复时长</text>
-<text x="763.0" y="194.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 区分维保边界与新增运营服务</text>
-<line x1="270" y1="244" x2="270" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="540" y1="244" x2="540" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="810" y1="244" x2="810" y2="257" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<rect x="22" y="260" width="934" height="152" rx="8" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.5"/>
-<rect x="22" y="260" width="114" height="152" rx="8" fill="#15803D"/>
-<rect x="128" y="260" width="8" height="152" fill="#15803D"/>
-<text x="79.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">AA</text>
-<text x="79.0" y="342.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">应用架构</text>
-<text x="79.0" y="361.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">核心运维系统交互</text>
-<rect x="150.0" y="272" width="189.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
-<rect x="150.0" y="272" width="189.0" height="4" rx="2" fill="#15803D"/>
-<text x="160.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">统一可观测与降噪</text>
-<text x="160.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• Prometheus + Alertmanager</text>
-<text x="160.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• Dynatrace 全栈问题关联</text>
-<text x="160.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 告警分组去重与抑制</text>
-<line x1="340.0" y1="336.0" x2="350.0" y2="336.0" stroke="#15803D" stroke-width="1.8"/>
-<rect x="351.0" y="272" width="189.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
-<rect x="351.0" y="272" width="189.0" height="4" rx="2" fill="#15803D"/>
-<text x="361.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">域内存储/网/算分析</text>
-<text x="361.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 华为 DME / iBMC / FabricInsight</text>
-<text x="361.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• Dell AIOps / NetApp AIQ / Pure1</text>
-<text x="361.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• HPE InfoSight / 浪潮 / 新华三</text>
-<line x1="541.0" y1="336.0" x2="551.0" y2="336.0" stroke="#15803D" stroke-width="1.8"/>
-<rect x="552.0" y="272" width="189.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
-<rect x="552.0" y="272" width="189.0" height="4" rx="2" fill="#15803D"/>
-<text x="562.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">智能编排与多 Agent</text>
-<text x="562.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 规则引擎（快思考秒级响应）</text>
-<text x="562.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• 时序 ML + LLM + 图谱（深思考）</text>
-<text x="562.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• DataMaster「1+1+N」协同</text>
-<line x1="742.0" y1="336.0" x2="752.0" y2="336.0" stroke="#15803D" stroke-width="1.8"/>
-<rect x="753.0" y="272" width="189.0" height="128" rx="6" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
-<rect x="753.0" y="272" width="189.0" height="4" rx="2" fill="#15803D"/>
-<text x="763.0" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">ITSM 执行与业务复测</text>
-<text x="763.0" y="322.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• ServiceNow / 客户 ITSM 工单</text>
-<text x="763.0" y="343.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• Ansible AWX 审批与防重执行</text>
-<text x="763.0" y="364.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="400" fill="#334155" text-anchor="start">• DCMTK / 账务条码合成复测</text>
-<line x1="270" y1="414" x2="270" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="540" y1="414" x2="540" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="810" y1="414" x2="810" y2="427" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<rect x="22" y="430" width="934" height="152" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
-<rect x="22" y="430" width="114" height="152" rx="8" fill="#B45309"/>
-<rect x="128" y="430" width="8" height="152" fill="#B45309"/>
-<text x="79.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">DA</text>
-<text x="79.0" y="512.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">数据架构</text>
-<text x="79.0" y="531.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">运维数据组织与治理</text>
-<rect x="150.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
-<rect x="150.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
-<text x="160.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">全栈三支柱遥测数据</text>
-<text x="160.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• Metrics（时延/IOPS/队列/容量）</text>
-<text x="160.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• Logs（百亿级系统与业务日志）</text>
-<text x="160.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• Traces（OpenTelemetry 请求链）</text>
-<rect x="418.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
-<rect x="418.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
-<text x="428.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">动态 CMDB 与因果拓扑</text>
-<text x="428.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 业务键 ↔ 应用实例 ↔ 主机</text>
-<text x="428.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 主机 ↔ 网络/SAN 路径 ↔ 卷/池</text>
-<text x="428.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 必须校验时间同步与采样粒度</text>
-<rect x="686.0" y="442" width="256.0" height="128" rx="6" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
-<rect x="686.0" y="442" width="256.0" height="4" rx="2" fill="#B45309"/>
-<text x="696.0" y="468" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">知识图谱与盲测真值库</text>
-<text x="696.0" y="492.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 故障知识图谱、SOP 与 RAG 文档</text>
-<text x="696.0" y="513.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 历史工单真值与反例回放集</text>
-<text x="696.0" y="534.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 脱敏白名单保障隐私与合规</text>
-<line x1="270" y1="584" x2="270" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="540" y1="584" x2="540" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<line x1="810" y1="584" x2="810" y2="597" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowDown)"/>
-<rect x="22" y="600" width="934" height="162" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
-<rect x="22" y="600" width="114" height="162" rx="8" fill="#334155"/>
-<rect x="128" y="600" width="8" height="162" fill="#334155"/>
-<text x="79.0" y="667.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">TA</text>
-<text x="79.0" y="687.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">技术架构</text>
-<text x="79.0" y="706.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="400" fill="#E2E8F0" text-anchor="middle">采集/算力/安全护栏</text>
-<rect x="150.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="150.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
-<text x="160.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">带内与带外全栈探针</text>
-<text x="160.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• OTel Collector / sysstat iostat</text>
-<text x="160.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• NetApp Harvest / 厂商 REST API</text>
-<text x="160.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 独立带外通道防核心网断流失明</text>
-<rect x="418.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="418.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
-<text x="428.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">混合推理与存储引擎</text>
-<text x="428.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 时序库 + 图数据库 + 向量检索</text>
-<text x="428.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 确定性规则 + 专用预测模型 + LLM</text>
-<text x="428.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 支持私有化内网部署与云端协同</text>
-<rect x="686.0" y="612" width="256.0" height="138" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="686.0" y="612" width="256.0" height="4" rx="2" fill="#334155"/>
-<text x="696.0" y="638" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0F172A">数字孪生与安全护栏</text>
-<text x="696.0" y="662.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 配置变更先在数字孪生沙箱预演</text>
-<text x="696.0" y="683.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 只读定界、写操作强审批与回退</text>
-<text x="696.0" y="704.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.0" font-weight="400" fill="#334155" text-anchor="start">• 审计留痕与 ITSS/金融合规</text>
-<rect x="992" y="90" width="326" height="672" rx="10" fill="#EEF2FF" stroke="#4338CA" stroke-width="2"/>
-<rect x="992" y="90" width="326" height="48" rx="10" fill="#4338CA"/>
-<rect x="992" y="128" width="326" height="10" fill="#4338CA"/>
-<text x="1155.0" y="113" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">端到端落地关键控制点</text>
-<text x="1155.0" y="131" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#E2E8F0" text-anchor="middle">从“告警消失”到“业务真正恢复”</text>
-<rect x="1004" y="150" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.2"/>
-<text x="1014" y="174" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#4338CA">① 解决什么核心痛点</text>
-<text x="1014" y="198.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 工具烟囱林立，各域各报各的警</text>
-<text x="1014" y="219.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 阵列指标正常但上层业务仍中断</text>
-<text x="1014" y="240.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 人工跨团队拉群定界耗时长、易错派</text>
-<line x1="960" y1="166.0" x2="988" y2="166.0" stroke="#4338CA" stroke-width="2" stroke-dasharray="5,3" marker-start="url(#arrowLeft)" marker-end="url(#arrowRight)"/>
-<rect x="1004" y="302" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.2"/>
-<text x="1014" y="326" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#4338CA">② 业界真实交付终点分层</text>
-<text x="1014" y="350.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• L1 主动支持：自动开原厂单（İşbank）</text>
-<text x="1014" y="371.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• L2 智能定界：分钟级线索（交通银行）</text>
-<text x="1014" y="392.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• L3 自动恢复：37% 自愈（三菱汽车）</text>
-<line x1="958" y1="336.0" x2="988" y2="336.0" stroke="#4338CA" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
-<rect x="1004" y="454" width="302" height="140" rx="7" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.2"/>
-<text x="1014" y="478" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#4338CA">③ 落地中的二阶新问题</text>
-<text x="1014" y="502.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 采样粒度粗（如 5min）漏掉短尖峰</text>
-<text x="1014" y="523.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 映射陈旧或日志断流导致 LLM 幻觉</text>
-<text x="1014" y="544.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 误抑制告警引发漏报风险</text>
-<line x1="958" y1="506.0" x2="988" y2="506.0" stroke="#4338CA" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
-<rect x="1004" y="606" width="302" height="144" rx="7" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.2"/>
-<text x="1014" y="630" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#4338CA">④ 工程防线与验收铁律</text>
-<text x="1014" y="654.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 证据缺失必须输出“拒判/待查”</text>
-<text x="1014" y="675.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 技术子单恢复 ≠ 业务工单关闭</text>
-<text x="1014" y="696.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">• 盲测回放验证首派正确率与净工时</text>
-<line x1="958" y1="681.0" x2="988" y2="681.0" stroke="#4338CA" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRight)"/>
-<rect x="22" y="778" width="1296" height="46" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
-<text x="36" y="798" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">公开参考依据：TOGAF ADM〔S52-S53〕；交通银行 DataMaster〔S19〕；浙江移动〔S10〕；三菱汽车 Kyndryl〔S20〕；FreedomPay〔S21〕；海内外存储友商及工具手册〔S25-S51〕</text>
-<text x="36" y="815" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#475569">图例：实线箭头 = 企业业务/应用/数据/技术正常调用与支撑链；右侧虚线箭头 = AIOps 跨层取证、定界与业务端复测闭环。</text>
+<svg width="495pt" height="436pt"
+ viewBox="0.00 0.00 495.32 436.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 416.16)">
+<title>交通银行 DataMaster｜AIOps 在运维应用的位置</title>
+<polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-416.16 475.16,-416.16 475.16,20.16 -20.16,20.16"/>
+<text text-anchor="middle" x="211" y="-379.2" font-family="Noto Sans CJK SC" font-size="16.00" fill="#14324a">交通银行 DataMaster｜AIOps 在运维应用的位置</text>
+<text text-anchor="middle" x="211" y="-361.2" font-family="Noto Sans CJK SC" font-size="16.00" fill="#14324a">按公开客户实践复绘，具体设备部署未披露 〔S19、S54〕</text>
+<!-- A&#45;&gt;D -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;D</title>
+<path fill="none" stroke="#597d94" d="M114.71,-243.93C116.37,-238.48 118.25,-232.33 120.04,-226.45"/>
+<polygon fill="#597d94" stroke="#597d94" points="122.55,-226.85 122.24,-219.23 117.73,-225.38 122.55,-226.85"/>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#597d94" d="M281.02,-243.93C254.72,-236.75 224,-228.36 196.98,-220.98"/>
+<polygon fill="#597d94" stroke="#597d94" points="197.45,-218.49 189.84,-219.03 196.12,-223.36 197.45,-218.49"/>
+</g>
+<!-- C&#45;&gt;B -->
+<g id="edge2" class="edge">
+<title>C&#45;&gt;B</title>
+<path fill="none" stroke="#597d94" d="M343.5,-315.7C343.5,-307.14 343.5,-296.66 343.5,-287.3"/>
+<polygon fill="#597d94" stroke="#597d94" points="346.02,-287.3 343.5,-280.1 340.98,-287.3 346.02,-287.3"/>
+<text text-anchor="middle" x="377.5" y="-295.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#364e61">经已接入接口</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#597d94" d="M127.5,-182.93C127.5,-177.48 127.5,-171.33 127.5,-165.45"/>
+<polygon fill="#597d94" stroke="#597d94" points="130.02,-165.43 127.5,-158.23 124.98,-165.43 130.02,-165.43"/>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#597d94" d="M127.5,-121.93C127.5,-116.48 127.5,-110.33 127.5,-104.45"/>
+<polygon fill="#597d94" stroke="#597d94" points="130.02,-104.43 127.5,-97.23 124.98,-104.43 130.02,-104.43"/>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#597d94" d="M127.5,-60.93C127.5,-55.48 127.5,-49.33 127.5,-43.45"/>
+<polygon fill="#597d94" stroke="#597d94" points="130.02,-43.43 127.5,-36.23 124.98,-43.43 130.02,-43.43"/>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M189.5,-280C189.5,-280 29.5,-280 29.5,-280 23.5,-280 17.5,-274 17.5,-268 17.5,-268 17.5,-256 17.5,-256 17.5,-250 23.5,-244 29.5,-244 29.5,-244 189.5,-244 189.5,-244 195.5,-244 201.5,-250 201.5,-256 201.5,-256 201.5,-268 201.5,-268 201.5,-274 195.5,-280 189.5,-280"/>
+<text text-anchor="middle" x="109.5" y="-258.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">BA：运维工程师发起排查</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M443,-280C443,-280 244,-280 244,-280 238,-280 232,-274 232,-268 232,-268 232,-256 232,-256 232,-250 238,-244 244,-244 244,-244 443,-244 443,-244 449,-244 455,-250 455,-256 455,-256 455,-268 455,-268 455,-274 449,-280 443,-280"/>
+<text text-anchor="middle" x="343.5" y="-258.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">DA：运维日志、API 数据和知识</text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M410.5,-352C410.5,-352 276.5,-352 276.5,-352 270.5,-352 264.5,-346 264.5,-340 264.5,-340 264.5,-328 264.5,-328 264.5,-322 270.5,-316 276.5,-316 276.5,-316 410.5,-316 410.5,-316 416.5,-316 422.5,-322 422.5,-328 422.5,-328 422.5,-340 422.5,-340 422.5,-346 416.5,-352 410.5,-352"/>
+<text text-anchor="middle" x="343.5" y="-330.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">TA：受管 IT 基础设施</text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#e9e9ff" stroke="#7775b2" stroke-width="1.3" d="M231.5,-219C231.5,-219 23.5,-219 23.5,-219 17.5,-219 11.5,-213 11.5,-207 11.5,-207 11.5,-195 11.5,-195 11.5,-189 17.5,-183 23.5,-183 23.5,-183 231.5,-183 231.5,-183 237.5,-183 243.5,-189 243.5,-195 243.5,-195 243.5,-207 243.5,-207 243.5,-213 237.5,-219 231.5,-219"/>
+<text text-anchor="middle" x="127.5" y="-197.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">AA：DataMaster 编排并调用工具</text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#e9e9ff" stroke="#7775b2" stroke-width="1.3" d="M243,-158C243,-158 12,-158 12,-158 6,-158 0,-152 0,-146 0,-146 0,-134 0,-134 0,-128 6,-122 12,-122 12,-122 243,-122 243,-122 249,-122 255,-128 255,-134 255,-134 255,-146 255,-146 255,-152 249,-158 243,-158"/>
+<text text-anchor="middle" x="127.5" y="-136.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">AA：规则匹配或结合模型进一步分析</text>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#e0f5ec" stroke="#528b76" stroke-width="1.3" d="M227.5,-97C227.5,-97 27.5,-97 27.5,-97 21.5,-97 15.5,-91 15.5,-85 15.5,-85 15.5,-73 15.5,-73 15.5,-67 21.5,-61 27.5,-61 27.5,-61 227.5,-61 227.5,-61 233.5,-61 239.5,-67 239.5,-73 239.5,-73 239.5,-85 239.5,-85 239.5,-91 233.5,-97 227.5,-97"/>
+<text text-anchor="middle" x="127.5" y="-75.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">候选异常线索、分析报告及建议</text>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M193.5,-36C193.5,-36 61.5,-36 61.5,-36 55.5,-36 49.5,-30 49.5,-24 49.5,-24 49.5,-12 49.5,-12 49.5,-6 55.5,0 61.5,0 61.5,0 193.5,0 193.5,0 199.5,0 205.5,-6 205.5,-12 205.5,-12 205.5,-24 205.5,-24 205.5,-30 199.5,-36 193.5,-36"/>
+<text text-anchor="middle" x="127.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">BA：工程师使用结果</text>
+</g>
+</g>
 </svg>

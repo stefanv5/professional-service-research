@@ -1,94 +1,65 @@
-<svg width="535pt" height="384pt"
- viewBox="0.00 0.00 535.38 384.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 366)">
-<title>同一报送截止时间前的两个窗口</title>
-<polygon fill="white" stroke="transparent" points="-18,18 -18,-366 517.38,-366 517.38,18 -18,18"/>
+<svg width="483pt" height="314pt"
+ viewBox="0.00 0.00 483.32 314.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 294.16)">
+<title>浦发银行｜公开的监管报送逻辑架构</title>
+<polygon fill="#ffffff" stroke="transparent" points="-20.16,20.16 -20.16,-294.16 463.16,-294.16 463.16,20.16 -20.16,20.16"/>
+<text text-anchor="middle" x="221.5" y="-257.2" font-family="Noto Sans CJK SC" font-size="16.00" fill="#14324a">浦发银行｜公开的监管报送逻辑架构</text>
+<text text-anchor="middle" x="221.5" y="-239.2" font-family="Noto Sans CJK SC" font-size="16.00" fill="#14324a">复绘官网材料图 9 及项目说明，现网物理部署未披露 〔S06〕</text>
 <!-- A&#45;&gt;B -->
 <g id="edge1" class="edge">
 <title>A&#45;&gt;B</title>
-<path fill="none" stroke="#587181" d="M373,-311.92C373,-304.81 373,-296.42 373,-288.66"/>
-<polygon fill="#587181" stroke="#587181" points="375.45,-288.19 373,-281.19 370.55,-288.19 375.45,-288.19"/>
+<path fill="none" stroke="#597d94" d="M183,-193.93C183,-188.48 183,-182.33 183,-176.45"/>
+<polygon fill="#597d94" stroke="#597d94" points="185.52,-176.43 183,-169.23 180.48,-176.43 185.52,-176.43"/>
 </g>
 <!-- B&#45;&gt;C -->
-<g id="edge2" class="edge">
-<title>B&#45;&gt;C</title>
-<path fill="none" stroke="#587181" d="M373,-244.92C373,-237.81 373,-229.42 373,-221.66"/>
-<polygon fill="#587181" stroke="#587181" points="375.45,-221.19 373,-214.19 370.55,-221.19 375.45,-221.19"/>
-</g>
-<!-- C&#45;&gt;D -->
 <g id="edge3" class="edge">
-<title>C&#45;&gt;D</title>
-<path fill="none" stroke="#587181" d="M323.71,-177.92C281.56,-163.31 220.96,-142.3 177.2,-127.13"/>
-<polygon fill="#587181" stroke="#587181" points="177.74,-124.73 170.32,-124.75 176.14,-129.36 177.74,-124.73"/>
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#597d94" d="M166.44,-132.7C157.68,-123.54 146.81,-112.19 137.42,-102.38"/>
+<polygon fill="#597d94" stroke="#597d94" points="139.17,-100.56 132.37,-97.1 135.53,-104.05 139.17,-100.56"/>
+<text text-anchor="middle" x="176" y="-112.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#364e61">数据模型</text>
 </g>
-<!-- C&#45;&gt;G -->
-<g id="edge7" class="edge">
-<title>C&#45;&gt;G</title>
-<path fill="none" stroke="#977240" stroke-dasharray="5,2" d="M373,-177.81C373,-164.82 373,-146.82 373,-132.35"/>
-<polygon fill="#977240" stroke="#977240" points="375.45,-132.15 373,-125.15 370.55,-132.15 375.45,-132.15"/>
-<text text-anchor="middle" x="396" y="-154.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#73562e">现场取证</text>
+<!-- B&#45;&gt;D -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#597d94" d="M213.09,-132.88C230.06,-123.22 251.41,-111.07 269.35,-100.86"/>
+<polygon fill="#597d94" stroke="#597d94" points="270.78,-102.94 275.8,-97.19 268.29,-98.56 270.78,-102.94"/>
+<text text-anchor="middle" x="296.5" y="-112.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#364e61">统一提供报送数据</text>
 </g>
 <!-- D&#45;&gt;E -->
 <g id="edge4" class="edge">
 <title>D&#45;&gt;E</title>
-<path fill="none" stroke="#587181" d="M174.74,-90.45C227.82,-74.79 309.3,-50.76 362.87,-34.96"/>
-<polygon fill="#587181" stroke="#587181" points="363.57,-37.31 369.59,-32.98 362.18,-32.61 363.57,-37.31"/>
-<text text-anchor="middle" x="322" y="-54.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">未通过</text>
-</g>
-<!-- D&#45;&gt;F -->
-<g id="edge6" class="edge">
-<title>D&#45;&gt;F</title>
-<path fill="none" stroke="#587181" d="M122,-77.99C122,-66.77 122,-53.97 122,-43.17"/>
-<polygon fill="#587181" stroke="#587181" points="124.45,-43.05 122,-36.05 119.55,-43.05 124.45,-43.05"/>
-<text text-anchor="middle" x="133.5" y="-54.2" font-family="Noto Sans CJK SC" font-size="11.00" fill="#36495a">通过</text>
-</g>
-<!-- E&#45;&gt;C -->
-<g id="edge5" class="edge">
-<title>E&#45;&gt;C</title>
-<path fill="none" stroke="#587181" d="M449.4,-36.07C464.73,-46.05 481.5,-60.21 490,-78 501.11,-101.26 503.51,-114.05 490,-136 479.22,-153.51 461.46,-166.01 443,-174.86"/>
-<polygon fill="#587181" stroke="#587181" points="441.54,-172.83 436.18,-177.95 443.57,-177.29 441.54,-172.83"/>
+<path fill="none" stroke="#597d94" d="M306,-60.93C306,-55.48 306,-49.33 306,-43.45"/>
+<polygon fill="#597d94" stroke="#597d94" points="308.52,-43.43 306,-36.23 303.48,-43.43 308.52,-43.43"/>
 </g>
 <!-- A -->
 <g id="node1" class="node">
 <title>A</title>
-<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M408,-348C408,-348 338,-348 338,-348 332,-348 326,-342 326,-336 326,-336 326,-324 326,-324 326,-318 332,-312 338,-312 338,-312 408,-312 408,-312 414,-312 420,-318 420,-324 420,-324 420,-336 420,-336 420,-342 414,-348 408,-348"/>
-<text text-anchor="middle" x="373" y="-326.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">源业务明细</text>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M233,-230C233,-230 133,-230 133,-230 127,-230 121,-224 121,-218 121,-218 121,-206 121,-206 121,-200 127,-194 133,-194 133,-194 233,-194 233,-194 239,-194 245,-200 245,-206 245,-206 245,-218 245,-218 245,-224 239,-230 233,-230"/>
+<text text-anchor="middle" x="183" y="-208.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">多业务来源数据</text>
 </g>
 <!-- B -->
 <g id="node2" class="node">
 <title>B</title>
-<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M422,-281C422,-281 324,-281 324,-281 318,-281 312,-275 312,-269 312,-269 312,-257 312,-257 312,-251 318,-245 324,-245 324,-245 422,-245 422,-245 428,-245 434,-251 434,-257 434,-257 434,-269 434,-269 434,-275 428,-281 422,-281"/>
-<text text-anchor="middle" x="373" y="-259.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">按业务日期汇集</text>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M240.5,-169C240.5,-169 125.5,-169 125.5,-169 119.5,-169 113.5,-163 113.5,-157 113.5,-157 113.5,-145 113.5,-145 113.5,-139 119.5,-133 125.5,-133 125.5,-133 240.5,-133 240.5,-133 246.5,-133 252.5,-139 252.5,-145 252.5,-145 252.5,-157 252.5,-157 252.5,-163 246.5,-169 240.5,-169"/>
+<text text-anchor="middle" x="183" y="-147.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">统一监管数据集市</text>
 </g>
 <!-- C -->
 <g id="node3" class="node">
 <title>C</title>
-<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M436.5,-214C436.5,-214 309.5,-214 309.5,-214 303.5,-214 297.5,-208 297.5,-202 297.5,-202 297.5,-190 297.5,-190 297.5,-184 303.5,-178 309.5,-178 309.5,-178 436.5,-178 436.5,-178 442.5,-178 448.5,-184 448.5,-190 448.5,-190 448.5,-202 448.5,-202 448.5,-208 442.5,-214 436.5,-214"/>
-<text text-anchor="middle" x="373" y="-192.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">加工明细表与统计表</text>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M173.5,-97C173.5,-97 58.5,-97 58.5,-97 52.5,-97 46.5,-91 46.5,-85 46.5,-85 46.5,-73 46.5,-73 46.5,-67 52.5,-61 58.5,-61 58.5,-61 173.5,-61 173.5,-61 179.5,-61 185.5,-67 185.5,-73 185.5,-73 185.5,-85 185.5,-85 185.5,-91 179.5,-97 173.5,-97"/>
+<text text-anchor="middle" x="116" y="-75.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">明细、汇总、指标</text>
 </g>
 <!-- D -->
 <g id="node4" class="node">
 <title>D</title>
-<polygon fill="#fff3d8" stroke="#a67731" stroke-width="1.25" points="122,-136 0,-107 122,-78 244,-107 122,-136"/>
-<text text-anchor="middle" x="122" y="-103.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">报送校验通过？</text>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M384.5,-97C384.5,-97 227.5,-97 227.5,-97 221.5,-97 215.5,-91 215.5,-85 215.5,-85 215.5,-73 215.5,-73 215.5,-67 221.5,-61 227.5,-61 227.5,-61 384.5,-61 384.5,-61 390.5,-61 396.5,-67 396.5,-73 396.5,-73 396.5,-85 396.5,-85 396.5,-91 390.5,-97 384.5,-97"/>
+<text text-anchor="middle" x="306" y="-75.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">统一监管应用功能与门户</text>
 </g>
 <!-- E -->
 <g id="node5" class="node">
 <title>E</title>
-<path fill="#edf4f6" stroke="#476778" stroke-width="1.25" d="M452,-36C452,-36 382,-36 382,-36 376,-36 370,-30 370,-24 370,-24 370,-12 370,-12 370,-6 376,0 382,0 382,0 452,0 452,0 458,0 464,-6 464,-12 464,-12 464,-24 464,-24 464,-30 458,-36 452,-36"/>
-<text text-anchor="middle" x="417" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">纠错或补录</text>
-</g>
-<!-- F -->
-<g id="node6" class="node">
-<title>F</title>
-<path fill="#ddf2e8" stroke="#3f7f6f" stroke-width="1.25" d="M157,-36C157,-36 87,-36 87,-36 81,-36 75,-30 75,-24 75,-24 75,-12 75,-12 75,-6 81,0 87,0 87,0 157,0 157,0 163,0 169,-6 169,-12 169,-12 169,-24 169,-24 169,-30 163,-36 157,-36"/>
-<text text-anchor="middle" x="122" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">打包并提交</text>
-</g>
-<!-- G -->
-<g id="node7" class="node">
-<title>G</title>
-<path fill="#ddf2e8" stroke="#3f7f6f" stroke-width="1.25" d="M465,-125C465,-125 281,-125 281,-125 275,-125 269,-119 269,-113 269,-113 269,-101 269,-101 269,-95 275,-89 281,-89 281,-89 465,-89 465,-89 471,-89 477,-95 477,-101 477,-101 477,-113 477,-113 477,-119 471,-125 465,-125"/>
-<text text-anchor="middle" x="373" y="-103.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#152e40">作业等待、扫描与存储读时延</text>
+<path fill="#edf4f8" stroke="#6491ab" stroke-width="1.3" d="M368,-36C368,-36 244,-36 244,-36 238,-36 232,-30 232,-24 232,-24 232,-12 232,-12 232,-6 238,0 244,0 244,0 368,0 368,0 374,0 380,-6 380,-12 380,-12 380,-24 380,-24 380,-30 374,-36 368,-36"/>
+<text text-anchor="middle" x="306" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#14324a">EAST、1104 等报送</text>
 </g>
 </g>
 </svg>
