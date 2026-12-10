@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 542" width="1056" height="542" role="img" aria-labelledby="title desc">
+<title id="title">运营商参考架构</title><desc id="desc">联合核对用户连接、在线额度和历史账单。依据 S07–S10 综合整理，覆盖不同运营商的公开案例。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6a8ba4"/></marker></defs>
+<g font-family="'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">
+<rect x="1" y="1" width="1054" height="540" rx="15" fill="#f6f8fb" stroke="#dae3ed"/>
+<text x="25" y="43" font-size="30" fill="#102b43" font-weight="700" text-anchor="start">运营商参考架构</text>
+<text x="25" y="72" font-size="17" fill="#45647c" font-weight="400" text-anchor="start">联合核对用户连接、在线额度和历史账单</text>
+<rect x="166" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
+<text x="303" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">固移网络接入</text>
+<rect x="25" y="139" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="160" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">BA</text>
+<text x="41" y="181" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">业务架构</text>
+<rect x="166" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">按区域保障用户访问</text>
+<path d="M 303 189 L 303 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="25" y="203" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="224" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">AA</text>
+<text x="41" y="245" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">应用架构</text>
+<rect x="166" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">接入网管、核心路由</text>
+<path d="M 303 253 L 303 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="25" y="267" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="288" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">DA</text>
+<text x="41" y="309" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">数据架构</text>
+<rect x="166" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">路由变更、可达性与遥测</text>
+<path d="M 303 317 L 303 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="25" y="331" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="352" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">TA</text>
+<text x="41" y="373" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">技术架构</text>
+<rect x="166" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">共享核心及独立管理通道</text>
+<rect x="458" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
+<text x="595" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">在线计费</text>
+<rect x="458" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">及时授权与续申额度</text>
+<path d="M 595 189 L 595 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="458" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">网络计量、在线计费系统</text>
+<path d="M 595 253 L 595 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="458" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">会话、额度请求与应答</text>
+<path d="M 595 317 L 595 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="458" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">计费节点及持久化路径</text>
+<rect x="750" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
+<text x="887" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">详单查询</text>
+<rect x="750" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">按账期返回消费明细</text>
+<path d="M 887 189 L 887 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="750" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">装载、详单库、查询入口</text>
+<path d="M 887 253 L 887 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="750" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">账期、装载水位、详单</text>
+<path d="M 887 317 L 887 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="750" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">分布式数据库及存储</text>
+<rect x="25" y="408" width="1005" height="86" rx="9" fill="#e6f4ef" stroke="#b0d7c9"/>
+<text x="42" y="433" font-size="17" fill="#215b4b" font-weight="700" text-anchor="start">AIOps 处置与业务验收</text>
+<rect x="42" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
+<text x="190" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">比对业务失败范围与水位</text>
+<path d="M 346 463 L 367 463" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="373" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
+<text x="521" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">核查接入、计费或读取链</text>
+<path d="M 677 463 L 698 463" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="704" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
+<text x="852" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">按区域、账期或应答复测</text>
+<text x="25" y="522" font-size="14" fill="#4a6277" font-weight="400" text-anchor="start">依据 S07–S10 综合整理，覆盖不同运营商的公开案例。</text>
+</g></svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 542" width="1056" height="542" role="img" aria-labelledby="title desc">
+<title id="title">智能制造参考架构</title><desc id="desc">一条链保障下一批订单，另一条链保障历史图像追溯。依据 S11、S12、S55 综合整理，供应链与质检案例来自不同企业。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6a8ba4"/></marker></defs>
+<g font-family="'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">
+<rect x="1" y="1" width="1054" height="540" rx="15" fill="#f6f8fb" stroke="#dae3ed"/>
+<text x="25" y="43" font-size="30" fill="#102b43" font-weight="700" text-anchor="start">智能制造参考架构</text>
+<text x="25" y="72" font-size="17" fill="#45647c" font-weight="400" text-anchor="start">一条链保障下一批订单，另一条链保障历史图像追溯</text>
+<rect x="166" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
+<text x="303" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">生产订购</text>
+<rect x="25" y="139" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="160" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">BA</text>
+<text x="41" y="181" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">业务架构</text>
+<rect x="166" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">供料与产线开工</text>
+<path d="M 303 189 L 303 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="25" y="203" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="224" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">AA</text>
+<text x="41" y="245" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">应用架构</text>
+<rect x="166" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">零件订购与维护作业</text>
+<path d="M 303 253 L 303 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="25" y="267" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="288" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">DA</text>
+<text x="41" y="309" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">数据架构</text>
+<rect x="166" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">零件订单、维护空间</text>
+<path d="M 303 317 L 303 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="25" y="331" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="352" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">TA</text>
+<text x="41" y="373" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">技术架构</text>
+<rect x="166" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">订购服务器、磁盘与备端</text>
+<rect x="458" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
+<text x="595" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">质检归档</text>
+<rect x="458" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">持续保存工位产图</text>
+<path d="M 595 189 L 595 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="458" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">相机、工控机与上传</text>
+<path d="M 595 253 L 595 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="458" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">原图、上传状态与归档规则</text>
+<path d="M 595 317 L 595 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="458" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">边缘本地盘、集中数据湖</text>
+<rect x="750" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
+<text x="887" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">按条码追溯</text>
+<rect x="750" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">复核完整图组</text>
+<path d="M 887 189 L 887 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="750" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">条码查询与图像预览</text>
+<path d="M 887 253 L 887 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="750" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">条码、关联索引、归档对象</text>
+<path d="M 887 317 L 887 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="750" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">DME 与 OceanStor Pacific</text>
+<rect x="25" y="408" width="1005" height="86" rx="9" fill="#e6f4ef" stroke="#b0d7c9"/>
+<text x="42" y="433" font-size="17" fill="#215b4b" font-weight="700" text-anchor="start">AIOps 处置与业务验收</text>
+<rect x="42" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
+<text x="190" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">核维护峰值或工位产图</text>
+<path d="M 346 463 L 367 463" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="373" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
+<text x="521" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">识别共同依赖或缺图环节</text>
+<path d="M 677 463 L 698 463" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="704" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
+<text x="852" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">生产计划或质量人员签认</text>
+<text x="25" y="522" font-size="14" fill="#4a6277" font-weight="400" text-anchor="start">依据 S11、S12、S55 综合整理，供应链与质检案例来自不同企业。</text>
+</g></svg>

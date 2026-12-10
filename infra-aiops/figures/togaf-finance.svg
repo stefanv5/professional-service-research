@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 542" width="1056" height="542" role="img" aria-labelledby="title desc">
+<title id="title">金融行业参考架构</title><desc id="desc">跟踪支付、证券交收、监管报送各自的业务终态。依据 S01–S06、S19、S54 综合整理，各业务链取自不同案例。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6a8ba4"/></marker></defs>
+<g font-family="'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">
+<rect x="1" y="1" width="1054" height="540" rx="15" fill="#f6f8fb" stroke="#dae3ed"/>
+<text x="25" y="43" font-size="30" fill="#102b43" font-weight="700" text-anchor="start">金融行业参考架构</text>
+<text x="25" y="72" font-size="17" fill="#45647c" font-weight="400" text-anchor="start">跟踪支付、证券交收、监管报送各自的业务终态</text>
+<rect x="166" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
+<text x="303" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">大额支付</text>
+<rect x="25" y="139" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="160" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">BA</text>
+<text x="41" y="181" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">业务架构</text>
+<rect x="166" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">跨行扣账、入账与确认</text>
+<path d="M 303 189 L 303 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="25" y="203" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="224" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">AA</text>
+<text x="41" y="245" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">应用架构</text>
+<rect x="166" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">报文网关、RTGS</text>
+<path d="M 303 253 L 303 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="25" y="267" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="288" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">DA</text>
+<text x="41" y="309" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">数据架构</text>
+<rect x="166" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">支付指令、账务与回执</text>
+<path d="M 303 317 L 303 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="25" y="331" width="118" height="50" rx="9" fill="#e6edf5" stroke="none"/>
+<text x="41" y="352" font-size="15" fill="#1c5374" font-weight="700" text-anchor="start">TA</text>
+<text x="41" y="373" font-size="16" fill="#26455d" font-weight="700" text-anchor="start">技术架构</text>
+<rect x="166" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="303" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">计算节点、写路径与卷</text>
+<rect x="458" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
+<text x="595" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">证券交收</text>
+<rect x="458" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">券款交收与夜间批次</text>
+<path d="M 595 189 L 595 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="458" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">T2S、外部流动性接口</text>
+<path d="M 595 253 L 595 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="458" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">证券头寸、现金账户与批次</text>
+<path d="M 595 317 L 595 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="458" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="595" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">跨站网络、主备依赖</text>
+<rect x="750" y="91" width="274" height="35" rx="9" fill="#244962" stroke="none"/>
+<text x="887" y="115" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">监管报送</text>
+<rect x="750" y="139" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="170" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">报送窗口与复核</text>
+<path d="M 887 189 L 887 201" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="750" y="203" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="234" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">作业调度、报送校验</text>
+<path d="M 887 253 L 887 265" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="750" y="267" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="298" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">业务日期、明细与统计表</text>
+<path d="M 887 317 L 887 329" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="750" y="331" width="274" height="50" rx="9" fill="#ffffff" stroke="#cfdae7"/>
+<text x="887" y="362" font-size="18" fill="#19364d" font-weight="400" text-anchor="middle">数据处理节点、读路径与卷</text>
+<rect x="25" y="408" width="1005" height="86" rx="9" fill="#e6f4ef" stroke="#b0d7c9"/>
+<text x="42" y="433" font-size="17" fill="#215b4b" font-weight="700" text-anchor="start">AIOps 处置与业务验收</text>
+<rect x="42" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
+<text x="190" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">统一业务键和时间窗</text>
+<path d="M 346 463 L 367 463" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="373" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
+<text x="521" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">区分待记账、待回执或待输入</text>
+<path d="M 677 463 L 698 463" fill="none" stroke="#6a8ba4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="704" y="446" width="296" height="34" rx="9" fill="#ffffff" stroke="#c5e0d6"/>
+<text x="852" y="469" font-size="16" fill="#214e43" font-weight="700" text-anchor="middle">支付运营或报送人员核对</text>
+<text x="25" y="522" font-size="14" fill="#4a6277" font-weight="400" text-anchor="start">依据 S01–S06、S19、S54 综合整理，各业务链取自不同案例。</text>
+</g></svg>
