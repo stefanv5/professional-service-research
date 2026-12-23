@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="600" viewBox="0 0 1440 600" role="img" aria-labelledby="title desc">
+<title id="title">智能制造｜奥迪 EC4P 工厂边缘承载与监控</title>
+<desc id="desc">按 ARC 2026-01 白皮书第 12、14 页图解。生产路径与监控/管控分别标示。</desc>
+<defs>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#235c8a"/></marker>
+<marker id="arrow-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#68438a"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#0a7567"/></marker>
+<marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#945709"/></marker>
+<marker id="arrow-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#4b6678"/></marker>
+</defs>
+<rect width="1440" height="600" fill="#f8fafc"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="41" font-size="29" fill="#183449" font-weight="700">智能制造｜奥迪 EC4P 工厂边缘承载与监控</text>
+<text x="32" y="70" font-size="16" fill="#4c6577" font-weight="400">按 ARC 2026-01 白皮书第 12、14 页图解。生产路径与监控/管控分别标示。</text>
+<rect x="32" y="96" width="1376" height="122" rx="10" fill="#eaf4fb" stroke="#cfdde7"/>
+<text x="46" y="122" font-size="18" fill="#235c8a" font-weight="700">传输与产线应用承载</text>
+<rect x="32" y="250" width="1376" height="126" rx="10" fill="#f4edf9" stroke="#cfdde7"/>
+<text x="46" y="276" font-size="18" fill="#68438a" font-weight="700">原图披露的监控与管理组件</text>
+<rect x="32" y="405" width="1376" height="135" rx="10" fill="#eaf7f3" stroke="#cfdde7"/>
+<text x="46" y="431" font-size="18" fill="#0a7567" font-weight="700">存储与监控边界</text>
+<polyline points="366,169 385,169" fill="none" stroke="#235c8a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="708,169 727,169" fill="none" stroke="#235c8a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="1050,169 1069,169" fill="none" stroke="#235c8a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="48" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="61" y="160" font-size="17" fill="#235c8a" font-weight="700">车间侧</text>
+<text x="61" y="185" font-size="15" fill="#183449" font-weight="400">薄终端、机器人与工业设备</text>
+<rect x="390" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="403" y="160" font-size="17" fill="#235c8a" font-weight="700">企业网络</text>
+<text x="403" y="185" font-size="15" fill="#183449" font-weight="400">工业交换机、双 Fabric</text>
+<rect x="732" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="745" y="160" font-size="17" fill="#235c8a" font-weight="700">边缘数据中心</text>
+<text x="745" y="185" font-size="15" fill="#183449" font-weight="400">VCF 私有云承载计算、存储和网络</text>
+<rect x="1074" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="1087" y="160" font-size="17" fill="#235c8a" font-weight="700">产线应用</text>
+<text x="1087" y="185" font-size="15" fill="#183449" font-weight="400">虚拟 PLC、HMI、质检与刀具控制</text>
+<rect x="48" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="61" y="314" font-size="17" fill="#68438a" font-weight="700">网络观测</text>
+<text x="61" y="339" font-size="15" fill="#183449" font-weight="400">PCA 监测网络路径时延</text>
+<rect x="390" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="403" y="314" font-size="17" fill="#68438a" font-weight="700">跨栈监控</text>
+<text x="403" y="339" font-size="15" fill="#183449" font-weight="400">Splunk 标注为全栈监控</text>
+<rect x="732" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="745" y="314" font-size="17" fill="#68438a" font-weight="700">网络控制</text>
+<text x="745" y="339" font-size="15" fill="#183449" font-weight="400">Catalyst Center 与 ISE</text>
+<rect x="1074" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="1087" y="314" font-size="17" fill="#68438a" font-weight="700">边缘资源管理</text>
+<text x="1087" y="339" font-size="15" fill="#183449" font-weight="400">VCF Operations、自动化与安全</text>
+<rect x="48" y="444" width="660" height="78" rx="8" fill="#fff" stroke="#0a7567"/>
+<text x="61" y="469" font-size="17" fill="#0a7567" font-weight="700">存储层｜正式技术说明</text>
+<text x="61" y="494" font-size="15" fill="#183449" font-weight="400">vSAN 延伸集群用于制造状态数据同步复制</text>
+<rect x="732" y="444" width="660" height="78" rx="8" fill="#fff" stroke="#0a7567"/>
+<text x="745" y="469" font-size="17" fill="#0a7567" font-weight="700">企业平台可见性｜原图范围</text>
+<text x="745" y="494" font-size="15" fill="#183449" font-weight="400">公开到组件位置，阵列指标、卷到工位映射待核</text>
+<line x1="32" y1="561" x2="1408" y2="561" stroke="#d2e0e9"/>
+<text x="32" y="585" font-size="15" fill="#486174" font-weight="400">来源：ARC EC4P 白皮书图（第 12、14 页）及 VMware 2026-07 技术说明。</text>
+</g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="690" viewBox="0 0 1440 690" role="img" aria-labelledby="title desc">
+<title id="title">企业运维平台的生产承载、采集分析与管理控制架构</title>
+<desc id="desc">生产资源经访问路径承载服务。设备、路径和服务的遥测汇入企业运维平台。管理操作经过授权，调用原生接口并回读状态。AIOps 为可选分析组件。</desc>
+<defs>
+<marker id="data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#22629a"/></marker>
+<marker id="observe" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#724899"/></marker>
+<marker id="control" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#915707"/></marker>
+<marker id="feedback" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0b7869"/></marker>
+</defs>
+<rect width="1440" height="690" fill="#f7fafc"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="42" text-anchor="start" font-size="29" font-weight="700" fill="#173247">企业运维平台｜先看范围和连接，再看 AI 参与在哪一步</text>
+<text x="32" y="70" text-anchor="start" font-size="16" font-weight="400" fill="#486071">参考架构。实际客户可以用多套产品组成平台，设备型号、字段和写操作以现网证据为准。</text>
+<rect x="32" y="96" width="1376" height="135" rx="10" fill="#edf5fb" stroke="#c9dceb"/>
+<text x="47" y="123" text-anchor="start" font-size="19" font-weight="700" fill="#22629a">生产承载</text>
+<rect x="48" y="139" width="312" height="68" rx="8" fill="#fff" stroke="#22629a"/>
+<text x="61" y="164" text-anchor="start" font-size="17" font-weight="700" fill="#22629a">基础设施</text>
+<text x="61" y="188" text-anchor="start" font-size="15" font-weight="400" fill="#173247">阵列、服务器、交换机</text>
+<polyline points="360,173 385,173" fill="none" stroke="#22629a" stroke-width="2" stroke-linejoin="round" marker-end="url(#data)"/>
+<rect x="390" y="139" width="312" height="68" rx="8" fill="#fff" stroke="#22629a"/>
+<text x="403" y="164" text-anchor="start" font-size="17" font-weight="700" fill="#22629a">访问与资源层</text>
+<text x="403" y="188" text-anchor="start" font-size="15" font-weight="400" fill="#173247">卷、共享、主机、访问路径</text>
+<polyline points="702,173 727,173" fill="none" stroke="#22629a" stroke-width="2" stroke-linejoin="round" marker-end="url(#data)"/>
+<rect x="732" y="139" width="312" height="68" rx="8" fill="#fff" stroke="#22629a"/>
+<text x="745" y="164" text-anchor="start" font-size="17" font-weight="700" fill="#22629a">上层 IT 服务</text>
+<text x="745" y="188" text-anchor="start" font-size="15" font-weight="400" fill="#173247">数据库、中间件、容器、网元</text>
+<polyline points="1044,173 1069,173" fill="none" stroke="#22629a" stroke-width="2" stroke-linejoin="round" marker-end="url(#data)"/>
+<rect x="1074" y="139" width="312" height="68" rx="8" fill="#fff" stroke="#22629a"/>
+<text x="1087" y="164" text-anchor="start" font-size="17" font-weight="700" fill="#22629a">顶层业务</text>
+<text x="1087" y="188" text-anchor="start" font-size="15" font-weight="400" fill="#173247">对外服务或现场生产</text>
+<rect x="32" y="288" width="1376" height="195" rx="10" fill="#f4eef9" stroke="#d9c9e6"/>
+<text x="47" y="317" text-anchor="start" font-size="20" font-weight="700" fill="#724899">企业运维平台｜接入、资源模型、运行分析</text>
+<polyline points="205,207 205,268" fill="none" stroke="#724899" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="215" y="251" text-anchor="start" font-size="14" font-weight="400" fill="#724899">设备对象、状态、事件</text>
+<polyline points="547,207 547,268" fill="none" stroke="#724899" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="557" y="251" text-anchor="start" font-size="14" font-weight="400" fill="#724899">主机、卷和路径映射</text>
+<polyline points="889,207 889,268" fill="none" stroke="#724899" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="899" y="251" text-anchor="start" font-size="14" font-weight="400" fill="#724899">实例、服务和运行信号</text>
+<polyline points="889,269 463,269 463,325 205,325 205,331" fill="none" stroke="#724899" stroke-width="2" stroke-linejoin="round" marker-end="url(#observe)" stroke-dasharray="6 4"/>
+<rect x="48" y="332" width="312" height="104" rx="8" fill="#fff" stroke="#724899"/>
+<text x="61" y="357" text-anchor="start" font-size="17" font-weight="700" fill="#724899">采集与标准化</text>
+<text x="61" y="381" text-anchor="start" font-size="15" font-weight="400" fill="#173247">设备管理器、API、代理或探针</text>
+<text x="61" y="401" text-anchor="start" font-size="15" font-weight="400" fill="#173247">记录来源、采集状态和时间</text>
+<polyline points="360,385 385,385" fill="none" stroke="#724899" stroke-width="2" stroke-linejoin="round" marker-end="url(#observe)"/>
+<rect x="390" y="332" width="312" height="104" rx="8" fill="#fff" stroke="#724899"/>
+<text x="403" y="357" text-anchor="start" font-size="17" font-weight="700" fill="#724899">对象与依赖</text>
+<text x="403" y="381" text-anchor="start" font-size="15" font-weight="400" fill="#173247">资产、卷、主机及上层实例</text>
+<text x="403" y="401" text-anchor="start" font-size="15" font-weight="400" fill="#173247">分开维护物理和逻辑关系</text>
+<polyline points="702,385 727,385" fill="none" stroke="#724899" stroke-width="2" stroke-linejoin="round" marker-end="url(#observe)"/>
+<rect x="732" y="332" width="312" height="104" rx="8" fill="#fff" stroke="#724899"/>
+<text x="745" y="357" text-anchor="start" font-size="17" font-weight="700" fill="#724899">监控与常规分析</text>
+<text x="745" y="381" text-anchor="start" font-size="15" font-weight="400" fill="#173247">阈值、巡检、统计或规则关联</text>
+<text x="745" y="401" text-anchor="start" font-size="15" font-weight="400" fill="#173247">输出健康、容量、异常时段</text>
+<polyline points="1044,385 1069,385" fill="none" stroke="#724899" stroke-width="2" stroke-linejoin="round" marker-end="url(#observe)" stroke-dasharray="6 4"/>
+<rect x="1074" y="332" width="312" height="104" rx="8" fill="#fff" stroke="#724899"/>
+<text x="1087" y="357" text-anchor="start" font-size="17" font-weight="700" fill="#724899">AIOps 可选能力</text>
+<text x="1087" y="381" text-anchor="start" font-size="15" font-weight="400" fill="#173247">学习异常、预测或辅助根因</text>
+<text x="1087" y="401" text-anchor="start" font-size="15" font-weight="400" fill="#173247">以生产证据验证实际使用</text>
+<text x="48" y="465" text-anchor="start" font-size="16" font-weight="400" fill="#173247">输出：对象状态、趋势、影响范围、诊断线索。观察权限与操作权限分别确定。</text>
+<rect x="32" y="518" width="1376" height="134" rx="10" fill="#fef7e9" stroke="#e7d3a4"/>
+<text x="47" y="546" text-anchor="start" font-size="19" font-weight="700" fill="#915707">有权限的配置与运行控制</text>
+<rect x="48" y="559" width="424" height="72" rx="8" fill="#fff" stroke="#915707"/>
+<text x="61" y="584" text-anchor="start" font-size="17" font-weight="700" fill="#915707">确认目标、授权与前置状态</text>
+<text x="61" y="608" text-anchor="start" font-size="15" font-weight="400" fill="#173247">核对对象、权限和安全条件</text>
+<polyline points="472,595 498,595" fill="none" stroke="#915707" stroke-width="2" stroke-linejoin="round" marker-end="url(#control)"/>
+<rect x="504" y="559" width="424" height="72" rx="8" fill="#fff" stroke="#915707"/>
+<text x="517" y="584" text-anchor="start" font-size="17" font-weight="700" fill="#915707">调用对应管理接口</text>
+<text x="517" y="608" text-anchor="start" font-size="15" font-weight="400" fill="#173247">阵列原生管理、云平台或网络控制器</text>
+<polyline points="928,595 954,595" fill="none" stroke="#915707" stroke-width="2" stroke-linejoin="round" marker-end="url(#control)"/>
+<rect x="960" y="559" width="424" height="72" rx="8" fill="#fff" stroke="#0b7869"/>
+<text x="973" y="584" text-anchor="start" font-size="17" font-weight="700" fill="#0b7869">验证操作结果</text>
+<text x="973" y="608" text-anchor="start" font-size="15" font-weight="400" fill="#173247">核对任务结果、回读对象并刷新监控</text>
+<polyline points="549,483 549,501 205,501 205,514" fill="none" stroke="#915707" stroke-width="2" stroke-linejoin="round" marker-end="url(#control)" stroke-dasharray="6 4"/>
+<polyline points="1384,595 1424,595 1424,448 1390,448" fill="none" stroke="#0b7869" stroke-width="2" stroke-linejoin="round" marker-end="url(#feedback)" stroke-dasharray="6 4"/>
+<text x="32" y="675" text-anchor="start" font-size="14" font-weight="400" fill="#486071">实线表示常规依赖或处理路径，虚线表示遥测、可选能力与受条件约束的管理连接。</text>
+</g>
+</svg>

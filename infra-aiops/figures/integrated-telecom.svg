@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820" role="img" aria-labelledby="title desc">
+<title id="title">运营商｜跨分区后，用户状态和话单仍需连续</title>
+<desc id="desc">用网元、计费批次或服务区接通业务信号与存储依赖，接管后验证注册、出账和接警。</desc>
+<defs>
+<marker id="arr-business" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#225887"/></marker>
+<marker id="arr-telemetry" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6a4191"/></marker>
+<marker id="arr-feedback" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#09796c"/></marker>
+<marker id="arr-action" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#986306"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f5f8fb"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="40" font-size="29" fill="#142c3d" font-weight="700" text-anchor="start">运营商｜跨分区后，用户状态和话单仍需连续</text>
+<text x="32" y="68" font-size="16" fill="#455d6f" font-weight="400" text-anchor="start">用网元、计费批次或服务区接通业务信号与存储依赖，接管后验证注册、出账和接警。</text>
+<polyline points="34,92 69,92" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<text x="79" y="98" font-size="15" fill="#225887" font-weight="400" text-anchor="start">业务与数据流</text>
+<polyline points="276,92 311,92" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arr-telemetry)"/>
+<text x="321" y="98" font-size="15" fill="#6a4191" font-weight="400" text-anchor="start">各层遥测</text>
+<polyline points="500,92 535,92" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<text x="545" y="98" font-size="15" fill="#986306" font-weight="400" text-anchor="start">审批和执行</text>
+<polyline points="732,92 767,92" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<text x="777" y="98" font-size="15" fill="#09796c" font-weight="400" text-anchor="start">复测结果回传</text>
+<rect x="32" y="123" width="448" height="284" rx="10" fill="#ffffff" stroke="#cedce5"/>
+<text x="46" y="150" font-size="19" fill="#225887" font-weight="700" text-anchor="start">入网、鉴权与重新注册</text>
+<rect x="55" y="166" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="68" y="191" font-size="16" fill="#225887" font-weight="700" text-anchor="start">用户入网或重注册</text>
+<rect x="55" y="219" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="68" y="244" font-size="16" fill="#225887" font-weight="700" text-anchor="start">鉴权、订阅与位置状态</text>
+<polyline points="195,206 195,214" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="55" y="272" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="68" y="297" font-size="16" fill="#225887" font-weight="700" text-anchor="start">HSS/UDR 数据及读路径</text>
+<polyline points="195,259 195,267" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="55" y="325" width="280" height="40" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="68" y="350" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">注册、呼通与数据可用</text>
+<polyline points="195,312 195,320" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<polyline points="335,237 452,237" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="341" y="230" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">失败重试</text>
+<polyline points="335,290 452,290" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="341" y="283" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">分片延迟</text>
+<polyline points="335,343 452,343" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="341" y="336" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">业务可用</text>
+<polyline points="452,237 452,422" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="452" cy="237" r="3" fill="#6a4191"/>
+<circle cx="452" cy="290" r="3" fill="#6a4191"/>
+<circle cx="452" cy="343" r="3" fill="#6a4191"/>
+<rect x="496" y="123" width="448" height="284" rx="10" fill="#ffffff" stroke="#cedce5"/>
+<text x="510" y="150" font-size="19" fill="#225887" font-weight="700" text-anchor="start">用量计费与客户出账</text>
+<rect x="519" y="166" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="532" y="191" font-size="16" fill="#225887" font-weight="700" text-anchor="start">用户开停机或产生用量</text>
+<rect x="519" y="219" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="532" y="244" font-size="16" fill="#225887" font-weight="700" text-anchor="start">业务事件、话单与资费版本</text>
+<polyline points="659,206 659,214" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="519" y="272" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="532" y="297" font-size="16" fill="#225887" font-weight="700" text-anchor="start">投递队列、落盘与重放点</text>
+<polyline points="659,259 659,267" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="519" y="325" width="280" height="40" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="532" y="350" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">账单与原始记录对账</text>
+<polyline points="659,312 659,320" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<polyline points="799,237 916,237" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="805" y="230" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">批次缺号</text>
+<polyline points="799,290 916,290" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="805" y="283" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">落盘异常</text>
+<polyline points="799,343 916,343" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="805" y="336" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">错账核对</text>
+<polyline points="916,237 916,422" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="916" cy="237" r="3" fill="#6a4191"/>
+<circle cx="916" cy="290" r="3" fill="#6a4191"/>
+<circle cx="916" cy="343" r="3" fill="#6a4191"/>
+<rect x="960" y="123" width="448" height="284" rx="10" fill="#ffffff" stroke="#cedce5"/>
+<text x="974" y="150" font-size="19" fill="#225887" font-weight="700" text-anchor="start">紧急呼叫路由</text>
+<rect x="983" y="166" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="996" y="191" font-size="16" fill="#225887" font-weight="700" text-anchor="start">用户发起紧急呼叫</text>
+<rect x="983" y="219" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="996" y="244" font-size="16" fill="#225887" font-weight="700" text-anchor="start">呼叫路由、位置与辖区映射</text>
+<polyline points="1123,206 1123,214" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="983" y="272" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="996" y="297" font-size="16" fill="#225887" font-weight="700" text-anchor="start">路由数据和备用送达路径</text>
+<polyline points="1123,259 1123,267" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="983" y="325" width="280" height="40" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="996" y="350" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">正确接警中心接通</text>
+<polyline points="1123,312 1123,320" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<polyline points="1263,237 1380,237" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="1269" y="230" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">接通状态</text>
+<polyline points="1263,290 1380,290" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="1269" y="283" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">路由版本</text>
+<polyline points="1263,343 1380,343" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="1269" y="336" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">送达结果</text>
+<polyline points="1380,237 1380,422" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="1380" cy="237" r="3" fill="#6a4191"/>
+<circle cx="1380" cy="290" r="3" fill="#6a4191"/>
+<circle cx="1380" cy="343" r="3" fill="#6a4191"/>
+<rect x="32" y="437" width="1376" height="160" rx="10" fill="#f3ebfb" stroke="#bba6cd"/>
+<text x="48" y="466" font-size="20" fill="#6a4191" font-weight="700" text-anchor="start">AIOps 运维平台｜业务信号与设备证据汇合</text>
+<rect x="48" y="478" width="424" height="98" rx="7" fill="#ffffff" stroke="#6a4191"/>
+<text x="61" y="500" font-size="16" fill="#6a4191" font-weight="700" text-anchor="start">接入业务和基础设施信号</text>
+<text x="61" y="521" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">注册失败、话单缺号、辖区送达</text>
+<text x="61" y="540" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">分片/副本、队列写入及路径探测</text>
+<polyline points="472,525 498,525" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-telemetry)"/>
+<rect x="504" y="478" width="424" height="98" rx="7" fill="#ffffff" stroke="#6a4191"/>
+<text x="517" y="500" font-size="16" fill="#6a4191" font-weight="700" text-anchor="start">关联到区域与数据状态</text>
+<text x="517" y="521" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">区域 → 网元与分片；来源 → 批次</text>
+<text x="517" y="540" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">呼叫 → 服务区、路由版本与路径</text>
+<polyline points="928,525 954,525" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-telemetry)"/>
+<rect x="960" y="478" width="424" height="98" rx="7" fill="#ffffff" stroke="#6a4191"/>
+<text x="973" y="500" font-size="16" fill="#6a4191" font-weight="700" text-anchor="start">校验完整性并识别异常</text>
+<text x="973" y="521" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">规则核对状态、序列和备用路径</text>
+<text x="973" y="540" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">AI 识别重试放大及区域局部偏移</text>
+<polyline points="1380,422 23,422 23,525 46,525" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arr-telemetry)"/>
+<circle cx="452" cy="422" r="3" fill="#6a4191"/>
+<circle cx="916" cy="422" r="3" fill="#6a4191"/>
+<circle cx="1380" cy="422" r="3" fill="#6a4191"/>
+<text x="34" y="434" font-size="12" fill="#6a4191" font-weight="400" text-anchor="start">业务与设备遥测汇入采集</text>
+<rect x="32" y="619" width="1376" height="153" rx="10" fill="#fffaf0" stroke="#dbc5a2"/>
+<text x="48" y="648" font-size="20" fill="#986306" font-weight="700" text-anchor="start">按业务影响处置｜平台工单、原生执行工具与业务负责人</text>
+<rect x="48" y="661" width="424" height="91" rx="7" fill="#ffffff" stroke="#986306"/>
+<text x="61" y="683" font-size="16" fill="#986306" font-weight="700" text-anchor="start">ITSM 识别影响域</text>
+<text x="61" y="704" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">按区域、分片、计费批次或辖区交接</text>
+<text x="61" y="723" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">证据冲突时补查控制面和上游</text>
+<polyline points="472,706 498,706" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<rect x="504" y="661" width="424" height="91" rx="7" fill="#ffffff" stroke="#986306"/>
+<text x="517" y="683" font-size="16" fill="#986306" font-weight="700" text-anchor="start">原生工具按预案恢复</text>
+<text x="517" y="704" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">同步后分批放量，按位点幂等重放</text>
+<text x="517" y="723" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">切换紧急路由须获批准</text>
+<polyline points="928,706 954,706" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<rect x="960" y="661" width="424" height="91" rx="7" fill="#ffffff" stroke="#09796c"/>
+<text x="973" y="683" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">回传原业务流的验收结果</text>
+<text x="973" y="704" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">注册、呼入及数据接通；账单对账</text>
+<text x="973" y="723" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">与接警中心协调验证送达</text>
+<polyline points="1384,525 1397,525 1397,608 23,608 23,706 46,706" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<polyline points="1384,707 1423,707 1423,109 38,109 38,345 53,345" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<circle cx="502" cy="109" r="3" fill="#09796c"/>
+<polyline points="502,109 502,345 517,345" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<circle cx="966" cy="109" r="3" fill="#09796c"/>
+<polyline points="966,109 966,345 981,345" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<text x="34" y="802" font-size="15" fill="#455d6f" font-weight="400" text-anchor="start">参考架构依据下文公开的业务关系和事故证据。平台接入、动作权限和复测配置需按现场验证。</text>
+</g>
+</svg>

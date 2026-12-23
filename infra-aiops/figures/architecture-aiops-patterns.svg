@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="511" viewBox="0 0 1340 511" role="img" aria-labelledby="title desc">
+<title id="title">存储 AIOps｜三种部署形态</title><desc id="desc">参考路径。公开证据与适用边界见市场章节。</desc>
+<defs>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#23609e"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#08796d"/></marker>
+<marker id="arrow-purple" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6638a0"/></marker>
+<marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9a590d"/></marker>
+<marker id="arrow-slate" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#52647a"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f8faff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="44" fill="#162743" font-size="29" font-weight="700" text-anchor="start">存储 AIOps｜三种部署形态</text>
+<text x="32" y="74" fill="#465773" font-size="16" font-weight="400" text-anchor="start">参考路径。公开证据与适用边界见市场章节。</text>
+<rect x="32" y="101" width="1276" height="121" rx="11" fill="#fff" stroke="#d9e2ef"/>
+<text x="46" y="128" fill="#162743" font-size="17" font-weight="700" text-anchor="start">原厂主动服务</text>
+<rect x="48" y="144" width="229" height="58" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="62" y="172" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">阵列遥测</text>
+<polyline points="277,173 296,173" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="301" y="144" width="229" height="58" rx="9" fill="#f6f0ff" stroke="#6638a0" stroke-width="1.5"/>
+<text x="315" y="172" fill="#6638a0" font-size="18" font-weight="700" text-anchor="start">故障风险与对象</text>
+<polyline points="530,173 549,173" fill="none" stroke="#6638a0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-purple)"/>
+<rect x="554" y="144" width="229" height="58" rx="9" fill="#fff5e4" stroke="#9a590d" stroke-width="1.5"/>
+<text x="568" y="172" fill="#9a590d" font-size="18" font-weight="700" text-anchor="start">原厂支持单</text>
+<polyline points="783,173 802,173" fill="none" stroke="#9a590d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-amber)"/>
+<rect x="807" y="144" width="229" height="58" rx="9" fill="#f2f5fa" stroke="#52647a" stroke-width="1.5"/>
+<text x="821" y="172" fill="#52647a" font-size="18" font-weight="700" text-anchor="start">现场换件或修复</text>
+<polyline points="1036,173 1055,173" fill="none" stroke="#52647a" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-slate)"/>
+<rect x="1060" y="144" width="229" height="58" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="1074" y="172" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">客户 I/O 复测</text>
+<rect x="32" y="235" width="1276" height="121" rx="11" fill="#fff" stroke="#d9e2ef"/>
+<text x="46" y="262" fill="#162743" font-size="17" font-weight="700" text-anchor="start">可观测与编排</text>
+<rect x="48" y="278" width="229" height="58" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="62" y="306" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">多域事件与拓扑</text>
+<polyline points="277,307 296,307" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="301" y="278" width="229" height="58" rx="9" fill="#f6f0ff" stroke="#6638a0" stroke-width="1.5"/>
+<text x="315" y="306" fill="#6638a0" font-size="18" font-weight="700" text-anchor="start">关联与定界</text>
+<polyline points="530,307 549,307" fill="none" stroke="#6638a0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-purple)"/>
+<rect x="554" y="278" width="229" height="58" rx="9" fill="#fff5e4" stroke="#9a590d" stroke-width="1.5"/>
+<text x="568" y="306" fill="#9a590d" font-size="18" font-weight="700" text-anchor="start">ITSM 核准</text>
+<polyline points="783,307 802,307" fill="none" stroke="#9a590d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-amber)"/>
+<rect x="807" y="278" width="229" height="58" rx="9" fill="#f2f5fa" stroke="#52647a" stroke-width="1.5"/>
+<text x="821" y="306" fill="#52647a" font-size="18" font-weight="700" text-anchor="start">设备工具或剧本</text>
+<polyline points="1036,307 1055,307" fill="none" stroke="#52647a" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-slate)"/>
+<rect x="1060" y="278" width="229" height="58" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="1074" y="306" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">业务复测与回写</text>
+<rect x="32" y="369" width="1276" height="121" rx="11" fill="#fff" stroke="#d9e2ef"/>
+<text x="46" y="396" fill="#162743" font-size="17" font-weight="700" text-anchor="start">诊断智能体</text>
+<rect x="48" y="412" width="229" height="58" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="62" y="440" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">工程师问题</text>
+<polyline points="277,441 296,441" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="301" y="412" width="229" height="58" rx="9" fill="#f6f0ff" stroke="#6638a0" stroke-width="1.5"/>
+<text x="315" y="440" fill="#6638a0" font-size="18" font-weight="700" text-anchor="start">知识与只读查询</text>
+<polyline points="530,441 549,441" fill="none" stroke="#6638a0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-purple)"/>
+<rect x="554" y="412" width="229" height="58" rx="9" fill="#fff5e4" stroke="#9a590d" stroke-width="1.5"/>
+<text x="568" y="440" fill="#9a590d" font-size="18" font-weight="700" text-anchor="start">证据卡和建议</text>
+<polyline points="783,441 802,441" fill="none" stroke="#9a590d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-amber)"/>
+<rect x="807" y="412" width="229" height="58" rx="9" fill="#f2f5fa" stroke="#52647a" stroke-width="1.5"/>
+<text x="821" y="440" fill="#52647a" font-size="18" font-weight="700" text-anchor="start">授权工具处置</text>
+<polyline points="1036,441 1055,441" fill="none" stroke="#52647a" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-slate)"/>
+<rect x="1060" y="412" width="229" height="58" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="1074" y="440" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">业务复测与反馈</text>
+</g></svg>

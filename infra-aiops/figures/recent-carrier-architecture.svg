@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="600" viewBox="0 0 1440 600" role="img" aria-labelledby="title desc">
+<title id="title">运营商｜德国电信 HTC 电信云</title>
+<desc id="desc">按 2026-02 白皮书图 3 及可观测性正文图解。存储位于统一裸金属资源层。</desc>
+<defs>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#235c8a"/></marker>
+<marker id="arrow-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#68438a"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#0a7567"/></marker>
+<marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#945709"/></marker>
+<marker id="arrow-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#4b6678"/></marker>
+</defs>
+<rect width="1440" height="600" fill="#f8fafc"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="41" font-size="29" fill="#183449" font-weight="700">运营商｜德国电信 HTC 电信云</text>
+<text x="32" y="70" font-size="16" fill="#4c6577" font-weight="400">按 2026-02 白皮书图 3 及可观测性正文图解。存储位于统一裸金属资源层。</text>
+<rect x="32" y="96" width="1376" height="122" rx="10" fill="#eaf4fb" stroke="#cfdde7"/>
+<text x="46" y="122" font-size="18" fill="#235c8a" font-weight="700">网元承载与资源供给</text>
+<rect x="32" y="250" width="1376" height="126" rx="10" fill="#f4edf9" stroke="#cfdde7"/>
+<text x="46" y="276" font-size="18" fill="#68438a" font-weight="700">运行观测与应用自动化</text>
+<rect x="32" y="405" width="1376" height="135" rx="10" fill="#eaf7f3" stroke="#cfdde7"/>
+<text x="46" y="431" font-size="18" fill="#0a7567" font-weight="700">现网边界</text>
+<polyline points="366,169 385,169" fill="none" stroke="#235c8a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="708,169 727,169" fill="none" stroke="#235c8a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="1050,169 1069,169" fill="none" stroke="#235c8a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="366,328 385,328" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-violet)"/>
+<polyline points="708,328 727,328" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-violet)"/>
+<polyline points="1050,328 1069,328" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-violet)"/>
+<rect x="48" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="61" y="160" font-size="17" fill="#235c8a" font-weight="700">BM4X 裸金属服务</text>
+<text x="61" y="185" font-size="15" fill="#183449" font-weight="400">供给计算、存储与网络硬件</text>
+<rect x="390" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="403" y="160" font-size="17" fill="#235c8a" font-weight="700">T-CaaS</text>
+<text x="403" y="185" font-size="15" fill="#183449" font-weight="400">Kubernetes 容器服务</text>
+<rect x="732" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="745" y="160" font-size="17" fill="#235c8a" font-weight="700">Cloud Onboarding</text>
+<text x="745" y="185" font-size="15" fill="#183449" font-weight="400">将网元应用接入云基础设施</text>
+<rect x="1074" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="1087" y="160" font-size="17" fill="#235c8a" font-weight="700">多厂商云原生网元</text>
+<text x="1087" y="185" font-size="15" fill="#183449" font-weight="400">数据、电视、语音等网络服务</text>
+<rect x="48" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="61" y="314" font-size="17" fill="#68438a" font-weight="700">可观测数据来源</text>
+<text x="61" y="339" font-size="15" fill="#183449" font-weight="400">网络 Fabric、计算、网元运行遥测</text>
+<rect x="390" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="403" y="314" font-size="17" fill="#68438a" font-weight="700">共享遥测数据路径</text>
+<text x="403" y="339" font-size="15" fill="#183449" font-weight="400">按域提取，Kafka 管道汇聚</text>
+<rect x="732" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="745" y="314" font-size="17" fill="#68438a" font-weight="700">Automation Core</text>
+<text x="745" y="339" font-size="15" fill="#183449" font-weight="400">可观测、保障、测试、编排</text>
+<rect x="1074" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="1087" y="314" font-size="17" fill="#68438a" font-weight="700">网元自动化接入</text>
+<text x="1087" y="339" font-size="15" fill="#183449" font-weight="400">编排发布、升级和伸缩</text>
+<rect x="48" y="444" width="432" height="78" rx="8" fill="#fff" stroke="#0a7567"/>
+<text x="61" y="469" font-size="17" fill="#0a7567" font-weight="700">已公开的管理对象</text>
+<text x="61" y="494" font-size="15" fill="#183449" font-weight="400">硬件库存和供给、网元生命周期</text>
+<rect x="504" y="444" width="432" height="78" rx="8" fill="#fff" stroke="#0a7567"/>
+<text x="517" y="469" font-size="17" fill="#0a7567" font-weight="700">已披露的 AI 方向</text>
+<text x="517" y="494" font-size="15" fill="#183449" font-weight="400">根因分析、网络保障、预测运维与扩缩</text>
+<rect x="960" y="444" width="432" height="78" rx="8" fill="#fff" stroke="#0a7567"/>
+<text x="973" y="469" font-size="17" fill="#0a7567" font-weight="700">现场需补证</text>
+<text x="973" y="494" font-size="15" fill="#183449" font-weight="400">卷与复制组映射以及阵列原生写入</text>
+<line x1="32" y1="561" x2="1408" y2="561" stroke="#d2e0e9"/>
+<text x="32" y="585" font-size="15" fill="#486174" font-weight="400">来源：Analysys Mason 与德国电信 HTC 白皮书图 3（PDF 第 11 页）与第 3 节。</text>
+</g>
+</svg>

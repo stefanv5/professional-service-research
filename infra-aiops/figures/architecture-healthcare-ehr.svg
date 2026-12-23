@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="353" viewBox="0 0 1340 353" role="img" aria-labelledby="title desc">
+<title id="title">St. Luke’s｜电子病历与云文件服务</title><desc id="desc">公开架构依据 NetApp 客户案例〔S91〕。卷指标参考 Microsoft 文档〔S98〕。</desc>
+<defs>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#23609e"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#08796d"/></marker>
+<marker id="arrow-purple" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6638a0"/></marker>
+<marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9a590d"/></marker>
+<marker id="arrow-slate" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#52647a"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f8faff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="44" fill="#162743" font-size="29" font-weight="700" text-anchor="start">St. Luke’s｜电子病历与云文件服务</text>
+<text x="32" y="74" fill="#465773" font-size="16" font-weight="400" text-anchor="start">公开架构依据 NetApp 客户案例〔S91〕。卷指标参考 Microsoft 文档〔S98〕。</text>
+<rect x="32" y="99" width="1276" height="151" rx="11" fill="#fff" stroke="#d9e2ef"/>
+<text x="46" y="126" fill="#162743" font-size="17" font-weight="700" text-anchor="start">公开业务路径</text>
+<rect x="48" y="140" width="282" height="91" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="62" y="168" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">临床团队</text>
+<text x="62" y="192" fill="#162743" font-size="16" font-weight="400" text-anchor="start">跨院区读取患者信息</text>
+<polyline points="330,185 361,185" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="368" y="140" width="282" height="91" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="382" y="168" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">EHR 应用</text>
+<text x="382" y="192" fill="#162743" font-size="16" font-weight="400" text-anchor="start">处理电子病历交换</text>
+<polyline points="650,185 681,185" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="688" y="140" width="282" height="91" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="702" y="168" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">Azure 云环境</text>
+<text x="702" y="192" fill="#162743" font-size="16" font-weight="400" text-anchor="start">迁移后的 EHR 基础设施</text>
+<polyline points="970,185 1001,185" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="1008" y="140" width="282" height="91" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="1022" y="168" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">Azure NetApp Files</text>
+<text x="1022" y="192" fill="#162743" font-size="16" font-weight="400" text-anchor="start">承载关键文件工作负载</text>
+<rect x="32" y="267" width="1276" height="70" rx="9" fill="#f6f0ff" stroke="#6638a0" stroke-width="1.5"/>
+<text x="46" y="295" fill="#6638a0" font-size="18" font-weight="700" text-anchor="start">参考运维路径</text>
+<text x="46" y="319" fill="#162743" font-size="16" font-weight="400" text-anchor="start">院区合成探针对照卷与网络时延 → 定界候选域 → 授权处置 → 读写及院区复测</text>
+</g></svg>

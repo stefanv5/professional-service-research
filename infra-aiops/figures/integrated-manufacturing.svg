@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820" role="img" aria-labelledby="title desc">
+<title id="title">智能制造｜按节拍交付，还要证明版本和批次可用</title>
+<desc id="desc">订单、受控设计和批次证据分别关联班次、修订及批号。工序验收作为恢复确认。</desc>
+<defs>
+<marker id="arr-business" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#225887"/></marker>
+<marker id="arr-telemetry" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6a4191"/></marker>
+<marker id="arr-feedback" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#09796c"/></marker>
+<marker id="arr-action" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#986306"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f5f8fb"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="40" font-size="29" fill="#142c3d" font-weight="700" text-anchor="start">智能制造｜按节拍交付，还要证明版本和批次可用</text>
+<text x="32" y="68" font-size="16" fill="#455d6f" font-weight="400" text-anchor="start">订单、受控设计和批次证据分别关联班次、修订及批号。工序验收作为恢复确认。</text>
+<polyline points="34,92 69,92" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<text x="79" y="98" font-size="15" fill="#225887" font-weight="400" text-anchor="start">业务与数据流</text>
+<polyline points="276,92 311,92" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arr-telemetry)"/>
+<text x="321" y="98" font-size="15" fill="#6a4191" font-weight="400" text-anchor="start">各层遥测</text>
+<polyline points="500,92 535,92" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<text x="545" y="98" font-size="15" fill="#986306" font-weight="400" text-anchor="start">审批和执行</text>
+<polyline points="732,92 767,92" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<text x="777" y="98" font-size="15" fill="#09796c" font-weight="400" text-anchor="start">复测结果回传</text>
+<rect x="32" y="123" width="448" height="284" rx="10" fill="#ffffff" stroke="#cedce5"/>
+<text x="46" y="150" font-size="19" fill="#225887" font-weight="700" text-anchor="start">生产订单与物料供给</text>
+<rect x="55" y="166" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="68" y="191" font-size="16" fill="#225887" font-weight="700" text-anchor="start">当班按节拍供料</text>
+<rect x="55" y="219" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="68" y="244" font-size="16" fill="#225887" font-weight="700" text-anchor="start">零件订单与订单库</text>
+<polyline points="195,206 195,214" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="55" y="272" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="68" y="297" font-size="16" fill="#225887" font-weight="700" text-anchor="start">数据库卷与主备访问路径</text>
+<polyline points="195,259 195,267" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="55" y="325" width="280" height="40" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="68" y="350" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">车间确认订单可执行</text>
+<polyline points="195,312 195,320" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<polyline points="335,237 452,237" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="341" y="230" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">订单积压</text>
+<polyline points="335,290 452,290" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="341" y="283" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">空间余量</text>
+<polyline points="335,343 452,343" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="341" y="336" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">供料确认</text>
+<polyline points="452,237 452,422" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="452" cy="237" r="3" fill="#6a4191"/>
+<circle cx="452" cy="290" r="3" fill="#6a4191"/>
+<circle cx="452" cy="343" r="3" fill="#6a4191"/>
+<rect x="496" y="123" width="448" height="284" rx="10" fill="#ffffff" stroke="#cedce5"/>
+<text x="510" y="150" font-size="19" fill="#225887" font-weight="700" text-anchor="start">设计发布与首件验收</text>
+<rect x="519" y="166" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="532" y="191" font-size="16" fill="#225887" font-weight="700" text-anchor="start">用授权版生产首件</text>
+<rect x="519" y="219" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="532" y="244" font-size="16" fill="#225887" font-weight="700" text-anchor="start">权威设计包与加工检验派生件</text>
+<polyline points="659,206 659,214" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="519" y="272" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="532" y="297" font-size="16" fill="#225887" font-weight="700" text-anchor="start">受控文件库与车间副本</text>
+<polyline points="659,259 659,267" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="519" y="325" width="280" height="40" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="532" y="350" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">车间、检验同版且首件可审</text>
+<polyline points="659,312 659,320" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<polyline points="799,237 916,237" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="805" y="230" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">站点签收</text>
+<polyline points="799,290 916,290" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="805" y="283" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">文件可读</text>
+<polyline points="799,343 916,343" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="805" y="336" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">版次核对</text>
+<polyline points="916,237 916,422" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="916" cy="237" r="3" fill="#6a4191"/>
+<circle cx="916" cy="290" r="3" fill="#6a4191"/>
+<circle cx="916" cy="343" r="3" fill="#6a4191"/>
+<rect x="960" y="123" width="448" height="284" rx="10" fill="#ffffff" stroke="#cedce5"/>
+<text x="974" y="150" font-size="19" fill="#225887" font-weight="700" text-anchor="start">受监管批次放行</text>
+<rect x="983" y="166" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="996" y="191" font-size="16" fill="#225887" font-weight="700" text-anchor="start">质量证据齐备才能放行</text>
+<rect x="983" y="219" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="996" y="244" font-size="16" fill="#225887" font-weight="700" text-anchor="start">批记录、原始数据与审计迹线</text>
+<polyline points="1123,206 1123,214" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="983" y="272" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="996" y="297" font-size="16" fill="#225887" font-weight="700" text-anchor="start">批记录库及原始数据归档</text>
+<polyline points="1123,259 1123,267" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="983" y="325" width="280" height="40" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="996" y="350" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">质量部门核验证据并签批</text>
+<polyline points="1123,312 1123,320" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<polyline points="1263,237 1380,237" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="1269" y="230" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">证据缺项</text>
+<polyline points="1263,290 1380,290" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="1269" y="283" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">恢复点</text>
+<polyline points="1263,343 1380,343" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="1269" y="336" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">批次签批</text>
+<polyline points="1380,237 1380,422" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="1380" cy="237" r="3" fill="#6a4191"/>
+<circle cx="1380" cy="290" r="3" fill="#6a4191"/>
+<circle cx="1380" cy="343" r="3" fill="#6a4191"/>
+<rect x="32" y="437" width="1376" height="160" rx="10" fill="#f3ebfb" stroke="#bba6cd"/>
+<text x="48" y="466" font-size="20" fill="#6a4191" font-weight="700" text-anchor="start">AIOps 运维平台｜业务信号与设备证据汇合</text>
+<rect x="48" y="478" width="424" height="98" rx="7" fill="#ffffff" stroke="#6a4191"/>
+<text x="61" y="500" font-size="16" fill="#6a4191" font-weight="700" text-anchor="start">合并生产与存储信号</text>
+<text x="61" y="521" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">订单龄、站点版本、批记录差异</text>
+<text x="61" y="540" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">主备余量、复制延迟、归档可读性</text>
+<polyline points="472,525 498,525" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-telemetry)"/>
+<rect x="504" y="478" width="424" height="98" rx="7" fill="#ffffff" stroke="#6a4191"/>
+<text x="517" y="500" font-size="16" fill="#6a4191" font-weight="700" text-anchor="start">沿工序追到存储对象</text>
+<text x="517" y="521" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">订单 → 实例/卷；件号/修订 → 文件</text>
+<text x="517" y="540" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">批号/样品 → 原始对象和恢复点</text>
+<polyline points="928,525 954,525" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-telemetry)"/>
+<rect x="960" y="478" width="424" height="98" rx="7" fill="#ffffff" stroke="#6a4191"/>
+<text x="973" y="500" font-size="16" fill="#6a4191" font-weight="700" text-anchor="start">判定受影响工序</text>
+<text x="973" y="521" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">规则核对容量、授权版本和证据清单</text>
+<text x="973" y="540" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">AI 给出受影响班次与候选原因</text>
+<polyline points="1380,422 23,422 23,525 46,525" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arr-telemetry)"/>
+<circle cx="452" cy="422" r="3" fill="#6a4191"/>
+<circle cx="916" cy="422" r="3" fill="#6a4191"/>
+<circle cx="1380" cy="422" r="3" fill="#6a4191"/>
+<text x="34" y="434" font-size="12" fill="#6a4191" font-weight="400" text-anchor="start">业务与设备遥测汇入采集</text>
+<rect x="32" y="619" width="1376" height="153" rx="10" fill="#fffaf0" stroke="#dbc5a2"/>
+<text x="48" y="648" font-size="20" fill="#986306" font-weight="700" text-anchor="start">按业务影响处置｜平台工单、原生执行工具与业务负责人</text>
+<rect x="48" y="661" width="424" height="91" rx="7" fill="#ffffff" stroke="#986306"/>
+<text x="61" y="683" font-size="16" fill="#986306" font-weight="700" text-anchor="start">ITSM 分派值班和质量负责人</text>
+<text x="61" y="704" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">说明影响的是供料、首件还是放行</text>
+<text x="61" y="723" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">缺证据先补查，无自动放行</text>
+<polyline points="472,706 498,706" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<rect x="504" y="661" width="424" height="91" rx="7" fill="#ffffff" stroke="#986306"/>
+<text x="517" y="683" font-size="16" fill="#986306" font-weight="700" text-anchor="start">原生工具执行批准动作</text>
+<text x="517" y="704" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">错峰维护、扩容或切换；撤回误版</text>
+<text x="517" y="723" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">指定版本或批次证据隔离恢复</text>
+<polyline points="928,706 954,706" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<rect x="960" y="661" width="424" height="91" rx="7" fill="#ffffff" stroke="#09796c"/>
+<text x="973" y="683" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">回传原工序的验收结果</text>
+<text x="973" y="704" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">订单补齐、车间确认可执行</text>
+<text x="973" y="723" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">首件同版可核，质量负责人签批</text>
+<polyline points="1384,525 1397,525 1397,608 23,608 23,706 46,706" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<polyline points="1384,707 1423,707 1423,109 38,109 38,345 53,345" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<circle cx="502" cy="109" r="3" fill="#09796c"/>
+<polyline points="502,109 502,345 517,345" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<circle cx="966" cy="109" r="3" fill="#09796c"/>
+<polyline points="966,109 966,345 981,345" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<text x="34" y="802" font-size="15" fill="#455d6f" font-weight="400" text-anchor="start">参考架构依据下文公开的业务关系和事故证据。平台接入、动作权限和复测配置需按现场验证。</text>
+</g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="600" viewBox="0 0 1440 600" role="img" aria-labelledby="title desc">
+<title id="title">互联网｜企业观测与单盘预测是两类实际架构</title>
+<desc id="desc">上栏为 Uber CorpNet；下两栏为腾讯参与的 FailureMiner。各系统独立取证。</desc>
+<defs>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#235c8a"/></marker>
+<marker id="arrow-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#68438a"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#0a7567"/></marker>
+<marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#945709"/></marker>
+<marker id="arrow-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#4b6678"/></marker>
+</defs>
+<rect width="1440" height="600" fill="#f8fafc"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="41" font-size="29" fill="#183449" font-weight="700">互联网｜企业观测与单盘预测是两类实际架构</text>
+<text x="32" y="70" font-size="16" fill="#4c6577" font-weight="400">上栏为 Uber CorpNet；下两栏为腾讯参与的 FailureMiner。各系统独立取证。</text>
+<rect x="32" y="96" width="1376" height="122" rx="10" fill="#eaf4fb" stroke="#cfdde7"/>
+<text x="46" y="122" font-size="18" fill="#235c8a" font-weight="700">Uber CorpNet｜企业基础设施监控图解，2026-01</text>
+<rect x="32" y="250" width="1376" height="126" rx="10" fill="#f4edf9" stroke="#cfdde7"/>
+<text x="46" y="276" font-size="18" fill="#68438a" font-weight="700">腾讯 FailureMiner｜图 3 离线生成规则，FAST 2026</text>
+<rect x="32" y="405" width="1376" height="135" rx="10" fill="#eaf7f3" stroke="#cfdde7"/>
+<text x="46" y="431" font-size="18" fill="#0a7567" font-weight="700">腾讯 FailureMiner｜第 5.6 节披露的线上验证</text>
+<polyline points="366,169 385,169" fill="none" stroke="#235c8a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="708,169 727,169" fill="none" stroke="#235c8a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="1050,169 1069,169" fill="none" stroke="#235c8a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="366,328 385,328" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-violet)"/>
+<polyline points="708,328 727,328" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-violet)"/>
+<polyline points="1050,328 1069,328" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-violet)"/>
+<polyline points="480,483 499,483" fill="none" stroke="#0a7567" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<polyline points="936,483 955,483" fill="none" stroke="#0a7567" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<polyline points="1233,367 1233,390" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="720,390 1233,390" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="720,390 720,401" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow-violet)"/>
+<rect x="48" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="61" y="160" font-size="17" fill="#235c8a" font-weight="700">企业基础设施</text>
+<text x="61" y="185" font-size="15" fill="#183449" font-weight="400">办公网络、数据中心与云</text>
+<rect x="390" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="403" y="160" font-size="17" fill="#235c8a" font-weight="700">数据采集</text>
+<text x="403" y="185" font-size="15" fill="#183449" font-weight="400">SNMP、PING、API、gNMI 等</text>
+<rect x="732" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="745" y="160" font-size="17" fill="#235c8a" font-weight="700">处理与留存</text>
+<text x="745" y="185" font-size="15" fill="#183449" font-weight="400">Telegraf、Prometheus、告警接收</text>
+<rect x="1074" y="135" width="318" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="1087" y="160" font-size="17" fill="#235c8a" font-weight="700">消费端</text>
+<text x="1087" y="185" font-size="15" fill="#183449" font-weight="400">Grafana 看板、告警和调查</text>
+<rect x="48" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="61" y="314" font-size="17" fill="#68438a" font-weight="700">SSD 遥测</text>
+<text x="61" y="339" font-size="15" fill="#183449" font-weight="400">时间窗口生成变化特征</text>
+<rect x="390" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="403" y="314" font-size="17" fill="#68438a" font-weight="700">按失败模式分群</text>
+<text x="403" y="339" font-size="15" fill="#183449" font-weight="400">保留边界附近的健康盘样本</text>
+<rect x="732" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="745" y="314" font-size="17" fill="#68438a" font-weight="700">训练与提取</text>
+<text x="745" y="339" font-size="15" fill="#183449" font-weight="400">分群随机森林，提取联合关键判据</text>
+<rect x="1074" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="1087" y="314" font-size="17" fill="#68438a" font-weight="700">规则产物</text>
+<text x="1087" y="339" font-size="15" fill="#183449" font-weight="400">筛选可上线的故障判据</text>
+<rect x="48" y="444" width="432" height="78" rx="8" fill="#fff" stroke="#0a7567"/>
+<text x="61" y="469" font-size="17" fill="#0a7567" font-weight="700">盘级观测</text>
+<text x="61" y="494" font-size="15" fill="#183449" font-weight="400">腾讯数据中心线上 SSD 遥测</text>
+<rect x="504" y="444" width="432" height="78" rx="8" fill="#fff" stroke="#0a7567"/>
+<text x="517" y="469" font-size="17" fill="#0a7567" font-weight="700">联合判据执行</text>
+<text x="517" y="494" font-size="15" fill="#183449" font-weight="400">根据规则识别风险模式</text>
+<rect x="960" y="444" width="432" height="78" rx="8" fill="#fff" stroke="#0a7567"/>
+<text x="973" y="469" font-size="17" fill="#0a7567" font-weight="700">预警与复核</text>
+<text x="973" y="494" font-size="15" fill="#183449" font-weight="400">运营人员结合故障情况处理</text>
+<line x1="32" y1="561" x2="1408" y2="561" stroke="#d2e0e9"/>
+<text x="32" y="585" font-size="15" fill="#486174" font-weight="400">来源：Uber 工程文图 1；腾讯参与的 FailureMiner 论文图 3（PDF 第 7 页）及 §5.6。</text>
+</g>
+</svg>

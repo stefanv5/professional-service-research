@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="483" viewBox="0 0 1340 483" role="img" aria-labelledby="title desc">
+<title id="title">Fastweb+Vodafone｜传输网变更影响分析</title><desc id="desc">联合披露的生产架构〔S89〕。图模型输出受影响服务、客户和网络元素。</desc>
+<defs>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#23609e"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#08796d"/></marker>
+<marker id="arrow-purple" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6638a0"/></marker>
+<marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9a590d"/></marker>
+<marker id="arrow-slate" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#52647a"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f8faff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="44" fill="#162743" font-size="29" font-weight="700" text-anchor="start">Fastweb+Vodafone｜传输网变更影响分析</text>
+<text x="32" y="74" fill="#465773" font-size="16" font-weight="400" text-anchor="start">联合披露的生产架构〔S89〕。图模型输出受影响服务、客户和网络元素。</text>
+<rect x="32" y="99" width="1276" height="295" rx="11" fill="#fff" stroke="#d9e2ef"/>
+<text x="46" y="126" fill="#162743" font-size="17" font-weight="700" text-anchor="start">生产数据与变更流程</text>
+<rect x="50" y="139" width="278" height="90" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="64" y="167" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">网络资源清单</text>
+<text x="64" y="191" fill="#162743" font-size="16" font-weight="400" text-anchor="start">本地 Spark 预处理</text>
+<text x="64" y="213" fill="#162743" font-size="16" font-weight="400" text-anchor="start">MSK 传输数据</text>
+<rect x="370" y="139" width="278" height="90" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="384" y="167" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">EKS Graph Builder</text>
+<text x="384" y="191" fill="#162743" font-size="16" font-weight="400" text-anchor="start">标准化设备和链路</text>
+<text x="384" y="213" fill="#162743" font-size="16" font-weight="400" text-anchor="start">S3 暂存批量装载文件</text>
+<rect x="690" y="139" width="278" height="90" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="704" y="167" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">Neptune 拓扑图</text>
+<text x="704" y="191" fill="#162743" font-size="16" font-weight="400" text-anchor="start">持久化网络与服务关系</text>
+<text x="704" y="213" fill="#162743" font-size="16" font-weight="400" text-anchor="start">全量重建与增量更新</text>
+<rect x="1010" y="139" width="278" height="90" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="1024" y="167" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">影响分析与留痕</text>
+<text x="1024" y="191" fill="#162743" font-size="16" font-weight="400" text-anchor="start">输出 Excel 结果到 S3</text>
+<text x="1024" y="213" fill="#162743" font-size="16" font-weight="400" text-anchor="start">Aurora 保留审计记录</text>
+<polyline points="328,184 363,184" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="648,184 683,184" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="370" y="274" width="278" height="87" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="384" y="302" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">维护变更文件</text>
+<text x="384" y="326" fill="#162743" font-size="16" font-weight="400" text-anchor="start">Excel 进入 S3 触发执行</text>
+<rect x="690" y="274" width="278" height="87" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="704" y="302" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">EKS 分析引擎</text>
+<text x="704" y="326" fill="#162743" font-size="16" font-weight="400" text-anchor="start">校验输入并调用图遍历</text>
+<polyline points="648,316 683,316" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="829,229 829,267" fill="none" stroke="#08796d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<polyline points="968,316 1149,316 1149,235" fill="none" stroke="#08796d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="32" y="403" width="1276" height="70" rx="9" fill="#f6f0ff" stroke="#6638a0" stroke-width="1.5"/>
+<text x="46" y="431" fill="#6638a0" font-size="18" font-weight="700" text-anchor="start">参考运维路径</text>
+<text x="46" y="455" fill="#162743" font-size="16" font-weight="400" text-anchor="start">检查清单水位、图更新和查询时延 → 数据陈旧时交人工核对 → 抽验影响清单</text>
+</g></svg>

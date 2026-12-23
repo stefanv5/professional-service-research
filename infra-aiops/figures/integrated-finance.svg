@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820" role="img" aria-labelledby="title desc">
+<title id="title">金融｜交易有最终结果，才算业务恢复</title>
+<desc id="desc">三条业务泳道共用定界方法。把交易、报文或订单追到数据路径，再用同一对象复测。</desc>
+<defs>
+<marker id="arr-business" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#225887"/></marker>
+<marker id="arr-telemetry" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6a4191"/></marker>
+<marker id="arr-feedback" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#09796c"/></marker>
+<marker id="arr-action" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#986306"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f5f8fb"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="40" font-size="29" fill="#142c3d" font-weight="700" text-anchor="start">金融｜交易有最终结果，才算业务恢复</text>
+<text x="32" y="68" font-size="16" fill="#455d6f" font-weight="400" text-anchor="start">三条业务泳道共用定界方法。把交易、报文或订单追到数据路径，再用同一对象复测。</text>
+<polyline points="34,92 69,92" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<text x="79" y="98" font-size="15" fill="#225887" font-weight="400" text-anchor="start">业务与数据流</text>
+<polyline points="276,92 311,92" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arr-telemetry)"/>
+<text x="321" y="98" font-size="15" fill="#6a4191" font-weight="400" text-anchor="start">各层遥测</text>
+<polyline points="500,92 535,92" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<text x="545" y="98" font-size="15" fill="#986306" font-weight="400" text-anchor="start">审批和执行</text>
+<polyline points="732,92 767,92" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<text x="777" y="98" font-size="15" fill="#09796c" font-weight="400" text-anchor="start">复测结果回传</text>
+<rect x="32" y="123" width="448" height="284" rx="10" fill="#ffffff" stroke="#cedce5"/>
+<text x="46" y="150" font-size="19" fill="#225887" font-weight="700" text-anchor="start">柜面存取款</text>
+<rect x="55" y="166" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="68" y="191" font-size="16" fill="#225887" font-weight="700" text-anchor="start">客户提交存取款</text>
+<rect x="55" y="219" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="68" y="244" font-size="16" fill="#225887" font-weight="700" text-anchor="start">渠道流水与核心账务</text>
+<polyline points="195,206 195,214" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="55" y="272" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="68" y="297" font-size="16" fill="#225887" font-weight="700" text-anchor="start">数据库日志卷、主备路径</text>
+<polyline points="195,259 195,267" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="55" y="325" width="280" height="40" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="68" y="350" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">账务余额与客户凭证一致</text>
+<polyline points="195,312 195,320" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<polyline points="335,237 452,237" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="341" y="230" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">入账状态</text>
+<polyline points="335,290 452,290" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="341" y="283" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">提交时延</text>
+<polyline points="335,343 452,343" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="341" y="336" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">余额凭证</text>
+<polyline points="452,237 452,422" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="452" cy="237" r="3" fill="#6a4191"/>
+<circle cx="452" cy="290" r="3" fill="#6a4191"/>
+<circle cx="452" cy="343" r="3" fill="#6a4191"/>
+<rect x="496" y="123" width="448" height="284" rx="10" fill="#ffffff" stroke="#cedce5"/>
+<text x="510" y="150" font-size="19" fill="#225887" font-weight="700" text-anchor="start">大额跨行支付</text>
+<rect x="519" y="166" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="532" y="191" font-size="16" fill="#225887" font-weight="700" text-anchor="start">成员行提交支付报文</text>
+<rect x="519" y="219" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="532" y="244" font-size="16" fill="#225887" font-weight="700" text-anchor="start">网关报文与待结算队列</text>
+<polyline points="659,206 659,214" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="519" y="272" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="532" y="297" font-size="16" fill="#225887" font-weight="700" text-anchor="start">网关状态库与备份恢复点</text>
+<polyline points="659,259 659,267" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="519" y="325" width="280" height="40" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="532" y="350" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">最终结算与参与方对账</text>
+<polyline points="659,312 659,320" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<polyline points="799,237 916,237" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="805" y="230" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">队列账龄</text>
+<polyline points="799,290 916,290" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="805" y="283" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">恢复点</text>
+<polyline points="799,343 916,343" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="805" y="336" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">结算回执</text>
+<polyline points="916,237 916,422" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="916" cy="237" r="3" fill="#6a4191"/>
+<circle cx="916" cy="290" r="3" fill="#6a4191"/>
+<circle cx="916" cy="343" r="3" fill="#6a4191"/>
+<rect x="960" y="123" width="448" height="284" rx="10" fill="#ffffff" stroke="#cedce5"/>
+<text x="974" y="150" font-size="19" fill="#225887" font-weight="700" text-anchor="start">股票开盘撮合</text>
+<rect x="983" y="166" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="996" y="191" font-size="16" fill="#225887" font-weight="700" text-anchor="start">会员提交买卖订单</text>
+<rect x="983" y="219" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="996" y="244" font-size="16" fill="#225887" font-weight="700" text-anchor="start">订单与证券参考数据</text>
+<polyline points="1123,206 1123,214" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="983" y="272" width="280" height="40" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="996" y="297" font-size="16" fill="#225887" font-weight="700" text-anchor="start">共享 NAS 与备用读路径</text>
+<polyline points="1123,259 1123,267" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<rect x="983" y="325" width="280" height="40" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="996" y="350" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">成交、行情及会员订单核对</text>
+<polyline points="1123,312 1123,320" fill="none" stroke="#225887" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-business)"/>
+<polyline points="1263,237 1380,237" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="1269" y="230" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">回报缺口</text>
+<polyline points="1263,290 1380,290" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="1269" y="283" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">共享读错</text>
+<polyline points="1263,343 1380,343" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="1269" y="336" font-size="13" fill="#6a4191" font-weight="400" text-anchor="start">订单核对</text>
+<polyline points="1380,237 1380,422" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="1380" cy="237" r="3" fill="#6a4191"/>
+<circle cx="1380" cy="290" r="3" fill="#6a4191"/>
+<circle cx="1380" cy="343" r="3" fill="#6a4191"/>
+<rect x="32" y="437" width="1376" height="160" rx="10" fill="#f3ebfb" stroke="#bba6cd"/>
+<text x="48" y="466" font-size="20" fill="#6a4191" font-weight="700" text-anchor="start">AIOps 运维平台｜业务信号与设备证据汇合</text>
+<rect x="48" y="478" width="424" height="98" rx="7" fill="#ffffff" stroke="#6a4191"/>
+<text x="61" y="500" font-size="16" fill="#6a4191" font-weight="700" text-anchor="start">采集与对象映射</text>
+<text x="61" y="521" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">渠道、支付网关与交易所业务指标</text>
+<text x="61" y="540" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">数据库日志、主机路径、NAS 或备份结果</text>
+<polyline points="472,525 498,525" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-telemetry)"/>
+<rect x="504" y="478" width="424" height="98" rx="7" fill="#ffffff" stroke="#6a4191"/>
+<text x="517" y="500" font-size="16" fill="#6a4191" font-weight="700" text-anchor="start">关联同一笔业务</text>
+<text x="517" y="521" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">交易／报文／订单 → 服务实例</text>
+<text x="517" y="540" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">再关联卷、访问路径、故障域和变更</text>
+<polyline points="928,525 954,525" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-telemetry)"/>
+<rect x="960" y="478" width="424" height="98" rx="7" fill="#ffffff" stroke="#6a4191"/>
+<text x="973" y="500" font-size="16" fill="#6a4191" font-weight="700" text-anchor="start">定界与留证</text>
+<text x="973" y="521" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">规则核对终局状态、主备和恢复点</text>
+<text x="973" y="540" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">AI 排序候选原因，附证据与缺项</text>
+<polyline points="1380,422 23,422 23,525 46,525" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arr-telemetry)"/>
+<circle cx="452" cy="422" r="3" fill="#6a4191"/>
+<circle cx="916" cy="422" r="3" fill="#6a4191"/>
+<circle cx="1380" cy="422" r="3" fill="#6a4191"/>
+<text x="34" y="434" font-size="12" fill="#6a4191" font-weight="400" text-anchor="start">业务与设备遥测汇入采集</text>
+<rect x="32" y="619" width="1376" height="153" rx="10" fill="#fffaf0" stroke="#dbc5a2"/>
+<text x="48" y="648" font-size="20" fill="#986306" font-weight="700" text-anchor="start">按业务影响处置｜平台工单、原生执行工具与业务负责人</text>
+<rect x="48" y="661" width="424" height="91" rx="7" fill="#ffffff" stroke="#986306"/>
+<text x="61" y="683" font-size="16" fill="#986306" font-weight="700" text-anchor="start">ITSM 交给责任人</text>
+<text x="61" y="704" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">标清受影响业务、场景和权限</text>
+<text x="61" y="723" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">支付或撮合状态不明时先核对</text>
+<polyline points="472,706 498,706" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<rect x="504" y="661" width="424" height="91" rx="7" fill="#ffffff" stroke="#986306"/>
+<text x="517" y="683" font-size="16" fill="#986306" font-weight="700" text-anchor="start">原生工具执行</text>
+<text x="517" y="704" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">按批准预案隔离批次或切健康路径</text>
+<text x="517" y="723" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">恢复前核验恢复点及副本可用性</text>
+<polyline points="928,706 954,706" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<rect x="960" y="661" width="424" height="91" rx="7" fill="#ffffff" stroke="#09796c"/>
+<text x="973" y="683" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">回传原业务流的验收结果</text>
+<text x="973" y="704" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">柜面余额凭证、支付回执与对账</text>
+<text x="973" y="723" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">撮合成交回报、行情及会员状态</text>
+<polyline points="1384,525 1397,525 1397,608 23,608 23,706 46,706" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<polyline points="1384,707 1423,707 1423,109 38,109 38,345 53,345" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<circle cx="502" cy="109" r="3" fill="#09796c"/>
+<polyline points="502,109 502,345 517,345" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<circle cx="966" cy="109" r="3" fill="#09796c"/>
+<polyline points="966,109 966,345 981,345" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<text x="34" y="802" font-size="15" fill="#455d6f" font-weight="400" text-anchor="start">参考架构依据下文公开的业务关系和事故证据。平台接入、动作权限和复测配置需按现场验证。</text>
+</g>
+</svg>

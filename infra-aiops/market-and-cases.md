@@ -1,69 +1,61 @@
-# 第二章　存储 AIOps 的生产证据和能力对标
+# 市场趋势、厂商与托管运维
 
-公开材料能验证的落地集中在存储资源监控、部件健康预警、事件进入支持单、人工诊断辅助和备份恢复。对比方案时，要能指明哪类存储对象产生证据、输出交给谁，以及业务读写如何复测。容量预测、争用定界和自动处置各自验收。
+公开资料核验至 2026 年 12 月 11 日。范围覆盖企业级存储、服务器及虚拟化、数据中心与园区网络、跨域运维平台和托管服务。市场份额用于选择对标对象，案例用于判读生产使用范围，产品技术文档用于确认接口、可执行动作和验证步骤。
 
-## 2.1 存储 AIOps 应落在什么位置
+## 市场进展
 
-![存储运维应用的证据、分析、控制与复测](figures/togaf-aiops-global.svg)
+1. **多品牌的资产发现、事件归并和辅助排障已经有生产应用。** 原厂原生遥测仍提供更细的硬件、端口、卷等对象信息，跨域平台更擅长把业务、设备、近期变更和告警放进同一事故上下文。交通银行的 DataMaster 项目已披露跨计算、存储和基础设施的 Agent 协作与分析报告。瑞士空港服务商 Swissport 已把 CloudWatch 告警、Halo ITSM 和 AWS Ops Agent 串起来，消除重复及噪声后称工单减少 35%–45%，公开结果止于调查发现进入工单。 [交通银行 DataMaster 案例](https://e.huawei.com/cn/case-studies/solutions/storage/bank-of-communications) · [AWS 客户案例](https://aws.amazon.com/ops-agent/customers/)
+2. **可部署的自动化集中在有界动作。** 常见路径包括原厂 Call Home 自动派单、确定性脚本与批量升级、受控扩容、特定内存错误的设备自愈。NetApp 公开示例细化到读取事件、修改 ONTAP 卷、检查异步任务、回读卷配置。Kyndryl 与三菱汽车披露了实际自动恢复的事件比例，且案例记载客户与托管商按月设目标、按日核查趋势。规模化依赖场景和流程迭代。 [NetApp 卷扩容工作流](https://docs.netapp.com/us-en/active-iq-unified-manager-918/api-automation/concept_ontap_troubleshooting_workflow.html) · [三菱汽车案例](https://www.kyndryl.com/content/dam/kyndrylprogram/doc/en/2024/mitsubishi-motors.pdf#page=3)
+3. **智能体正进入变更前评审、处置编排和证据整理。** AWS Ops Agent 的文档展示了对接外部工单、事件关联、自动调查和审核后执行缓解计划，部分领域功能标有预览状态。Kyndryl 披露其预防能力已交付客户，结合应用性能、资源争用和配置变动做根因分析，并保留专家验证。Uptime Institute 也观察到数据中心运营从试验进入范围受限的早期生产，运营风险、治理和数据质量仍约束推广。 [AWS 事故响应文档](https://docs.aws.amazon.com/devopsagent/latest/userguide/production-operations-autonomous-incident-response.html) · [AWS Ops Agent 发布说明](https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/) · [Kyndryl 2026 年产品发布](https://www.kyndryl.com/us/en/about-us/news/2026/05/kyndryl-bridge-agentic-ai-proactive-it-operations) · [Uptime Institute 公开摘要](https://intelligence.uptimeinstitute.com/resource/ai-automation-moves-pilots-early-production)
 
-| TOGAF 架构域 | 存储实施对象 | 输出和责任 |
-|---|---|---|
-| BA 业务架构 | 存储值班、备份管理员、设备支持工程师及业务复测人 | 定义故障工单、切换批准、存储复测和业务恢复的责任 |
-| AA 应用架构 | 设备管理、DME/DME IQ、受支持的诊断应用和 ITSM | AIOps 查证据和生成诊断单，设备和备份工具执行被批准的操作 |
-| DA 数据架构 | 业务依赖、主机访问点、LUN/共享/桶、池、复制关系及数据保护任务 | 设备对象 ID、事件时间、样本范围、候选原因及反证随工单交接 |
-| TA 技术架构 | 阵列、控制器端口、主机存储访问路径、备份仓库 | 设备原生路径容错、复制、仲裁和备份保持各自控制，诊断平面只读起步 |
+## 存储厂商对标
 
-## 2.2 已披露的实践和指标
+### 对标样本的市场口径
 
-| 案例及阶段 | 实际接入、分析及交付 | 公开结果和口径 |
-|---|---|---|
-| 广发证券，2026 年案例 | 双中心 NAS 资源、容器与数据流由现网 AI 可视化平台统一监控告警。硬盘具备 SMART 与亚健康预警。设备原生机制执行故障恢复 | 有具名项目和能力披露。案例未单列故障定界准确率、AI 触发切换记录和恢复收益〔S61〕 |
-| 交通银行 DataMaster，2026 年案例 | 工程师输入问题，智能体查日志、API 和知识。规则识别已知模式，进一步分析形成异常线索和建议 | 披露单轮问答准确率超 90%，分钟级锁定异常线索。案例为基础设施诊断披露，缺少特定存储型号、样本数和存储故障根因准确率。用于参考诊断模式〔S19、S54〕 |
-| 亮通网络 DME IQ，合作自 2024 年起 | 某制造客户的 FusionCube、DCS、OceanProtect 接入平台，异常转技术人员工单 | 场景披露三次自动开单。服务商具名、终端匿名，混合设备范围缺少存储专属开单分母和存储恢复结果〔S18〕 |
-| One New Zealand，2026 年公开案例 | Veeam 备份平台将监控告警送入看板及事件管理。备份团队通过恢复路径重建容灾报表库 | 约 30 TB、约 48 小时为该次备份恢复口径，属于备份保护与告警联动的实际证据〔S62〕 |
+| 范围和口径 | 公开结果 | 用途和边界 |
+| --- | --- | --- |
+| 全球外部 OEM 企业级存储系统，2026 年第二季度，IDC 厂商营收 | Dell 23.8%、华为 11.3%、NetApp 9.6%、Everpure（原 Pure Storage）8.1%、HPE 6.8%。全球厂商营收 103.415 亿美元，同比 +33.6%，IDC 指出价格上涨是主要驱动。 | 使用 IDC 同季度、同口径的五家厂商做全球对标。硬件收入与 AIOps 渗透率、运维付费规模分别衡量。 [IDC 季度发布及原始份额表](https://www.idc.com/resource-center/press-releases/2q2026-ess-tracker/) |
+| 中国企业级存储系统，2025 年年度跟踪及 2026 年第二季度区域数据 | 浪潮信息转引 IDC 年度跟踪称，中国 2025 年销售额 74.4 亿美元，同比 +7.4%，浪潮信息销售额份额 10.5%、出货量份额 10.6%，两项均为前二。IDC 全球季度发布称，中国 2026 年第二季度外部 OEM 企业级存储系统厂商营收约 22 亿美元，同比 +20.7%。 | 全年来源为厂商转引，销售额与出货量分别统计。季度区域数据提供市场量级，公开稿未发布当季中国厂商榜。 [浪潮信息转引 IDC 2025 年跟踪](https://www.ieisystem.com/about/news/22351.html) · [IDC 季度发布及区域数据](https://www.idc.com/resource-center/press-releases/2q2026-ess-tracker/) |
+| 中国软件定义存储，IDC 季度跟踪的厂商披露 | 新华三披露 2025 年全年份额 11.1%、排名第二。其 2026 年第一季度新闻将 16.1%、第一表述为中国分布式存储，来源为 IDC 当季 SDS 跟踪。 | 为相关细分市场的单厂商披露，保留来源原有时期和名称。 [新华三 2025 年全年披露](https://www.h3c.com/cn/d_202605/2847598_30008_0.htm) · [新华三 2026 年第一季度披露](https://www.h3c.com/cn/d_202607/2887201_30008_0.htm) |
+| 中国 AI 就绪数据存储基础设施，IDC MarketScape，2026 年 9 月，CHC54132926 | 以厂商能力和战略评估 15 家厂商，领导者包括华为、浪潮数据、VAST Data、新华三和中科曙光，组内无名次。IDC 将产品与服务范围和中国落地项目作为入选条件。 | 选取中国市场有公开落地的技术对标样本。厂商评估范围为 AI 就绪存储基础设施，AIOps 自愈成熟度仍需单独核验。 [IDC MarketScape 公开摘要](https://www.idc.com/resource-center/blog/idc-marketscape%E6%9C%80%E6%96%B0%E8%AF%84%E4%BC%B0%EF%BC%9Aai-%E6%8A%95%E8%B5%84%E8%BF%9B%E5%85%A5%E8%B6%85%E7%BA%A7%E5%91%A8%E6%9C%9F%EF%BC%8Cai-rdsi%E6%98%AF%E5%A2%9E%E9%95%BF%E5%9F%BA%E7%A1%80/) |
 
-从这些项目可以确认，遥测接入、工单流转和设备原生动作可以各自落到生产。存储 AIOps 的增量价值要另测，例如同一份受影响共享的证据是否减少误派，或者容量预测能否早于所需扩容周期。具名案例没有跨客户可比的全链路分母。
+### 产品在实际工作流中的作用
 
-## 2.3 存储头部厂商的可验证能力
+| 厂商与工具 | 对象颗粒度和覆盖 | 输出与可以接续的动作 | 选型验证重点 |
+| --- | --- | --- | --- |
+| 华为 iMaster DME／iMasterCloud DME IQ | 本地 DME 以软件或一体机部署，南向纳管华为存储、第三方存储、交换机和主机。DME IQ 产品页以华为存储云端运维为主，具名案例也部署于部分服务器和网络设备。 | 本地 DME 输出集中告警、健康巡检、趋势预测和 Agent 分析建议，文档给出业务变更模拟、自动资源发放、通过 API/脚本/插件对接 ITSM。DME IQ 提供健康与风险、远程诊断、升级、Call Home 和工单进度。 | 按型号、固件、对象和操作分开核查第三方纳管深度，现场用卷/LUN、文件系统、主机映射、复制关系和路径逐项验证读取、指标、变更与回读。原厂 Call Home 需绑定华为维保，客户 ITSM 工单对接需实测。 [iMaster DME](https://e.huawei.com/cn/products/storage/data-management/data-management-engine) · [DME IQ](https://e.huawei.com/cn/products/storage/data-management/eservice) |
+| Dell APEX AIOps Infrastructure Observability（原 CloudIQ） | 支持的 Dell 存储、服务器、超融合和 PowerSwitch。结合 PowerStore Manager 可深入观察阵列、卷和端口等对象。 | 输出健康评分、性能异常、工作负载争用和容量预测，可通过 Dell API 对接自动化。云端观测和设备执行各自有权限与版本要求。 | 核查混合品牌的第三方遥测采集、所购设备与支持合同，以及拟执行动作的 API、变更回执和复测。供应商旧调查的 2–10 倍问题处理提速是调查区间。 [Dell 观测技术说明](https://www.dell.com/en-us/infohub/articles/cloudiq-cloud-based-monitoring-for-your-dell-technologies-it-environment) · [PowerStore Manager 技术说明](https://www.dell.com/en-us/infohub/articles/dell-powerstore-manager-overview-1) |
+| NetApp Digital Advisor／Active IQ Unified Manager／ONTAP | Advisor 接 NetApp AutoSupport 系统遥测，Unified Manager 针对 ONTAP 深入至集群、节点、卷和本地层。 | 预测、风险与建议、自动支持报案、部分风险可通过 `Fix It` 处理。公开网关文档给出卷扩容的写入、任务状态和设备回读。Advisor API 正逐步迁移至 GraphQL，MCP 文档仍要求早期访问审批。 | 区分 Advisor 外部遥测与 Unified Manager/ONTAP 执行权限。扩容后同时验证主机可见容量和业务 I/O，覆盖设备回读之外的效果。 [AutoSupport](https://docs.netapp.com/us-en/active-iq/concept_autosupport.html) · [Advisor API](https://docs.netapp.com/us-en/digital-advisor-automation/learn-about.html) · [卷扩容样例](https://docs.netapp.com/us-en/active-iq-unified-manager-918/api-automation/concept_ontap_troubleshooting_workflow.html) · [MCP 接入条件](https://docs.netapp.com/us-en/digital-advisor-automation/get-started-digital-advisor-mcp.html) |
+| Everpure Pure1 | 托管的 Everpure 阵列及其存储对象，可关联 VM 行为和存储性能。 | 健康、风险、性能、容量趋势、通知与报告。文档列出 AI Copilot、Workflows、REST API 及快照和复制管理。 | 用已购型号演示拟开通的 Workflow、角色、实际调用与回执。VM 到存储的关联需确认虚拟化环境接入，跨品牌故障需外部拓扑补齐。 [Pure1 文档](https://support.everpuredata.com/p/pure1) |
+| HPE InfoSight／GreenLake Data Services | InfoSight 支持指定 HPE 产品线。HPE GreenLake 按块、文件和对象提供服务，API 文档明确现有储存产品覆盖 Primera、Nimble Gen5、Alletra 6K/9K/MP 等。 | InfoSight 提供系统遥测与远程支持，GreenLake 提供资源配置、监控和管理 API，可查询异步任务并支持双人授权相关资源。 | 从型号、服务组合及 GreenLake 区域核验监控输出、权限和 API。双人授权、任务状态和业务复测分开验收。 [HPE 存储遥测与 Call Home](https://support.hpe.com/hpesc/public/docDisplay?docId=a00118628en_us&page=GUID-87DCBC5D-4051-4D77-BCA3-9A00794BB43A.html) · [GreenLake API](https://developer.hpe.com/greenlake/data-services-on-the-hpe-greenlake-platform/home/) |
+| 浪潮数据 InView | 浪潮存储多设备平台，覆盖系统、硬盘、资源、拓扑等。 | 状态监测、容量预测、硬盘预警、巡检、诊断、批量配置、定时快照及容灾。官方用户手册能核实操作界面和支持范围。 | 针对设备代次和部署方式验证已授权写操作、资产映射和自动工单，现场演示异常转人工及业务复测。 [InView 产品页](https://www.inspur.com/lcjtww/2526546/2526538/glfw/2025100915293385216/index.html) · [InView 7.2.1 用户手册](https://www.inspur.com/eportal/fileDir/active_download/userBook/AS5500G5%2825%29/%E6%B5%AA%E6%BD%AE%20InView%20%E7%BB%9F%E4%B8%80%E6%99%BA%E8%83%BD%E5%AD%98%E5%82%A8%E7%AE%A1%E7%90%86%E5%B9%B3%E5%8F%B0%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%20V7.2.1.pdf#page=8) |
+| 新华三 UniStor／U-Center 5.0 | 使用 U-Center 监控 UniStor Polaris UltraStor 的公开配置例覆盖设备和存储池等对象。另选 X10000 时需按分布式产品线确认集群/节点的监控覆盖。 | 监控概览、性能和状态，文档适合验证集成和指标颗粒度。对接工单及自动处置需具体实施证据。 | 要求使用实际型号演示告警关联、外部工单状态、变更和回读，区分传统阵列与分布式产品。 [U-Center 配置示例](https://www.h3c.com/cn/Service/Document_Software/Document_Center/SDN/Catalog/U-Center/U-Center_5.0/Configure/Typical_Configuration_Example/H3C_U_Center_5.0_CE-22765/19/) · [UniStor X10000](https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Mass_Storage_Device/Products_Series/Software/H3C_UniStor_X10000/) |
+| VAST Data Uplink／VMS | VAST 集群、计算节点、存储节点、SSD、保护策略等 VMS 对象。 | Uplink SaaS 展示性能、容量预测、告警和事件，用户可创建支持请求。VMS 用 REST 管理。 | 审查 Call Home 与门户的启用设置，以及上送字段。公开文档披露日志、文件夹名、用户和 IP 等字段可能被收集，可配置混淆但会影响支持诊断。 [VAST Uplink](https://docs.vastdata.com/develop/docs/about-vast-uplink) · [VMS REST API](https://kb.vastdata.com/docs/vast-rest-api-overview) |
+| 中科曙光 ParaStor／FabricView | ParaStor 面向并行文件和训练/推理数据，FabricView 产品发布面向集群网络设备、端口及光模块。 | ParaStor 公开资料更聚焦统一存储与数据访问，FabricView 公布了配置自动化、性能监测和故障诊断。 | 场景验证应拿到当期商用版本的存储遥测与控制接口、网络动作范围及业务复测证据。曙光保修政策对第三方交换设备或应用环境导致的问题设有范围限制。 [曙光全栈方案发布](https://www.sugon.com/cut?id=3033&nav_id=48) · [曙光售后政策](https://www.sugon.com/after_sale/policy?sh=1) |
 
-| 市场与时期 | 入选对象 | 公开口径 |
-|---|---|---|
-| 全球外部 OEM 企业存储，2026 Q2 | Dell 23.8%、华为 11.3%、NetApp 9.6%、Everpure（Pure Storage）8.1%、HPE 6.8% | IDC 同表前五，覆盖全部四家海外头部及华为〔S22〕。 |
-| 中国企业级存储，2025 全年 | 浪潮信息（IEIT Systems） | 厂商转引 IDC，销售额份额 10.5%、出货量 10.6%，原文表述为“中国市场前二”〔S23〕。 |
-| 中国软件定义存储，2025 全年 | 新华三（H3C） | 厂商转引 IDC，全年份额 11.1% 居第二（与上一行分母不同）〔S24〕。 |
+## 华为计算和数通
 
-对标以存储对象的可见粒度、证据与输出为准。Dell 和 NetApp 的资料可以用于设计受害卷和共享资源争用的验证。Everpure 文档回答新增负载后的容量和性能规划，HPE 的远程支持说明设备事件自动开单的前置条件。〔S25、S26、S27、S28、S29、S30、S31、S32〕
+| 领域 | 能处理的步骤与输出 | 公开数字的口径和验收重点 |
+| --- | --- | --- |
+| **服务器计算** FusionDirector 与 iBMC | FusionDirector 做资产盘点、告警、自动创建问题单和批量升级，主流非华为型号列在基础管理范围。iBMC 从带内/带外部件和传感器做诊断，针对内存故障使用本地模型推理并进行隔离/修复，也提供固件与远程管理。 | FusionDirector 官网宣称最高诊断准确率 93%、内存自愈覆盖 85.44% 宕机场景、降低宕机率 50%、硬盘提前 7–30 天预警。原文未公开对应设备、样本、时间窗或对照组。现场按型号、硬件故障类型和固件验证，产出问题单、操作回执以及 OS/业务读写或负载复测证据。 [FusionDirector](https://e.huawei.com/cn/products/computing/kunpeng/accessories/fusiondirector) · [iBMC](https://e.huawei.com/cn/products/computing/kunpeng/accessories/ibmc) |
+| **数据中心网络** NCE-FabricInsight 与 NCE-Fabric | FabricInsight 基于遥测、网络流与拓扑输出拥塞、异常路径和故障范围。NCE-Fabric 做控制、编排、服务配置及特定场景一键修复。控制面动作须核对适用设备、网络域、授权和回滚范围。 | 民生银行实际部署披露从 SNMP 5–15 分钟轮询到实时订阅、毫秒级网络流量检测，属于采集粒度改善。Tolly CloudFabric 测评覆盖 6 类 39 个细分、150 余项测试，评分 4.02/L4 属测试指标体系。生产验收应按实际业务流探测、变更记录和回退场景重做。 [民生银行](https://e.huawei.com/cn/case-studies/industries/finance/2022/cloudfabric-cmbc) · [FabricInsight](https://e.huawei.com/en/products/network-analysis/fabricinsight) · [NCE-Fabric](https://e.huawei.com/sg/products/network-analysis/imaster-nce-fabric) · [Tolly 测评](https://reports.tolly.com/publications/224102) |
+| **园区网络** CampusInsight、NCE-Campus 与 NetMaster | 客户端接入体验、协议跟踪、网络数字地图和应用体验可辅助定界。NetMaster 对定义范围的无线故障生成诊断和优化策略，产品材料描述自动纠正。 | 华为 2026 年发布称覆盖 8 类 34 种故障研判链路、80% 无线故障自动解决、平均修复由天级缩至分钟级，未公开样本和分母。无线覆盖应按场景、设备型号及业务探测验证，与数据中心 LAN/SAN 分开核算。 [华为园区数通发布](https://e.huawei.com/en/news/2026/solutions/enterprise-network/ranks-no1-gartner-critical-capabilities) |
 
-| 厂商／产品能力 | 输入与分析范围 | 给谁什么输出、下一步怎么用 | 现场限制与可验指标 |
-|---|---|---|---|
-| **Dell AIOps Observability**（原 CloudIQ） | 系统配置、性能与容量历史；支持阵列上联合时延/IOPS/带宽分析负载变化与争用 | 存储管理员获得性能影响分析、争用线索与容量将满预测；开放 REST API 供外部拉取 | 需核对型号与版本（如 PowerScale 性能影响检测需 9.4.0.0+）；用历史争用与业务高峰回测误报率与提前量〔S25、S26〕。 |
-| **NetApp Active IQ Unified Manager** | 按 ONTAP 集群组件分析资源争用，区分受害负载与干扰源负载 | 给 DBA/存储组具体的受害卷、争用组件与候选干扰源，指导错峰或 QoS 调整 | 性能按 5 分钟间隔收集分析，短尖峰需主机数据佐证；衡量受害卷与干扰源辨认准确率〔S27、S28〕。 |
-| **Everpure（Pure Storage）Pure1** | 阵列性能、容量与历史增长趋势，模拟新增负载或硬件变更 | 规划人员获得容量与负载仿真结果，用于对比迁移、扩容或维持现状；支持指标导出 | 仿真依赖未来假设，需冻结预测当日结果与实际对比，核算预测误差与采购提前预警数〔S29、S30〕。 |
-| **HPE InfoSight / Remote Support** | 受支持设备的诊断遥测及事件；公开远程支持文档说明哪些事件可生成支持单 | 服务联系人接收自动单及适用的修复指引，工程师按型号检查适用条件 | 以对应设备族遥测连通性、生成工单以及收到维修指引的比例核验。资料属于产品能力〔S31、S32〕。 |
-| **浪潮信息 infinistor** | 面向其存储平台多设备纳管，含容量预测、故障诊断、硬盘故障预测与远程巡检 | 运维团队获取健康与风险信息，安排巡检、扩容或换盘维护 | 公开产品页未给出具名客户盘预测命中率与误换盘率；现场按盘型、固件与实际失效换盘记录核算〔S33〕。 |
-| **新华三 UniStor** | X10000 支持分布式集群监控与故障域隔离；CF6000 阵列集成 InfoSight 分析主机/虚机到存储瓶颈 | SDS 管理员处理集群异常；CF6000 用户获得健康预警与处置建议 | 两条产品线功能须分别核验，不能将 SDS 市场排名等同于 X10000 具备 CF6000 全部预测能力〔S34、S35〕。 |
-| **华为 DME / DME IQ / DataMaster** | DME 纳管华为及适配第三方存储并开放南北向 API；DME IQ 做云端主动运维与 Call Home；DataMaster 做「1+1+N」多 Agent 协同诊断 | 客户资源视图与报告、原厂重大问题支持单（亮通网络案例）、工程师分钟级异常线索（交行） | 实机核验第三方对象级指标、云连接合规、开单权益与 API 覆盖；核算证据覆盖率、开单成功率与首次定界率〔S18、S19、S36、S37〕。 |
+## 具名案例与托管实践
 
-## 2.4 华为计算和数通提供存储访问的旁证
+| 客户、平台与场景 | 从输入到处置的公开链路 | 数字与证据边界 |
+| --- | --- | --- |
+| **Informàtica Feu（IFEU）× 华为 DME IQ**，西班牙存储托管 | 华为设备云端纳管及告警 → 某教育企业存储发生异常 → 平台几分钟内完成根因分析并派发工单 → 工程师远程调参 → 业务恢复。 | 90% 指 IFEU 的华为设备纳管覆盖，15 分钟内恢复是单次事故，厂商披露的 Co-Care 续签率 95% 属合同运营结果。托管商具名，下游教育企业匿名，具体参数、审批、复测信号和工单关闭记录未公开。 [IFEU 案例](https://e.huawei.com/cn/case-studies/solutions/storage/informatica-feu-sl) |
+| **亮通网络 × 华为 DME IQ**，国内存储服务商 | 制造客户接入 FusionCube、DCS 虚拟化、OceanProtect 等 → 平台分析与自动建单 → 通知工程师并快速处理。对外提供巡检和设备维保经营能力。 | 披露观察期内的 3 次问题都自动建单，观察期长度、各次变更、复测和故障恢复时间未公开。另有 40 分钟是实验室扫码开局交付，包含规划、加载配置和调试。 [亮通网络案例](https://e.huawei.com/cn/case-studies/solutions/storage/littech) |
+| **土耳其 İşbank × 华为 DME IQ**，云端设备运维 | 接入服务器、存储及网络设备 → 告警经 Call Home 分析 → 严重问题自动建单并通知远程专家 → 每两周做一次自动巡检。 | 能核实自动工单和巡检频度。具体变更配置、审批、复测和统计样本未公开。 [İşbank 案例](https://e.huawei.com/cn/case-studies/solutions/storage/is-bankasi-sureclerini-dme-iq-ile-donusturuyor) |
+| **交通银行 × 华为 iMaster DME DataMaster**，存储与计算联合实践 | 现场输入运维问题或设备日志、指标 → 知识图谱/RAG 和编排器调计算、存储与基础设施 Agent → API 获取证据 → 分析报告和建议。文中示例为查询虚拟机 CPU 性能。 | 厂商披露单轮问答准确率超 90%、多轮对话理解融合度 85%+，未披露题量、标注标准和故障样本。能核实跨系统调查与输出，正文未披露该场景的工单、执行实际写入、复测和关闭。 [交通银行案例](https://e.huawei.com/cn/case-studies/solutions/storage/bank-of-communications) |
+| **三菱汽车 × Kyndryl Bridge**，混合基础设施托管 | 现有软件数据、服务器/存储/网络库存 → 可观测分析、识别可减少或自动化的事件 → 无代理配置工具可做变更、补丁和升级，部分事件自动恢复，ChatOps 可检查状态和运行 playbook。 | 月事件数从 2022 年 10 月 3,200 降至 2024 年 3 月 1,100，厂商报下降 65%。后一个月事件中 37% 自动恢复。使用 ChatOps 的平均故障恢复时间从 120 分钟到 35 分钟，平均计算的事件数与级别未公开。案例有实际自动处置和恢复数据，未公开单次工单/审批、脚本、业务复测及回滚结果。 [三菱汽车案例第 3–4 页](https://www.kyndryl.com/content/dam/kyndrylprogram/doc/en/2024/mitsubishi-motors.pdf#page=3) |
+| **Belk × TCS/Digitate ignio**，门店 IT 托管 | 门店、电子商务、供应链交易及系统指标 → 预测和门店仪表盘 → 健康检查、基础设施补丁和证书监控续期等场景自动执行。 | 供应商披露自动化 290 多个用例、58% 的事件由 AI 监控主动覆盖、工单同比减少 10%，并称门店中断减少 90%。各数字分母与指标不同，原始事件表和单次执行复测记录未公开。 [Belk 案例](https://www.tcs.com/what-we-do/industries/retail/video/tcs-ignio-aiops-secure-ai-edge-operations) |
+| **IBM CIO × Turbonomic**，OpenShift 资源管理 | 实时应用用量与分配 → 建议并自动调整 CPU/内存等资源 → 团队追踪资源请求与限制降幅。 | 每月约 45,000 次动作，自动调整覆盖 88% 非生产应用及 42% 生产应用，报告 CPU requests 减少 64%。这是 IBM 自用案例和资源效率指标，未披露单动作的工单、延迟及错误率复测。 [IBM CIO 案例](https://www.ibm.com/case-studies/cio-office-turbonomic) |
+| **Nubank × AWS FIS / DevOps Agent**，云上灾备演练 | Argo Workflows 编排，AWS FIS 注入 AZ/EKS 故障并按时限和安全指标自动结束故障注入，k6 并行发出合成业务流量。DevOps Agent 收集指标、日志和告警，按流量迁移、替代节点恢复、数据恢复等条件关联证据并生成报告。墨西哥一次演练终止 900 多个 EKS 实例。 | Nubank 与 AWS 的 2026 年 10 月工程报告披露，单轮由约 4.3 小时降至约 40 分钟，单轮成本降 91%，当年 9 次测试的工程投入降 43%，覆盖 160 多条关键业务流，业务影响分析识别总数为 300 多条。证据包括计划内灾备演练的执行、回退和业务探测。 [Nubank 与 AWS 联合工程报告](https://aws.amazon.com/blogs/mt/how-nubank-automated-disaster-recovery-with-the-aws-devops-agent/) |
 
-| 对应产品 | 存储问题出现时如何使用 | 交接边界 |
-|---|---|---|
-| iBMC / FusionDirector | 受影响主机存在硬件告警时，按主机 ID、端口和时间戳提供旁证，结合 OS 端 I/O 等待和路径状态〔S38、S39〕 | 存储组保留同一时窗设备侧读写、控制器状态。主机盘故障或路径异常交对应团队 |
-| iMaster NCE-FabricInsight / NCE-Fabric | 在支持的 IP 存储接入网络中，用流与转发路径核对 NAS 等访问异常时窗〔S40、S41〕 | FC SAN 的交换端口和链路证据由适配的 SAN 管理手段取得。网络处置由网络组负责 |
-| DME / DME IQ | 给出适配范围内的设备、卷或池告警、健康、容量、性能及支持单〔S18、S36、S37〕 | 存储管理员按对象定界并条件复测，第三方设备及主机映射由现场验证 |
+托管选型按责任范围区分。原厂伙伴以 IFEU、亮通网络为例，可承接建单、工程师处理、巡检和维保，需明确定义客户工单同步、配件与现场时限。Kyndryl Bridge、TCS ignio 一类服务覆盖跨设备、应用和流程的持续运营，采购时核对 7×24 响应、RACI、远程操作授权、跨厂商升级路径、演练以及证据留存。ServiceNow 的事件规则可建单、对告警绑定子流程和选择人工或自动执行，外接的运行手册和复测系统决定实际闭环深度。 [IFEU](https://e.huawei.com/cn/case-studies/solutions/storage/informatica-feu-sl) · [Kyndryl Bridge](https://www.kyndryl.com/us/en/about-us/news/2026/05/kyndryl-bridge-agentic-ai-proactive-it-operations) · [TCS ignio](https://www.tcs.com/what-we-do/industries/retail/video/tcs-ignio-aiops-secure-ai-edge-operations) · [ServiceNow 告警管理规则](https://www.servicenow.com/docs/r/it-operations-management/event-management/create-alert-management-rule.html)
 
-## 2.5 存储托管和专业服务
+## 选型建议
 
-| 供应商 | 服务交付范围 | 客户可验收的证据 |
-|---|---|---|
-| Dell Managed Services for Storage | 公开服务说明覆盖符合条件的存储环境、24×7 监控管理、遥测诊断、事件和请求处理 | 交付按合同核实被管阵列、责任时段、升级链和值班记录。服务说明展示范围，缺少具名客户收益〔S64〕 |
-| 亮通网络 / DME IQ | 部署远程取证及异常通知，将平台事件交给技术人员 | 对照支持单生成、通知动作和实际接单人。三次自动开单的公开口径见 2.2〔S18〕 |
-| HPE Remote Support | 对适用设备提供诊断遥测、支持相关通知、特定事件自动生成支持单 | 在对应设备族验证连通、合同和所需事件类型，查维修指引与后续开单记录〔S31、S32〕 |
-
-## 2.6 工具怎样接进同一条存储链
-
-从 DME 或阵列原生工具取得设备事实，从主机 iostat 和只读复测取得访问证据，经对象与时间窗对齐后，再路由到值班。模型可根据设备性能历史或规则给出嫌疑与下一步取证。ITSM 记录批准和结果，设备原生工具执行切换、恢复或扩容，存储和业务侧分别复测。适配时逐项见第三章。〔S36、S47、S48、S49、S50〕
-
----
-
-资料出处见[来源附录](README.md#sources)。
+先用一个可控的存储容量或时延场景，检验原厂对象级遥测和执行接口、跨域平台关联能力、客户 ITSM 工单和独立业务验证是否能串接。要求厂商在实际设备型号及版本上演示从事件、审批到执行回执、设备回读、业务探测和关闭的记录。卷扩容可逆性须单独验证。容量和硬盘预警须同时报告提前量、精确率、召回率和告警数，自动化覆盖率同时报告对全部事故与已批准事件的比例。 [NetApp 扩容及回读示例](https://docs.netapp.com/us-en/active-iq-unified-manager-918/api-automation/concept_ontap_troubleshooting_workflow.html) · [参考落地与验收](README.md#delivery)

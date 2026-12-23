@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="492" viewBox="0 0 1340 492" role="img" aria-labelledby="title desc">
+<title id="title">华为计算、数通与存储｜联合定界</title><desc id="desc">应用到数通的公开实例为北京银行〔S95〕，三域联动为 NAS 访问故障的参考集成。</desc>
+<defs>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#23609e"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#08796d"/></marker>
+<marker id="arrow-purple" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6638a0"/></marker>
+<marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9a590d"/></marker>
+<marker id="arrow-slate" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#52647a"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f8faff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="44" fill="#162743" font-size="29" font-weight="700" text-anchor="start">华为计算、数通与存储｜联合定界</text>
+<text x="32" y="74" fill="#465773" font-size="16" font-weight="400" text-anchor="start">应用到数通的公开实例为北京银行〔S95〕，三域联动为 NAS 访问故障的参考集成。</text>
+<rect x="32" y="99" width="760" height="377" rx="11" fill="#fff" stroke="#d9e2ef"/>
+<text x="46" y="126" fill="#162743" font-size="17" font-weight="700" text-anchor="start">采集侧</text>
+<rect x="828" y="99" width="480" height="377" rx="11" fill="#fff" stroke="#d9e2ef"/>
+<text x="842" y="126" fill="#162743" font-size="17" font-weight="700" text-anchor="start">事件侧</text>
+<rect x="48" y="138" width="686" height="65" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="62" y="166" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">应用和主机</text>
+<text x="62" y="190" fill="#162743" font-size="16" font-weight="400" text-anchor="start">服务 / 客户端 IP / 挂载点 / 时间窗</text>
+<polyline points="734,170 765,170 765,206 844,206" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="48" y="218" width="686" height="65" rx="9" fill="#f2f5fa" stroke="#52647a" stroke-width="1.5"/>
+<text x="62" y="246" fill="#52647a" font-size="18" font-weight="700" text-anchor="start">iBMC、FusionDirector</text>
+<text x="62" y="270" fill="#162743" font-size="16" font-weight="400" text-anchor="start">主机部件与硬件告警</text>
+<polyline points="734,250 765,250 765,206 844,206" fill="none" stroke="#52647a" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-slate)"/>
+<rect x="48" y="298" width="686" height="65" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="62" y="326" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">iMaster NCE-FabricInsight</text>
+<text x="62" y="350" fill="#162743" font-size="16" font-weight="400" text-anchor="start">支持的 IP 网络转发路径和流证据</text>
+<polyline points="734,330 765,330 765,206 844,206" fill="none" stroke="#08796d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="48" y="378" width="686" height="65" rx="9" fill="#f6f0ff" stroke="#6638a0" stroke-width="1.5"/>
+<text x="62" y="406" fill="#6638a0" font-size="18" font-weight="700" text-anchor="start">DME、阵列原生管理</text>
+<text x="62" y="430" fill="#162743" font-size="16" font-weight="400" text-anchor="start">共享、卷、控制器及存储时延</text>
+<polyline points="734,410 765,410 765,206 844,206" fill="none" stroke="#6638a0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-purple)"/>
+<rect x="849" y="140" width="436" height="102" rx="9" fill="#f6f0ff" stroke="#6638a0" stroke-width="1.5"/>
+<text x="863" y="168" fill="#6638a0" font-size="18" font-weight="700" text-anchor="start">对象与时间窗关联</text>
+<text x="863" y="192" fill="#162743" font-size="16" font-weight="400" text-anchor="start">主机 ID / 客户端 IP 或 VIP / 共享 ID</text>
+<text x="863" y="214" fill="#162743" font-size="16" font-weight="400" text-anchor="start">保留原始信号和缺失维度</text>
+<rect x="849" y="260" width="436" height="89" rx="9" fill="#fff5e4" stroke="#9a590d" stroke-width="1.5"/>
+<text x="863" y="288" fill="#9a590d" font-size="18" font-weight="700" text-anchor="start">候选责任域与工单</text>
+<text x="863" y="312" fill="#162743" font-size="16" font-weight="400" text-anchor="start">计算、网络、存储或人工补证</text>
+<rect x="849" y="368" width="436" height="84" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="863" y="396" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">修复与复测</text>
+<text x="863" y="420" fill="#162743" font-size="16" font-weight="400" text-anchor="start">责任组处置，应用组验证原客户端 I/O</text>
+<polyline points="1067,242 1067,253" fill="none" stroke="#6638a0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-purple)"/>
+<polyline points="1067,349 1067,361" fill="none" stroke="#9a590d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-amber)"/>
+</g></svg>

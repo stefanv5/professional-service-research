@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="523" viewBox="0 0 1340 523" role="img" aria-labelledby="title desc">
+<title id="title">存储 AIOps｜事件处置与业务复测流程</title><desc id="desc">实施参考。由业务指标触发，最终由设备和业务两侧共同确认。</desc>
+<defs>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#23609e"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#08796d"/></marker>
+<marker id="arrow-purple" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6638a0"/></marker>
+<marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9a590d"/></marker>
+<marker id="arrow-slate" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#52647a"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f8faff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="44" fill="#162743" font-size="29" font-weight="700" text-anchor="start">存储 AIOps｜事件处置与业务复测流程</text>
+<text x="32" y="74" fill="#465773" font-size="16" font-weight="400" text-anchor="start">实施参考。由业务指标触发，最终由设备和业务两侧共同确认。</text>
+<rect x="32" y="121" width="244" height="84" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="46" y="149" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">告警或报障</text>
+<text x="46" y="173" fill="#162743" font-size="16" font-weight="400" text-anchor="start">登记对象与时间窗</text>
+<polyline points="276,168 286,168" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="290" y="121" width="244" height="84" rx="9" fill="#f6f0ff" stroke="#6638a0" stroke-width="1.5"/>
+<text x="304" y="149" fill="#6638a0" font-size="18" font-weight="700" text-anchor="start">能定界？</text>
+<text x="304" y="173" fill="#162743" font-size="16" font-weight="400" text-anchor="start">校验映射、时效与反证</text>
+<polyline points="534,168 544,168" fill="none" stroke="#6638a0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-purple)"/>
+<rect x="548" y="121" width="244" height="84" rx="9" fill="#fff5e4" stroke="#9a590d" stroke-width="1.5"/>
+<text x="562" y="149" fill="#9a590d" font-size="18" font-weight="700" text-anchor="start">已授权？</text>
+<text x="562" y="173" fill="#162743" font-size="16" font-weight="400" text-anchor="start">核变更审批和设备状态</text>
+<polyline points="792,168 802,168" fill="none" stroke="#9a590d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-amber)"/>
+<rect x="806" y="121" width="244" height="84" rx="9" fill="#f2f5fa" stroke="#52647a" stroke-width="1.5"/>
+<text x="820" y="149" fill="#52647a" font-size="18" font-weight="700" text-anchor="start">执行并回读</text>
+<text x="820" y="173" fill="#162743" font-size="16" font-weight="400" text-anchor="start">追踪工单和设备任务</text>
+<polyline points="1050,168 1060,168" fill="none" stroke="#52647a" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-slate)"/>
+<rect x="1064" y="121" width="244" height="84" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="1078" y="149" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">两层复测通过？</text>
+<text x="1078" y="173" fill="#162743" font-size="16" font-weight="400" text-anchor="start">设备结果＋业务探针</text>
+<rect x="290" y="255" width="244" height="88" rx="9" fill="#fff5e4" stroke="#9a590d" stroke-width="1.5"/>
+<text x="304" y="283" fill="#9a590d" font-size="18" font-weight="700" text-anchor="start">证据不足</text>
+<text x="304" y="307" fill="#162743" font-size="16" font-weight="400" text-anchor="start">人工补证后返回定界</text>
+<polyline points="412,205 412,248" fill="none" stroke="#9a590d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-amber)" stroke-dasharray="6 5"/>
+<rect x="548" y="255" width="244" height="88" rx="9" fill="#fff5e4" stroke="#9a590d" stroke-width="1.5"/>
+<text x="562" y="283" fill="#9a590d" font-size="18" font-weight="700" text-anchor="start">权限或条件未通过</text>
+<text x="562" y="307" fill="#162743" font-size="16" font-weight="400" text-anchor="start">交责任人复核和批准</text>
+<polyline points="670,205 670,248" fill="none" stroke="#9a590d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-amber)" stroke-dasharray="6 5"/>
+<rect x="806" y="255" width="244" height="88" rx="9" fill="#fff5e4" stroke="#9a590d" stroke-width="1.5"/>
+<text x="820" y="283" fill="#9a590d" font-size="18" font-weight="700" text-anchor="start">执行失败或状态未知</text>
+<text x="820" y="307" fill="#162743" font-size="16" font-weight="400" text-anchor="start">回查设备任务，再决定后续动作</text>
+<polyline points="928,205 928,248" fill="none" stroke="#9a590d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-amber)" stroke-dasharray="6 5"/>
+<rect x="1064" y="255" width="244" height="88" rx="9" fill="#fff5e4" stroke="#9a590d" stroke-width="1.5"/>
+<text x="1078" y="283" fill="#9a590d" font-size="18" font-weight="700" text-anchor="start">复测失败</text>
+<text x="1078" y="307" fill="#162743" font-size="16" font-weight="400" text-anchor="start">工单保持打开，回退或升级</text>
+<polyline points="1186,205 1186,248" fill="none" stroke="#9a590d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-amber)" stroke-dasharray="6 5"/>
+<rect x="1064" y="383" width="244" height="87" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="1078" y="411" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">验证通过，关闭工单</text>
+<text x="1078" y="435" fill="#162743" font-size="16" font-weight="400" text-anchor="start">回写恢复时间与证据</text>
+<polyline points="1308,163 1322,163 1322,427 1314,427" fill="none" stroke="#08796d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="32" y="383" width="997" height="87" rx="9" fill="#f6f0ff" stroke="#6638a0" stroke-width="1.5"/>
+<text x="46" y="411" fill="#6638a0" font-size="18" font-weight="700" text-anchor="start">全过程保留对象、事件 ID、审批人、任务 ID 和验收记录</text>
+<text x="46" y="435" fill="#162743" font-size="16" font-weight="400" text-anchor="start">自动化按同一目标检查重复执行，复测错误和拒判也计入验收样本。</text>
+</g></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="439" viewBox="0 0 1340 439" role="img" aria-labelledby="title desc">
+<title id="title">湖北农信｜核心账务、跑批与同城灾备</title><desc id="desc">架构依据华为公开客户案例〔S88〕。紫色区为建议接入。</desc>
+<defs>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#23609e"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#08796d"/></marker>
+<marker id="arrow-purple" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6638a0"/></marker>
+<marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9a590d"/></marker>
+<marker id="arrow-slate" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#52647a"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f8faff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="44" fill="#162743" font-size="29" font-weight="700" text-anchor="start">湖北农信｜核心账务、跑批与同城灾备</text>
+<text x="32" y="74" fill="#465773" font-size="16" font-weight="400" text-anchor="start">架构依据华为公开客户案例〔S88〕。紫色区为建议接入。</text>
+<rect x="32" y="99" width="875" height="244" rx="11" fill="#fff" stroke="#d9e2ef"/>
+<text x="46" y="126" fill="#162743" font-size="17" font-weight="700" text-anchor="start">茶港生产中心</text>
+<rect x="938" y="99" width="370" height="244" rx="11" fill="#fff" stroke="#d9e2ef"/>
+<text x="952" y="126" fill="#162743" font-size="17" font-weight="700" text-anchor="start">光谷灾备中心</text>
+<rect x="52" y="141" width="290" height="90" rx="9" fill="#eef6ff" stroke="#23609e" stroke-width="1.5"/>
+<text x="66" y="169" fill="#23609e" font-size="18" font-weight="700" text-anchor="start">核心银行应用</text>
+<text x="66" y="193" fill="#162743" font-size="16" font-weight="400" text-anchor="start">承载交易与财务核算</text>
+<text x="66" y="215" fill="#162743" font-size="16" font-weight="400" text-anchor="start">日间交易、夜间跑批</text>
+<rect x="397" y="141" width="226" height="90" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="411" y="169" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">Dorado 18000</text>
+<text x="411" y="193" fill="#162743" font-size="16" font-weight="400" text-anchor="start">生产全闪阵列 A</text>
+<rect x="654" y="141" width="226" height="90" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="668" y="169" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">Dorado 18000</text>
+<text x="668" y="193" fill="#162743" font-size="16" font-weight="400" text-anchor="start">生产全闪阵列 B</text>
+<rect x="962" y="141" width="323" height="90" rx="9" fill="#eaf8f5" stroke="#08796d" stroke-width="1.5"/>
+<text x="976" y="169" fill="#08796d" font-size="18" font-weight="700" text-anchor="start">Dorado 18000</text>
+<text x="976" y="193" fill="#162743" font-size="16" font-weight="400" text-anchor="start">灾备侧对等配置</text>
+<text x="976" y="215" fill="#162743" font-size="16" font-weight="400" text-anchor="start">容灾软件编排站点接管</text>
+<polyline points="342,186 390,186" fill="none" stroke="#23609e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="623,186 647,186" fill="none" stroke="#08796d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="645" y="252" fill="#08796d" font-size="16" font-weight="700" text-anchor="start">阵列 A/B 双活</text>
+<polyline points="880,186 955,186" fill="none" stroke="#52647a" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-slate)" stroke-dasharray="6 5"/>
+<text x="962" y="263" fill="#52647a" font-size="16" font-weight="400" text-anchor="start">站点灾难设计场景</text>
+<text x="52" y="309" fill="#52647a" font-size="16" font-weight="400" text-anchor="start">数据库引擎、具体卷映射与复制协议未披露。</text>
+<rect x="32" y="353" width="1276" height="70" rx="9" fill="#f6f0ff" stroke="#6638a0" stroke-width="1.5"/>
+<text x="46" y="381" fill="#6638a0" font-size="18" font-weight="700" text-anchor="start">参考运维路径</text>
+<text x="46" y="405" fill="#162743" font-size="16" font-weight="400" text-anchor="start">交易与跑批指标 → 核主机路径、阵列与复制 → 审批接管 → 试交易与账务核对</text>
+</g></svg>

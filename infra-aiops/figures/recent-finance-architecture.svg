@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="600" viewBox="0 0 1440 600" role="img" aria-labelledby="title desc">
+<title id="title">金融｜工商银行统一 IT 监控</title>
+<desc id="desc">按工行 2024-07 公开图 1、图 2 图解。存储在平台类监控对象中。</desc>
+<defs>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#235c8a"/></marker>
+<marker id="arrow-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#68438a"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#0a7567"/></marker>
+<marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#945709"/></marker>
+<marker id="arrow-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#4b6678"/></marker>
+</defs>
+<rect width="1440" height="600" fill="#f8fafc"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="41" font-size="29" fill="#183449" font-weight="700">金融｜工商银行统一 IT 监控</text>
+<text x="32" y="70" font-size="16" fill="#4c6577" font-weight="400">按工行 2024-07 公开图 1、图 2 图解。存储在平台类监控对象中。</text>
+<rect x="32" y="96" width="1376" height="122" rx="10" fill="#eaf4fb" stroke="#cfdde7"/>
+<text x="46" y="122" font-size="18" fill="#235c8a" font-weight="700">图 1｜监控对象、采集与运行信号</text>
+<rect x="32" y="250" width="1376" height="126" rx="10" fill="#f4edf9" stroke="#cfdde7"/>
+<text x="46" y="276" font-size="18" fill="#68438a" font-weight="700">图 1｜平台内部处理链</text>
+<rect x="32" y="405" width="1376" height="135" rx="10" fill="#eaf7f3" stroke="#cfdde7"/>
+<text x="46" y="431" font-size="18" fill="#0a7567" font-weight="700">图 2｜告警如何关联</text>
+<polyline points="366,328 385,328" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-violet)"/>
+<polyline points="708,328 727,328" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-violet)"/>
+<polyline points="1050,328 1069,328" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-violet)"/>
+<polyline points="264,203 264,235" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="720,203 720,235" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="1176,203 1176,235" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="207,235 1176,235" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="207,235 207,246" fill="none" stroke="#68438a" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow-violet)"/>
+<rect x="48" y="135" width="432" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="61" y="160" font-size="17" fill="#235c8a" font-weight="700">基础设施与网络</text>
+<text x="61" y="185" font-size="15" fill="#183449" font-weight="400">机房动环、交换机、防火墙</text>
+<rect x="504" y="135" width="432" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="517" y="160" font-size="17" fill="#235c8a" font-weight="700">平台层含存储</text>
+<text x="517" y="185" font-size="15" fill="#183449" font-weight="400">主机、虚拟化、中间件、数据库、存储</text>
+<rect x="960" y="135" width="432" height="68" rx="8" fill="#fff" stroke="#235c8a"/>
+<text x="973" y="160" font-size="17" fill="#235c8a" font-weight="700">应用与安全</text>
+<text x="973" y="185" font-size="15" fill="#183449" font-weight="400">应用日志、交易链路、安全设备</text>
+<rect x="48" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="61" y="314" font-size="17" fill="#68438a" font-weight="700">通用计算</text>
+<text x="61" y="339" font-size="15" fill="#183449" font-weight="400">时序、日志、链路和告警数据处理</text>
+<text x="61" y="360" font-size="15" fill="#183449" font-weight="400">通用规则与智能告警计算引擎</text>
+<rect x="390" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="403" y="314" font-size="17" fill="#68438a" font-weight="700">专业监控</text>
+<text x="403" y="339" font-size="15" fill="#183449" font-weight="400">机房、网络、平台、应用和安全</text>
+<rect x="732" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="745" y="314" font-size="17" fill="#68438a" font-weight="700">集中监控</text>
+<text x="745" y="339" font-size="15" fill="#183449" font-weight="400">丰富、分派、合并、压缩、可视化</text>
+<rect x="1074" y="289" width="318" height="78" rx="8" fill="#fff" stroke="#68438a"/>
+<text x="1087" y="314" font-size="17" fill="#68438a" font-weight="700">运维角色</text>
+<text x="1087" y="339" font-size="15" fill="#183449" font-weight="400">24 小时值班与专业条线</text>
+<rect x="48" y="444" width="432" height="78" rx="8" fill="#fff" stroke="#0a7567"/>
+<text x="61" y="469" font-size="17" fill="#0a7567" font-weight="700">纵向依赖</text>
+<text x="61" y="494" font-size="15" fill="#183449" font-weight="400">基础设施 → 网络 → IaaS → PaaS → 应用 → 业务</text>
+<rect x="504" y="444" width="432" height="78" rx="8" fill="#fff" stroke="#0a7567"/>
+<text x="517" y="469" font-size="17" fill="#0a7567" font-weight="700">横向调用</text>
+<text x="517" y="494" font-size="15" fill="#183449" font-weight="400">应用节点服务访问关系聚合为群组</text>
+<rect x="960" y="444" width="432" height="78" rx="8" fill="#fff" stroke="#0a7567"/>
+<text x="973" y="469" font-size="17" fill="#0a7567" font-weight="700">多园区对照</text>
+<text x="973" y="494" font-size="15" fill="#183449" font-weight="400">示意图在两个园区呈现相同层次</text>
+<line x1="32" y1="561" x2="1408" y2="561" stroke="#d2e0e9"/>
+<text x="32" y="585" font-size="15" fill="#486174" font-weight="400">来源：工行《统一 IT 监控系统探索与实践》图 1、图 2。原图未给出阵列型号与逐 LUN 映射。</text>
+</g>
+</svg>

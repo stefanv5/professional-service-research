@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="974" viewBox="0 0 1440 974" role="img" aria-labelledby="title desc">
+<title id="title">事件处置流｜从业务症状到同一工单关闭</title>
+<desc id="desc">沿同一业务对象追踪数据依赖、原生工具回读和业务复测。补证、审批与失败处置记录均回写 ITSM。</desc>
+<defs>
+<marker id="arr-business" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#225887"/></marker>
+<marker id="arr-telemetry" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6a4191"/></marker>
+<marker id="arr-feedback" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#09796c"/></marker>
+<marker id="arr-action" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#986306"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f5f8fb"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="32" y="40" font-size="29" fill="#142c3d" font-weight="700" text-anchor="start">事件处置流｜从业务症状到同一工单关闭</text>
+<text x="32" y="68" font-size="16" fill="#455d6f" font-weight="400" text-anchor="start">沿同一业务对象追踪数据依赖、原生工具回读和业务复测。补证、审批与失败处置记录均回写 ITSM。</text>
+<rect x="234" y="103" width="590" height="69" rx="7" fill="#edf5fc" stroke="#225887"/>
+<text x="247" y="125" font-size="16" fill="#225887" font-weight="700" text-anchor="start">业务症状进入 ITSM 工单</text>
+<text x="247" y="146" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">记录业务对象、时间窗和可观测症状。</text>
+<polygon points="529,199 799,249 529,299 259,249" fill="#f3ebfb" stroke="#6a4191"/>
+<text x="529" y="249" font-size="17" fill="#6a4191" font-weight="700" text-anchor="middle">数据依赖可核验？</text>
+<text x="529" y="269" font-size="14" fill="#142c3d" font-weight="400" text-anchor="middle">核对相关应用、路径与存储保护</text>
+<rect x="882" y="213" width="323" height="72" rx="7" fill="#f3ebfb" stroke="#6a4191"/>
+<text x="895" y="235" font-size="16" fill="#6a4191" font-weight="700" text-anchor="start">补证并更新同一工单</text>
+<text x="895" y="256" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">补查应用、路径、存储或保护记录。</text>
+<rect x="234" y="322" width="590" height="79" rx="7" fill="#f3ebfb" stroke="#6a4191"/>
+<text x="247" y="344" font-size="16" fill="#6a4191" font-weight="700" text-anchor="start">规则核验与 AI 候选排序</text>
+<text x="247" y="365" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">规则检查依赖、状态及一致性，AI 整理候选原因。</text>
+<text x="247" y="384" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">将影响范围、证据及处置建议写入 ITSM 工单。</text>
+<polygon points="529,426 799,476 529,526 259,476" fill="#fff5e2" stroke="#986306"/>
+<text x="529" y="476" font-size="17" fill="#986306" font-weight="700" text-anchor="middle">动作条件满足且已获批准？</text>
+<text x="529" y="496" font-size="14" fill="#142c3d" font-weight="400" text-anchor="middle">确认目标、状态、回退方案与授权</text>
+<rect x="882" y="435" width="323" height="82" rx="7" fill="#fff5e2" stroke="#986306"/>
+<text x="895" y="457" font-size="16" fill="#986306" font-weight="700" text-anchor="start">转责任人审查</text>
+<text x="895" y="478" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">补齐条件或完成审批后再判断。</text>
+<text x="895" y="497" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">条件或授权仍不足时保留人工处理。</text>
+<rect x="234" y="550" width="590" height="79" rx="7" fill="#fff5e2" stroke="#986306"/>
+<text x="247" y="572" font-size="16" fill="#986306" font-weight="700" text-anchor="start">原生工具执行并回读</text>
+<text x="247" y="593" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">按审批范围调用原生管理工具。</text>
+<text x="247" y="612" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">记录任务 ID、执行结果及设备状态回读。</text>
+<polygon points="529,656 799,706 529,756 259,706" fill="#e8f6f1" stroke="#09796c"/>
+<text x="529" y="706" font-size="17" fill="#09796c" font-weight="700" text-anchor="middle">设备和原业务都通过复测？</text>
+<text x="529" y="726" font-size="14" fill="#142c3d" font-weight="400" text-anchor="middle">设备状态检查与原业务对象受控探针</text>
+<rect x="882" y="662" width="323" height="88" rx="7" fill="#fff5e2" stroke="#986306"/>
+<text x="895" y="684" font-size="16" fill="#986306" font-weight="700" text-anchor="start">按预案回退或升级</text>
+<text x="895" y="705" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">将失败结果和处置记录回写工单。</text>
+<text x="895" y="724" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">保持工单打开，交责任人处理。</text>
+<rect x="234" y="782" width="590" height="64" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="247" y="804" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">确认业务恢复</text>
+<text x="247" y="825" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">汇总设备状态和原业务对象的受控探针结果。</text>
+<rect x="234" y="884" width="280" height="62" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="247" y="906" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">回传原业务流程</text>
+<text x="247" y="927" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">更新同一业务对象的状态。</text>
+<rect x="544" y="884" width="280" height="62" rx="7" fill="#e8f6f1" stroke="#09796c"/>
+<text x="557" y="906" font-size="16" fill="#09796c" font-weight="700" text-anchor="start">关闭同一 ITSM 工单</text>
+<text x="557" y="927" font-size="15" fill="#142c3d" font-weight="400" text-anchor="start">归档执行回读与两类复测证据。</text>
+<polyline points="529,172 529,197" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-telemetry)"/>
+<polyline points="529,299 529,320" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-telemetry)"/>
+<polyline points="529,401 529,424" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<polyline points="529,526 529,548" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<polyline points="529,629 529,654" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<polyline points="529,756 529,780" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<polyline points="799,249 880,249" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-telemetry)"/>
+<text x="814" y="241" font-size="14" fill="#6a4191" font-weight="700" text-anchor="start">否</text>
+<polyline points="799,476 880,476" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<text x="814" y="468" font-size="14" fill="#986306" font-weight="700" text-anchor="start">否</text>
+<polyline points="799,706 880,706" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<text x="814" y="698" font-size="14" fill="#986306" font-weight="700" text-anchor="start">失败</text>
+<text x="541" y="314" font-size="14" fill="#6a4191" font-weight="700" text-anchor="start">是</text>
+<text x="541" y="542" font-size="14" fill="#986306" font-weight="700" text-anchor="start">是</text>
+<text x="541" y="772" font-size="14" fill="#09796c" font-weight="700" text-anchor="start">通过</text>
+<polyline points="1043,213 1043,185 529,185" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="679,185 654,185" fill="none" stroke="#6a4191" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-telemetry)"/>
+<circle cx="529" cy="185" r="3" fill="#6a4191"/>
+<text x="849" y="179" font-size="14" fill="#6a4191" font-weight="400" text-anchor="start">补证后复核</text>
+<polyline points="1043,435 1043,413 529,413" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="679,413 654,413" fill="none" stroke="#986306" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-action)"/>
+<circle cx="529" cy="413" r="3" fill="#986306"/>
+<text x="849" y="407" font-size="14" fill="#986306" font-weight="400" text-anchor="start">条件或授权补齐后</text>
+<polyline points="529,846 529,864" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="529,864 374,864 374,882" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<polyline points="529,864 684,864 684,882" fill="none" stroke="#09796c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-feedback)"/>
+<circle cx="529" cy="864" r="3" fill="#09796c"/>
+</g>
+</svg>
