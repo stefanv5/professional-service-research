@@ -1,0 +1,67 @@
+ if (obj.find('.zl-pc-searching-tip').find("a").length > 0) {
+              obj.find(".zl-pc-searching-tip").show();
+            } else {
+              obj.find(".zl-pc-searching-tip").hide();
+            }
+            adjustShowSearchWork()
+            obj.find('.clear-search').hide();
+          } else {
+            obj.find('.clear-search').show();
+            if (switchSearch.indexOf(language) > -1) {
+              var param = {};
+              param.language = $("#gMarketingLang1").val();
+              param.site = $("#gMarketingLang2").val();
+              param.keyword = searchInput.val();
+              var xhr = new XMLHttpRequest();
+              xhr.withCredentials = true;
+              var directUrl = "https://e.huawei.com/external/api/services/pep/services/api/dynamic/apiserver/searchdirectnew";
+              if (isCn) {
+                directUrl = directUrl.replace('huawei.com', 'huawei.cn') + '/cn';
+              } else {
+                directUrl = directUrl + '/op'
+              }
+
+              function dealDirect(response) {
+                if (response != undefined) {
+                  obj.find('.ui-menu-show1').hide();
+                  obj.find('.ui-menu-show2.search-direct-title').hide();
+                  obj.find('.ui-menu-show2.search-direct').hide();
+                  obj.find(".ui-menu-show2.search-direct").empty();
+                  if (response.data != undefined && response.data.length > 0) {
+                    var html = "";
+                    for (var i = 0; i < response.data[0].data.length; i++) {
+                      if (response.data[0].data[i] != "") {
+                        html += "<a href=\"" + response.data[0].data[i].itemUrl + "\"  title=\"" + response.data[0].data[i].itemTitle + "\"><span>" + response.data[0].data[i].itemTitle + "</span></a>"
+                      }
+                    }
+                    obj.find(".ui-menu-show2.search-direct").empty().html(html);
+                    obj.find('.ui-menu-show2.search-direct-title').show();
+                    obj.find('.ui-menu-show2.search-direct').show();
+                    if (!html) {
+                      obj.find('.ui-menu-show2.search-direct-title').hide();
+                      obj.find('.ui-menu-show2.search-direct').hide();
+                    }
+                  }
+                  obj.find(".zl-pc-searching-tip a").not("[href]").off().on("click", function() {
+                    obj.find("#txtSearch_Navigation").val($(this).attr("title"));
+                    obj.find('.clear-search').show();
+                    obj.find(".support_input_focus").trigger("propertychange");
+                    obj.find(".Find_support").trigger("click");
+                    obj.find(".zl-pc-searching-tip").hide();
+                  });
+                  obj.find('.clear-search').show();
+                  $(".header-new .zl-pc-searching-tip").show();
+                  adjustShowSearchWork()
+                }
+              }
+
+              function getDirect() {
+                return $.ajax({
+                  url: directUrl,
+                  type: "POST",
+                  data: JSON.stringify({
+                    "language": "zh",
+                    "site": "cn",
+                    "keyword": param.keyword
+                  }),
+                  dat

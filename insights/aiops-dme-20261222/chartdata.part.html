@@ -1,0 +1,55 @@
+<script>
+window.CHART_DATA = {
+  aiops: {
+    unit:'亿元', max:50, ticks:[0,10,20,30,40,50],
+    data:[
+      {label:'2024', value:34.1, kind:'actual', note:'IDC 实际'},
+      {label:'2025E', value:36.9, kind:'estimate', note:'基准情景插值'},
+      {label:'2026E', value:40.0, kind:'estimate', note:'基准情景 2026=40 亿元'},
+      {label:'2027E', value:41.8, kind:'estimate', note:'基准情景插值'},
+      {label:'2028E', value:43.7, kind:'estimate', note:'IDC 预测'}
+    ]
+  },
+  growth: {
+    unit:'%', min:-5, max:15, ticks:[-5,0,5,10,15],
+    data:[
+      {label:'ITIM', value:-0.3, note:'2024 同比'},
+      {label:'NPM', value:7.6, note:'2024 同比'},
+      {label:'APMO', value:4.4, note:'2024 同比'},
+      {label:'IOMP·3年CAGR', value:10, note:'三年 CAGR，约值'}
+    ]
+  },
+  noc: {
+    unit:'%', max:35, ticks:[0,10,20,30],
+    data:[
+      {label:'根因分析', value:29.8, note:'多选两项，n=104'},
+      {label:'预测与趋势', value:28.8, note:'多选两项，n=104'},
+      {label:'事件响应自动化', value:25.0, note:'多选两项，n=104'}
+    ]
+  },
+  tam: {
+    unit:'亿元/年', max:50, ticks:[0,10,20,30,40,50], h:182, rowH:46,
+    data:[
+      {label:'广义 TAM', sub:'基准 25–30', low:15, high:43, base:27.5, text:'15–43'},
+      {label:'窄口径 TAM', sub:'基准 8.0', low:4.6, high:14.0, base:8.0, text:'4.6–14.0'},
+      {label:'SAM', sub:'基准 4.8', low:2.3, high:9.8, base:4.8, text:'2.3–9.8'}
+    ]
+  },
+  som: {
+    unit:'亿元/年', max:2.5, ticks:[0,0.5,1,1.5,2,2.5], h:98, rowH:54, tickFmt:v=>v.toFixed(1),
+    data:[
+      {label:'第 3 年 SOM', sub:'基准 0.72', low:0.23, high:1.96, base:0.72, text:'0.23–1.96'}
+    ]
+  },
+  storage: {
+    unit:'%', max:50, ticks:[0,10,20,30,40,50],
+    data:[
+      {label:'2025 全球', value:3.9, note:'全球外部存储年度'},
+      {label:'2025 中国', value:7.4, note:'中国区年度；4Q25 单季 +8.0%'},
+      {label:'2026 Q1', value:22.7, note:'全球外部存储季度'},
+      {label:'2026 Q2', value:33.6, note:'全球外部存储季度'},
+      {label:'2026 Q3', value:39.8, note:'全球外部存储季度'}
+    ]
+  }
+};
+</script>

@@ -1,0 +1,44 @@
+  <h3 id="cust-fin">5.1　金融：AIOps 已在生产“出建议”，但“替人按按钮”还没过授权关</h3>
+  <div class="meta" style="margin:6px 0 14px">
+    <span>跨层定界</span><span>告警压缩</span><span>变更爆炸半径</span><span>恢复举证</span><span>业务对象映射</span><span>阈值盲区</span><span>异构孤岛</span><span>人机审批</span>
+  </div>
+  <p class="deck">这一节只采用有出处、有客户具名、有口径的公开案例。结论先行：<strong>头部银行与部分券商的 AIOps 已经在生产使用，但公开可复算的效果集中在“发现、压缩、提效、初判”，没有一家公开根因正确率、误报/错派代价或自动处置率。</strong></p>
+
+  <h4>真实案例：AIOps 在生产用没用、效果是什么</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:92px">机构</th><th style="width:150px">AIOps 用在哪</th><th style="width:96px">生产状态</th><th>公开效果（原数字 + 口径）</th><th style="width:150px">来源 / 可信度</th></tr></thead>
+    <tbody>
+      <tr><td><strong>工商银行</strong></td><td>分布式体系智能运维：N-sigma/孤立森林/EWMA/CNN 异常检测、投产变更风险感知、故障诊断树 + 根因定位、私有化大模型（知识问答/日志报文/脚本/工单）</td><td><strong>生产</strong>：分布式体系已基本覆盖行内大部分应用</td><td>信通院 2023-04 评估口径：日均监控交易流量 <strong>超 150 亿笔</strong>、每月拦截超 10 万笔异常流量、累计协助快速定位与应急处理 <strong>超 30 万次</strong>、专利 70 余个；2024-10 口径：每月平均协助发现运行风险 <strong>超 10 次</strong>、累计定位与应急处理 <strong>超上百次</strong>、规避投产风险近百次、日志故障分析累计 <strong>&gt;1000 次</strong>；目标为 1 分钟监控报警 / 5 分钟故障定位 / 10 分钟恢复。</td><td>信通院 AIOps 评估（同业首家 3 级），2023-04-27；移动支付网 2024-10-17<br><span class="ev fact">高 / 中</span></td></tr>
+      <tr><td><strong>建设银行</strong></td><td>企业级智能运维平台：运维知识图谱、告警同频共振与聚合、投产变更风险预警、动态基线、根因辅助、自动化部署</td><td><strong>生产</strong>：2019 年起建设，年实施上万次变更</td><td>主要级别告警<strong>聚合率接近 100%</strong>；投产部署从<strong>周级缩短至日级，效率提高约 70%</strong>；知识图谱百万级实体/千万级关系、毫秒级查询；毫秒级采集、1 秒级监控；故障分钟级发现/处置。<strong>未披露 MTTR、聚合率计算口径与误杀代价。</strong></td><td>dbaplus 2023-08-22（建行员工署名演讲整理）<br><span class="ev fact">中高</span></td></tr>
+      <tr><td><strong>农业银行</strong></td><td>核心交易异常 → 业务影响反查：滑动平均+ESD+LightGBM 动态基线、交易码↔业务/系统映射、触发式多维下钻</td><td><strong>生产</strong>：业务风险分析已在分布式核心系统全面推广；AI 根因定位覆盖全部应用系统</td><td>核心业务系统<strong>故障发现率提升 50%</strong>（未披露基数与误报代价）；生产异常<strong>定位时间压缩至 5 分钟以内</strong>；专家定位流程覆盖 <strong>70 余个系统、200 余条专家经验</strong>；2020 年起建设 AIOps。</td><td>《金融电子化》2024-02 上半月刊（人民银行主管期刊）<br><span class="ev fact">高</span></td></tr>
+      <tr><td><strong>交通银行</strong><br>（存储智能运维）</td><td>DataMaster 多 Agent（“1+1+N”）：知识图谱+RAG、流程编排、计算/存储/基础设施 Agent 协同、NL2API；“快思考（规则，秒级）+ 深思考（LLM+故障图谱）”</td><td><strong>生产</strong>（数据中心项目实践，纳管范围未披露）</td><td><strong>单轮问答准确率 &gt;90%，多轮对话融合度 85%+</strong>；<strong>分钟级锁定异常线索</strong>。口径是“问答准确率/线索锁定”，<strong>不是根因正确率、不是自动修复率</strong>。</td><td>华为官方案例，2025-10-26 获“AI 领航杯”全国一等奖；新浪财经 2026-01-13<br><span class="ev infer">中（厂商+客户联创）</span></td></tr>
+      <tr><td><strong>交通银行</strong><br>（运维大模型）</td><td>MCP+Dify 嵌入 Zabbix：“AI 故障诊断”按钮生成根因、分步排查指南与修复命令</td><td><strong>生产</strong>：总行监控在跑</td><td>总行监控项 <strong>600 万级</strong>、触发器数百万个；点击后<strong>数秒内</strong>返回根因分析、排查步骤与修复命令；<strong>无准确率/召回率口径，无自动化执行。</strong></td><td>腾讯云开发者社区，2025-12-21（交行数据中心系统部署名）<br><span class="ev infer">中</span></td></tr>
+      <tr><td><strong>东方证券</strong></td><td>iMaster DME 统一纳管 + 自定义策略性能预警 + 容量检查 + 端到端映射 + 多维关联分析</td><td><strong>生产</strong>：核心交易系统跨 3 个数据中心、几十台存储设备已接入</td><td>单次日常监控耗时 <strong>1 小时 → 5 分钟</strong>；多维关联分析 <strong>数小时 → 数分钟</strong>；无 MTTR、无根因准确率披露。</td><td>华为官方案例，2023-12-25<br><span class="ev infer">中</span></td></tr>
+      <tr><td><strong>国投证券</strong></td><td>一体化运维平台 + 全链路可观测 + 智能感知 + 混沌演练；AI 场景含知识库/智能派单，<strong>自述为“探索初期”</strong></td><td><strong>平台生产；AI 试点/探索</strong></td><td>系统安全运行率 99.99% 以上；运维数据流转率 +40%、响应速度 +30%、<strong>告警恢复时间 −80%</strong>；1500+ 次混沌演练发现 140+ 项风险；主动预警安全隐患超百次。数字为交付方口径，无第三方复核。</td><td>凤凰网（商讯），2025-12-15<br><span class="ev infer">中低</span></td></tr>
+      <tr><td><strong>TD Bank</strong><br>（加/美）</td><td>统一可观测 + AI 根因、监控工具收敛、AI 驱动事件响应（明确“向 zero touch 过渡”）</td><td><strong>生产</strong>：混合多云关键功能与服务</td><td>主动发现事件 +25%；响应快 20%；<strong>交易失败率 0.16% → 0.06%</strong>；客户“irritants”减少 &gt;60%；监控基础设施与许可成本最高降 45%（约 10 套工具收敛到 1 套）。</td><td>Dynatrace 客户案例（客户高管具名），2026-06-24<br><span class="ev infer">中（厂商发布）</span></td></tr>
+      <tr><td><strong>Monument Bank</strong><br>（英国）</td><td>AI agents 持续监测、异常关联、生成 likely cause 与修复建议，<strong>工程师审批后执行</strong></td><td><strong>生产</strong>（60 天内部署）</td><td>初始事故分析 <strong>30 分钟+ → 约 30 秒</strong>（仅初判，<strong>不含审批/执行/核验</strong>）；告警查询 15 → 80+；复杂查询 1–2 天 → 约 30 秒。</td><td>Dynatrace 客户案例（客户负责人具名），2026-11-16<br><span class="ev infer">中（厂商发布）</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">生产状态判定仅依据原文“上线/投产/全面推广/接入后”等表述；未披露范围或准确率口径的，已明确标注。境外案例均为厂商官网客户页 + 客户具名引语，无第三方审计。</p>
+
+  <div class="callout">
+    <h4>这些案例说明什么</h4>
+    <p><strong>① 生产在用：大行已经到“全行/核心级”，中小机构多在“单平台/单中心”。</strong>工行、建行、农行均为全行/核心级，并有“1-5-10”或分钟级目标；交行、东方证券、上海银行、苏州农商行属于平台级生产，覆盖边界未披露。<strong>② 效果集中在“压缩、发现、提效、初判”：</strong>建行告警聚合率接近 100%、投产部署周→日 +70%；农行故障发现率 +50%、定位 &lt;5 分钟；东方证券监控 1h→5min；TD Bank 交易失败率 0.16%→0.06%；Monument 初判 30 分钟→30 秒。<strong>③ 公开证据的最大缺口是“责任与代价”：</strong>没有一家公开根因正确率、误报/错派存储比例、盲测样本量或自动处置率；Monument 明确“agents propose, engineers approve”，TD 仍在“向 zero touch 过渡”，工行/建行强调可审批、可留痕。<strong>结论：AIOps 在生产“出建议”已被证明，“替人按按钮”尚未在任何公开案例中被证明。</strong></p>
+  </div>
+
+  <div class="grid2">
+    <div class="card"><h4>对存储 AIOps 的直接启示</h4>
+      <p><strong>客户已经买了：</strong>数据中心级智能运维平台（工行、建行、交行、国投证券、苏州农商行、上海银行）；存储统一管理/AIOps 平台（东方证券 DME 3 个数据中心几十台设备、交行 DME/DataMaster、İşbank DME IQ 7×24+自动工单+双周巡检）；数据库/存储智能运维的“产品+人天”打包（中信银行数据库智能运维平台约 305 万元招标；中信存储维保含月巡检/季度性能分析/微码变更；中国外汇交易中心 81.49 万元含 12 套华为存储维保+5 人天专家）。</p>
+      <p><strong>还缺：</strong>业务/交易 ↔ 存储卷/主机路径的“带生效日期”映射（农行承认映射靠业务+应用团队维护；交行/东方证券公开材料没有把结果落到卷/池/阵列）；根因正确率与误报代价的公开口径；自动化执行的授权边界；恢复与新架构验证（ECB 2024：109 家参测银行仅 28 家实际恢复举证）。</p>
+    </div>
+    <div class="card"><h4>最可能追加付费的 5 个场景</h4>
+      <ol style="padding-left:18px;margin:6px 0;font-size:13px;color:var(--text-2)">
+        <li><strong>告警压缩后的“定界”</strong>：建行聚合率已接近 100%，仍把“分钟级定位”列为目标；交行、东方证券选择厂商专家/联创打通跨层——下一笔钱花在“到底是谁的锅”。</li>
+        <li><strong>核心迁移/信创替代与月末跑批窗口</strong>：农行 AIOps 绑定核心分布式下移；国投证券以行情峰值期无重大生产事件为卖点。</li>
+        <li><strong>灾备演练与监管整改</strong>：ECB 28/109 恢复举证比例是“必须有证据”的合规压力。</li>
+        <li><strong>大模型之上的知识库+评测+管控</strong>：交行建企业级知识库，广发证券 2026 年运维智能体招标明确要“管控框架、技能、MCP 工具接入”。</li>
+        <li><strong>原厂维保打包“轻咨询”</strong>：当前客单价仍是“维保+少量人天”，尚未形成独立存储 AIOps 订阅——这是可以升级的定价位置。</li>
+      </ol>
+    </div>
+  </div>
+  <p class="foot">来源：信通院 AIOps 评估（工行，2023-04-27）；移动支付网（2024-10-17）；dbaplus（建行，2023-08-22）；《金融电子化》2024-02（农行）；华为官方案例（交行 DataMaster，2025-10-26；东方证券 DME，2023-12-25）；腾讯云开发者社区（交行，2025-12-21）；凤凰网（国投证券，2025-12-15）；Dynatrace 客户案例（TD Bank 2026-06-24、Monument Bank 2026-11-16、Macquarie Bank 2026-12-04）；ECB 2024 压力测试（2024-07-26）。完整 URL 见第 9 章。</p>

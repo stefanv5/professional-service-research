@@ -1,0 +1,113 @@
+<section id="market">
+  <div class="sec-head"><span class="sec-num">04</span><h2>看市场：IDC、埃森哲说明了什么，存储 AIOps 服务到底有多大</h2></div>
+  <p class="deck">先把两个机构放回正确的位置：IDC 提供的是<strong>软件市场统计、需求调查与厂商评估</strong>；埃森哲提供的是<strong>企业运营研究、组织分工与服务方案</strong>。两者都不能直接给出“存储 AIOps 专业服务”的市场规模，但合起来能回答三个关键问题：需求是否真实、钱花在什么上、服务如何进入流程。</p>
+
+  <h3 id="market-idc">4.1　IDC 的 2024–2026 证据：需求、软件盘子与采购检查项</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:180px">IDC 材料</th><th style="width:170px">时间 / 样本 / 口径</th><th style="width:210px">关键数字与结论</th><th>能说明什么</th><th>不能说明什么</th></tr></thead>
+    <tbody>
+      <tr><td><strong>《2024 年中国 IT 智能运维软件产品市场报告》摘要</strong></td><td>发布 2025-06-09；中国 AIOps 软件产品市场</td><td>2024 年市场约 <strong>34.1 亿元</strong>；其中新增的“一体化运维平台”约 <strong>7.9 亿元</strong>，其余三类约 26.2 亿元；同比 <strong>+2.8%</strong>（对应剔除新增类别后的口径）。IDC 预测 <strong>2028 年 43.7 亿元</strong>，2024–2028 年 CAGR <strong>6.4%</strong>；2024 年结构：ITIM −0.3%、NPM +7.6%、APMO +4.4%、IOMP 三年 CAGR 近 10%；金融行业 2024 年 IT 智能运维投入 +5%。报告强调金融更关注体验与风险，大型制造面临设备互联与 IT/OT 融合难题。</td><td>中国 AIOps 软件是一个几十亿元级、增速温和但结构在变化的市场；金融与制造的行业化需求被明确点名。</td><td>软件销售额不是专业服务收入；不能按软件规模等比例推导存储专业服务。</td></tr>
+      <tr><td><strong>《Worldwide AIOps 2026 Vendor Assessment》节选</strong></td><td>IDC，2026-03，US54116226（New Relic 托管节选）</td><td>建议买方先分析告警或变更压力，再追溯客户获得服务的方式；强调检查<strong>业务影响、职责分离、变更后验证、自动化级联限制</strong>。</td><td>2026 年的采购检查项已经从“有没有 AI 功能”转向“能否证明业务影响、权限边界与变更后结果”。这正是专业服务验收应围绕的问题。</td><td>针对所评产品的提醒，不能推广为所有平台的缺陷，也不是市场收入数据。</td></tr>
+      <tr><td><strong>《From Legacy NOC to Modern Operations Center》</strong></td><td>IDC，2024-08，PagerDuty 赞助；2023-10 调查，104 份回答，多选、未加权</td><td>实施 AIOps 最重要的两项能力：<strong>根因分析 29.8%</strong>、<strong>预测与趋势分析 28.8%</strong>、事件响应流程自动化 25%。</td><td>客户最先想解决的是“查原因”和“看趋势”，不是先买“自动执行”。这与本报告先建评测/影子、后做根因与变更的智能服务顺序一致。</td><td>只反映购买意愿与优先级，不能说明当前部署率或失败率。</td></tr>
+      <tr><td><strong>中国 IT 服务市场（服务大盘）</strong></td><td>IDC《中国 IT 服务市场（2024 下半年及全年）跟踪报告》，2025-04-25（媒体转引）</td><td>2024 年中国 IT 服务市场 <strong>525.6 亿美元</strong>（约 3,778.9 亿元），同比 +3.8%；2024H2 273.6 亿美元（+6.3%）。其中 2024H2 管理类服务 124.7 亿美元（+7.0%）、项目类 103.6 亿美元（+4.9%）、支持类 45.3 亿美元（+7.7%）。</td><td>服务大盘比 AIOps 软件大一个量级以上；运维/托管属于管理类服务，是存储 AIOps 专业服务的“上限池”。</td><td>管理类服务包含大量非存储、非 AIOps 内容，不能整体当作存储 AIOps 市场。</td></tr>
+      <tr><td><strong>中国智算专业服务（服务强度旁证）</strong></td><td>IDC，2025-05-21</td><td>2024H2 中国智算专业服务 <strong>90.1 亿元</strong>；其中集成服务 63.3 亿元（+76.2%）、实施服务 26.8 亿元；运营运维服务暂未纳入跟踪。</td><td>专业服务的体量与增速远高于 AIOps 软件；智算/算力基础设施建设会外溢到存储运维、迁移与容灾服务。</td><td>智算专业服务不是存储 AIOps；只能说明“专业服务可以做到十亿元级”。</td></tr>
+      <tr><td><strong>中国及全球企业级外部存储市场（装机基数）</strong></td><td>IDC 中国企业级外部存储市场跟踪，2025-04（媒体转引）；IDC 全球 ESS Tracker，2026-03-12 及 2026Q1–Q3</td><td>2024 年中国外部存储 <strong>69.2 亿美元</strong>（占全球 22.0%；全闪 49.6%、SDS +16.6% 占 29.5%、HCI +8.9% 占 21.0%；未来五年 CAGR 3.7%）。2025 年全球外部存储 <strong>330 亿美元</strong>（+3.9%）；中国区 74.4 亿美元（+7.4%，4Q25 单季 +8.0%），华为份额 12.6% 居全球第二。2026 年全球 Q1–Q3 同比 +22.7% / +33.6% / +39.8%（中国区 Q1–Q3 分别 +20.7% / +20.7% / +22.9%），由 AI 基础设施需求与延迟换代支出驱动。</td><td>中国外部存储约 500 亿元级/年，华为为全球第二；2026 年上行周期带来扩容、迁移与运维改造预算。</td><td>硬件销售额不是运维服务收入；2026 的高增速含内存涨价与 AI 采购，服务需求滞后 6–18 个月，不能线性外推。</td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">IDC 材料来自本地调研归档与公开摘要；2026 年厂商评估为 New Relic 托管节选，非完整报告。所有数字均保留其原始口径，未做二次加总。IDC 未公开“全球 AIOps 市场规模”的统一口径，本报告不以未经核实的全球规模数字作论据。</p>
+
+  <h3 id="market-acc">4.2　埃森哲的 2024–2026 证据：服务机会在“组织 + 流程 + 可逆自动化”</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:220px">埃森哲材料</th><th style="width:150px">时间 / 样本</th><th>核心观点</th><th style="width:220px">对本报告服务设计的含义</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Reinventing Enterprise Operations</strong></td><td>2024；12 国、15 行业、2,000 名高管</td><td>强调按业务域治理数据、业务与技术共同负责，而不是把 AIOps 当作 IT 部门的工具项目。</td><td>服务必须同时拉业务负责人（定义可接受中断）与技术团队（设定操作权限与证据）；验收要有业务签字。</td></tr>
+      <tr><td><strong>Rethinking IT Operating Models for the Modern Enterprise</strong></td><td>2025；第 7 页</td><td>CIO 团队制定治理与安全标准，业务部门承接部分技术职责；例外由值班人员接管。</td><td>自动化权限不能只由工具决定：业务批准降级条件，平台团队落实最小权限，值班人员负责例外。</td></tr>
+      <tr><td><strong>AI-Ready Cloud Foundation</strong></td><td>2026；第 24、32 页；调查来自 216 名直接服务客户的埃森哲内部云转型人员</td><td>将实时健康信号、早期异常识别与自动修复结合，同时保留人的主导权；先只读观察，再逐步开放可逆动作，独立验证业务结果后扩权。公开转引数据：216 个样本中仅 <strong>8%</strong> 达到 AI 就绪，<strong>59%</strong> 的核心负载仍在本地或延寿运行，仅 20% 迁移了超过 80% 的应用；<strong>86%</strong> 的高管 2026 年继续加 AI 投资；创新者中 71% 有先进可观测能力、47% 有运营自动化（N=216：216 名埃森哲内部客户侧云转型人员对 216 个客户云环境的成熟度评估，另深度访谈 10 名企业受访者；属服务商视角，不是客户随机抽样）。</td><td>与本报告“先评测/影子（AI-4/AI-3）→再根因/变更（AI-1/AI-2）”的顺序一致；样本不代表五行业自治率，不能据此承诺自治水平。</td></tr>
+      <tr><td><strong>Accenture &amp; Dynatrace 方案</strong></td><td>2025；罗马云创新中心</td><td>持续发现容器与应用依赖，用 AI 辅助根因；ServiceNow 使用 Dynatrace 数据把基础设施关联到业务服务，形成服务地图与影响树。</td><td>对应智能运维的数据前提（对象链）→ AI-1（根因证据）→ AI-4（Agent/流程治理）。专业服务要补企业自己的业务目录、服务责任人与映射更新规则。</td></tr>
+      <tr><td><strong>Accenture &amp; Splunk 方案</strong></td><td>2025；同一中心另一方案</td><td>集中分析混合云日志、指标与调用追踪，以机器学习预测故障，并结合服务管理与自动化工具分派修复。</td><td>客户必须定义：什么只提示、什么建工单、什么立即联系工程师；这就是服务包里的规则与权限矩阵。</td></tr>
+      <tr><td><strong>ServiceNow Knowledge 2026</strong></td><td>2026-05-05 至 07；服务展示</td><td>全栈可观测性、AI 事件运营与智能服务台组合，覆盖一线分类、工单记录与员工通知。</td><td>交付要明确一线可解决范围、转专家条件与用户回访；验收看工单重开率，防止“为缩短时长而过早关单”。</td></tr>
+      <tr><td><strong>收购 Avanseus 网络 AI 技术</strong></td><td>2026-02-24 公告</td><td>涉及网络规划、异常检测、预测与优化模型。</td><td>服务商在补强行业化能力；可复用的是数据接入、工单编排与审计框架，换行业仍要重做拓扑校验、策略参数与业务影响测试。</td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">埃森哲材料来自公开报告与新闻稿；方案类材料展示技术组合，未提供有对照组的业务损失改善数据，不代表同一客户采用了全部组件。</p>
+
+  <h3 id="market-other">4.3　旁证：2025–2026 年需求侧调研的共同信号</h3>
+  <div class="grid2">
+    <div class="card">
+      <h4>“工具很多、上下文很少、告警太多”</h4>
+      <ul style="padding-left:18px;margin:6px 0;font-size:13px;color:var(--text-2)">
+        <li><strong>New Relic 与 ETR 2025 调查</strong>：23 个国家、11 个行业、1,700 名受访者；使用的监控工具数量中位数为 <strong>4 种</strong>。<span class="ev fact">事实</span></li>
+        <li><strong>Grafana Labs 2026 调查</strong>：76 个国家、1,363 份反馈；<strong>26%</strong> 提到“必须手工补充太多背景资料”是使用 AI 时最常遇到的障碍；<strong>30%</strong> 把告警过多、难以集中注意力列为加快响应的最大障碍。<span class="ev fact">事实</span></li>
+        <li><strong>Dynatrace 2025 调查</strong>：六国 842 名技术高管；<strong>69%</strong> 的 AI 决策仍有人复核。<span class="ev fact">事实</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>“愿意用 AI 查问题，不轻易让它改系统”</h4>
+      <ul style="padding-left:18px;margin:6px 0;font-size:13px;color:var(--text-2)">
+        <li><strong>Uptime Institute 2026 调查</strong>：800 多名数据中心业主与运营人员；更信任传感器分析与提前维护，对系统自主控制更谨慎。<span class="ev fact">事实</span></li>
+        <li><strong>451 Research 2025（Hitachi 委托）</strong>：187 名受访者最多选三项困难；<strong>35%</strong> 提到数据/容量增长，<strong>27%</strong> 提到迁移。<span class="ev fact">事实</span></li>
+        <li><strong>DataCore 2024 调查</strong>：543 名受访者中 <strong>37%</strong> 希望更容易管理不同类型的存储。<span class="ev fact">事实</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="verdict"><b>需求侧的结论很一致：</b>客户不缺监控工具，缺的是<strong>把多工具数据放到同一个对象与时间轴上、变成可执行证据</strong>；客户愿意让 AI 参与“查与建议”，但对“改”要求人审、可回退、可验证。这为“专业服务先行、自动化后置”提供了直接依据。</div>
+
+  <!--MARKET_CHARTS-->
+  <h3 id="market-size">4.5　存储 AIOps 专业服务到底有多大：TAM / SAM / SOM 测算</h3>
+  <div class="callout">
+    <h4>测算口径（先说清楚，再看数字）</h4>
+    <p><strong>定义：</strong>“存储 AIOps 专业服务”指围绕企业级存储（块/文件/对象/备份/分布式）的观测补齐、告警降噪、跨层定界、变更护栏、同源清零、ITSM 闭环、预测对账、复制与容量规划等<strong>服务</strong>收入，不含存储硬件、软件许可与原厂维保内已包含的巡检/升级/备件。</p>
+    <p><strong>三层口径：</strong>TAM = 中国市场全部可被称为存储 AIOps 专业服务的年度支出；SAM = 可由“华为 DME 底座 + 标准服务包”在六大领域服务的那部分；SOM = 未来 3 年华为及伙伴可实际获得的年度收入。所有数字均为<strong>本报告测算</strong>，不是 IDC/埃森哲预测。</p>
+  </div>
+
+  <h4>第一步：宽口径 TAM（自上而下，从 IDC 中国 IT 服务大盘）</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:260px">步骤</th><th style="width:190px">数值</th><th>依据 / 口径</th></tr></thead>
+    <tbody>
+      <tr><td>① 2024 年中国 IT 服务市场</td><td>525.6 亿美元（约 3,778.9 亿元），+3.8%</td><td>IDC《中国 IT 服务市场（2024 下半年及全年）跟踪报告》 <span class="ev fact">事实</span></td></tr>
+      <tr><td>② 其中管理类服务（2024H2）</td><td>124.7 亿美元（+7.0%）；按 H2 年化约 1,700–1,800 亿元</td><td>IDC 同上；管理类含运维/托管，但不等同于 AIOps <span class="ev fact">事实</span></td></tr>
+      <tr><td>③ 运维 / 托管在管理类服务中的占比</td><td>30%（假设）→ 约 510–540 亿元</td><td>含数据中心外包、应用运维、网络/安全托管等；<span class="ev assume">假设</span></td></tr>
+      <tr><td>④ 存储相关 AIOps 专业服务占运维/托管的比例</td><td>3%–8%（假设）→ <strong>15–43 亿元/年</strong>（基准 25–30 亿元）</td><td>只计存储可观测、诊断、变更治理、闭环、容量等专业服务，不含硬件维保与常规驻场 <span class="ev assume">假设</span></td></tr>
+      <tr style="background:var(--amber-bg)"><td><strong>宽口径 TAM（广义）</strong></td><td><strong>15–43 亿元/年（基准 25–30 亿元）</strong></td><td>“存储运维/托管/专业服务”整池，其中包含大量非标准化、非 AIOps 的工作 <span class="ev calc">测算</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">IDC 未发布“存储 AIOps 专业服务”这一细分口径；以上③④为报告假设，用于给出数量级上限。宽口径不能直接当作“可卖的标准服务包市场”。</p>
+
+  <h4>第二步：窄口径 TAM / SAM / SOM（从 AIOps 软件锚 + 目标账户校验）</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:220px">测算参数</th><th>保守</th><th>基准</th><th>乐观</th><th style="width:260px">依据 / 说明</th></tr></thead>
+    <tbody>
+      <tr><td>2026 中国 AIOps 软件市场（亿元）</td><td>38</td><td>40</td><td>43</td><td>以 IDC 2024 年 34.1 亿元为基数，假设 2025–2026 年恢复至中个位数到低双位数增长 <span class="ev assume">假设</span></td></tr>
+      <tr><td>专业服务 / 软件 倍数</td><td>0.8×</td><td>1.0×</td><td>1.3×</td><td>企业级 AIOps 的实施、集成、规则与运营服务强度；参照企业软件服务附着率 <span class="ev assume">假设</span></td></tr>
+      <tr><td>存储相关服务占比</td><td>15%</td><td>20%</td><td>25%</td><td>存储在基础设施运维中的复杂度与支出占比；需以客户调研校准 <span class="ev assume">假设</span></td></tr>
+      <tr style="background:var(--teal-bg)"><td><strong>TAM：存储 AIOps 专业服务（亿元/年）</strong></td><td><strong>4.6</strong></td><td><strong>8.0</strong></td><td><strong>14.0</strong></td><td>软件 × 服务倍数 × 存储占比 <span class="ev calc">测算</span></td></tr>
+      <tr><td>DME 可服务占比（SAM / TAM）</td><td>50%</td><td>60%</td><td>70%</td><td>六大领域 + 华为存量底座 + 异构只读 + 标准化服务包 <span class="ev assume">假设</span></td></tr>
+      <tr style="background:var(--teal-bg)"><td><strong>SAM：可由 DME 专业服务覆盖（亿元/年）</strong></td><td><strong>2.3</strong></td><td><strong>4.8</strong></td><td><strong>9.8</strong></td><td>TAM × DME 可服务占比 <span class="ev calc">测算</span></td></tr>
+      <tr><td>第 3 年 SAM 获取率</td><td>10%</td><td>15%</td><td>20%</td><td>受交付产能、伙伴覆盖与客户验证周期约束 <span class="ev assume">假设</span></td></tr>
+      <tr style="background:var(--teal-bg)"><td><strong>SOM：第 3 年年度收入（亿元/年）</strong></td><td><strong>0.23</strong></td><td><strong>0.72</strong></td><td><strong>1.96</strong></td><td>SAM × 获取率 <span class="ev calc">测算</span></td></tr>
+      <tr><td>三年累计 SOM（亿元）</td><td>0.4</td><td>1.4</td><td>3.9</td><td>按第 1 年低、第 2 年爬坡、第 3 年达产估算 <span class="ev calc">测算</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">结论：宽口径 TAM 为 <strong>15–43 亿元/年</strong>（基准 25–30 亿元），但其中能由“标准化、可复制的存储 AIOps 专业服务包”承接的<strong>窄口径 TAM 为 4.6–14.0 亿元/年</strong>（基准 8.0 亿元）；对应的 <strong>SAM 为 2.3–9.8 亿元/年</strong>（基准 4.8 亿元），<strong>第 3 年 SOM 为 0.23–1.96 亿元/年</strong>（基准 0.72 亿元，三年累计 0.4–3.9 亿元）。这是一个“数亿至十亿元级”的服务市场：比 34.1 亿元的 AIOps 软件盘子小，但客单价高、与存量维保/硬件销售强绑定、复购与续约属性强；对华为存储专业服务而言，是一个可以“从服务切入、反哺 DME 与硬件”的高价值市场。</p>
+
+  <h4>自下而上的校验（目标账户 × 客单价 × 渗透率）</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th>领域</th><th>目标账户数（假设）</th><th>成熟客户年客单价（假设）</th><th>SAM 渗透率（假设）</th><th>年度 SAM 贡献（亿元）</th></tr></thead>
+    <tbody>
+      <tr><td>金融</td><td>400 家（大行/股份行/头部城商行/保险/证券）</td><td>100 万元</td><td>35%</td><td>1.40</td></tr>
+      <tr><td>运营商</td><td>100 个（集团/省公司/云公司/专业公司）</td><td>200 万元</td><td>40%</td><td>0.80</td></tr>
+      <tr><td>医疗</td><td>1,000 家（三甲/大型医联体/区域影像平台）</td><td>40 万元</td><td>15%</td><td>0.60</td></tr>
+      <tr><td>制造</td><td>2,000 家（头部制造/多工厂集团）</td><td>60 万元</td><td>10%</td><td>1.20</td></tr>
+      <tr><td>互联网 / AI 算力</td><td>200 家（头部互联网/云/智算中心）</td><td>80 万元</td><td>15%</td><td>0.24</td></tr>
+      <tr><td>车联网 / 智驾</td><td>50 家（车企/出行/智驾公司）</td><td>80 万元</td><td>20%</td><td>0.08</td></tr>
+      <tr style="background:var(--teal-bg)"><td><strong>合计</strong></td><td>—</td><td>—</td><td>—</td><td><strong>4.32</strong></td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">自下而上合计约 4.3 亿元/年，与基准 SAM 4.8 亿元/年处于同一量级，互为校验。目标账户数、客单价与渗透率均为<span class="ev assume">假设</span>，需在首批试点后按行业实收数据更新（尤其医疗与制造的付费能力差异较大）。</p>
+
+  <div class="grid3">
+    <div class="card"><h4>不要误读的三件事</h4><p><strong>① 34.1 亿不是服务市场</strong>：它是软件产品销售额；服务要按连接系统数、对象链、场景数与服务期限单独估算。<br><strong>② AIOps ≠ 存储 AIOps</strong>：通用 IT 运维与存储运维的对象、证据与责任团队不同，客单价与交付方式也不同。<br><strong>③ 预测不是入口</strong>：需求调查显示客户先要根因与趋势，但真正签单要先证明“我能查清谁受影响、怎么改、凭什么关单”。</p></div>
+    <div class="card"><h4>市场判断</h4><p>市场不大但很“深”：十亿元级 TAM，客户集中、场景重、复制难。谁能把服务做成<strong>标准件</strong>（80/20、按场景/站点复制、第二站 5 天），谁就能把“非标人天”变成“可规模化服务收入”。</p></div>
+    <div class="card"><h4>对华为的含义</h4><p>存储 AIOps 专业服务是 DME 与硬件销售的“粘合剂”：从只读体检进入，向护栏、闭环、复制扩展，最终形成年度订阅；同时为 DME 产品路线提供真实需求反馈（跨层采集、ITSM 适配、白盒证据）。</p></div>
+  </div>
+</section>

@@ -1,0 +1,151 @@
+<section id="customers">
+  <div class="sec-head"><span class="sec-num">05</span><h2>看客户：金融、运营商、医疗的实际痛点到底是什么</h2></div>
+  <p class="deck">这一章用真实案例与公开数据回答两件事：<strong>AIOps 在生产上到底用没用、效果是什么；</strong>再把三个行业反复出现的痛点凝练成关键词，每个关键词配可追溯的证据（机构、生产状态、原数字口径、来源与可信度）。只有“生产事实 + 痛点关键词 + 证据缺口”都清楚，专业服务才卖得动、交得掉。</p>
+
+  <div class="verdict"><b>一句话结论：</b>三类客户都不缺监控平台、采集、CMDB、工单或巡检。他们缺的是<strong>把 AI 的判断建立在可复算的盲测、证据与治理上</strong>：根因/责任层能不能可信、变更/恢复能不能被验证、模型/Agent 能不能审计与复制。对象链、采集、告警配置、工单、巡检、维保只是<strong>前提、不收费</strong>，不是智能运维专业服务。</div>
+
+        <h3 id="cust-fin">5.1　金融：AIOps 已在生产“出建议”，但“替人按按钮”还没过授权关</h3>
+  <div class="meta" style="margin:6px 0 14px">
+    <span>跨层定界</span><span>告警噪声</span><span>变更风险</span><span>恢复举证</span><span>模型可信治理</span><span>阈值盲区</span><span>异构泛化</span><span>人机审批</span>
+  </div>
+  <p class="deck">这一节只采用有出处、有客户具名、有口径的公开案例。结论先行：<strong>头部银行与部分券商的 AIOps 已经在生产使用，但公开可复算的效果集中在“发现、压缩、提效、初判”，没有一家公开根因正确率、误报/错派代价或自动处置率。</strong></p>
+
+  <h4>真实案例：AIOps 在生产用没用、效果是什么</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:92px">机构</th><th style="width:150px">AIOps 用在哪</th><th style="width:96px">生产状态</th><th>公开效果（原数字 + 口径）</th><th style="width:150px">来源 / 可信度</th></tr></thead>
+    <tbody>
+      <tr><td><strong>工商银行</strong></td><td>分布式体系智能运维：N-sigma/孤立森林/EWMA/CNN 异常检测、投产变更风险感知、故障诊断树 + 根因定位、私有化大模型（知识问答/日志报文/脚本/工单）</td><td><strong>生产</strong>：分布式体系已基本覆盖行内大部分应用</td><td>信通院 2023-04 评估口径：日均监控交易流量 <strong>超 150 亿笔</strong>、每月拦截超 10 万笔异常流量、累计协助快速定位与应急处理 <strong>超 30 万次</strong>、专利 70 余个；2024-10 口径：每月平均协助发现运行风险 <strong>超 10 次</strong>、累计定位与应急处理 <strong>超上百次</strong>、规避投产风险近百次、日志故障分析累计 <strong>&gt;1000 次</strong>；目标为 1 分钟监控报警 / 5 分钟故障定位 / 10 分钟恢复。</td><td>信通院 AIOps 评估（同业首家 3 级），2023-04-27；移动支付网 2024-10-17<br><span class="ev fact">高 / 中</span></td></tr>
+      <tr><td><strong>建设银行</strong></td><td>企业级智能运维平台：运维知识图谱、告警同频共振与聚合、投产变更风险预警、动态基线、根因辅助、自动化部署</td><td><strong>生产</strong>：2019 年起建设，年实施上万次变更</td><td>主要级别告警<strong>聚合率接近 100%</strong>；投产部署从<strong>周级缩短至日级，效率提高约 70%</strong>；知识图谱百万级实体/千万级关系、毫秒级查询；毫秒级采集、1 秒级监控；故障分钟级发现/处置。<strong>未披露 MTTR、聚合率计算口径与误杀代价。</strong></td><td>dbaplus 2023-08-22（建行员工署名演讲整理）<br><span class="ev fact">中高</span></td></tr>
+      <tr><td><strong>农业银行</strong></td><td>核心交易异常 → 业务影响反查：滑动平均+ESD+LightGBM 动态基线、交易码↔业务/系统映射、触发式多维下钻</td><td><strong>生产</strong>：业务风险分析已在分布式核心系统全面推广；AI 根因定位覆盖全部应用系统</td><td>核心业务系统<strong>故障发现率提升 50%</strong>（未披露基数与误报代价）；生产异常<strong>定位时间压缩至 5 分钟以内</strong>；专家定位流程覆盖 <strong>70 余个系统、200 余条专家经验</strong>；2020 年起建设 AIOps。</td><td>《金融电子化》2024-02 上半月刊（人民银行主管期刊）<br><span class="ev fact">高</span></td></tr>
+      <tr><td><strong>交通银行</strong><br>（存储智能运维）</td><td>DataMaster 多 Agent（“1+1+N”）：知识图谱+RAG、流程编排、计算/存储/基础设施 Agent 协同、NL2API；“快思考（规则，秒级）+ 深思考（LLM+故障图谱）”</td><td><strong>生产</strong>（数据中心项目实践，纳管范围未披露）</td><td><strong>单轮问答准确率 &gt;90%，多轮对话融合度 85%+</strong>；<strong>分钟级锁定异常线索</strong>。口径是“问答准确率/线索锁定”，<strong>不是根因正确率、不是自动修复率</strong>。</td><td>华为官方案例，2025-10-26 获“AI 领航杯”全国一等奖；新浪财经 2026-01-13<br><span class="ev infer">中（厂商+客户联创）</span></td></tr>
+      <tr><td><strong>交通银行</strong><br>（运维大模型）</td><td>MCP+Dify 嵌入 Zabbix：“AI 故障诊断”按钮生成根因、分步排查指南与修复命令</td><td><strong>生产</strong>：总行监控在跑</td><td>总行监控项 <strong>600 万级</strong>、触发器数百万个；点击后<strong>数秒内</strong>返回根因分析、排查步骤与修复命令；<strong>无准确率/召回率口径，无自动化执行。</strong></td><td>腾讯云开发者社区，2025-12-21（交行数据中心系统部署名）<br><span class="ev infer">中</span></td></tr>
+      <tr><td><strong>东方证券</strong></td><td>iMaster DME 统一纳管 + 自定义策略性能预警 + 容量检查 + 端到端映射 + 多维关联分析</td><td><strong>生产</strong>：核心交易系统跨 3 个数据中心、几十台存储设备已接入</td><td>单次日常监控耗时 <strong>1 小时 → 5 分钟</strong>；多维关联分析 <strong>数小时 → 数分钟</strong>；无 MTTR、无根因准确率披露。</td><td>华为官方案例，2023-12-25<br><span class="ev infer">中</span></td></tr>
+      <tr><td><strong>国投证券</strong></td><td>一体化运维平台 + 全链路可观测 + 智能感知 + 混沌演练；AI 场景含知识库/智能派单，<strong>自述为“探索初期”</strong></td><td><strong>平台生产；AI 试点/探索</strong></td><td>系统安全运行率 99.99% 以上；运维数据流转率 +40%、响应速度 +30%、<strong>告警恢复时间 −80%</strong>；1500+ 次混沌演练发现 140+ 项风险；主动预警安全隐患超百次。数字为交付方口径，无第三方复核。</td><td>凤凰网（商讯），2025-12-15<br><span class="ev infer">中低</span></td></tr>
+      <tr><td><strong>TD Bank</strong><br>（加/美）</td><td>统一可观测 + AI 根因、监控工具收敛、AI 驱动事件响应（明确“向 zero touch 过渡”）</td><td><strong>生产</strong>：混合多云关键功能与服务</td><td>主动发现事件 +25%；响应快 20%；<strong>交易失败率 0.16% → 0.06%</strong>；客户“irritants”减少 &gt;60%；监控基础设施与许可成本最高降 45%（约 10 套工具收敛到 1 套）。</td><td>Dynatrace 客户案例（客户高管具名），2026-06-24<br><span class="ev infer">中（厂商发布）</span></td></tr>
+      <tr><td><strong>Monument Bank</strong><br>（英国）</td><td>AI agents 持续监测、异常关联、生成 likely cause 与修复建议，<strong>工程师审批后执行</strong></td><td><strong>生产</strong>（60 天内部署）</td><td>初始事故分析 <strong>30 分钟+ → 约 30 秒</strong>（仅初判，<strong>不含审批/执行/核验</strong>）；告警查询 15 → 80+；复杂查询 1–2 天 → 约 30 秒。</td><td>Dynatrace 客户案例（客户负责人具名），2026-11-16<br><span class="ev infer">中（厂商发布）</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">生产状态判定仅依据原文“上线/投产/全面推广/接入后”等表述；未披露范围或准确率口径的，已明确标注。境外案例均为厂商官网客户页 + 客户具名引语，无第三方审计。</p>
+
+  <div class="callout">
+    <h4>这些案例说明什么</h4>
+    <p><strong>① 生产在用：大行已经到“全行/核心级”，中小机构多在“单平台/单中心”。</strong>工行、建行、农行均为全行/核心级，并有“1-5-10”或分钟级目标；交行、东方证券、上海银行、苏州农商行属于平台级生产，覆盖边界未披露。<strong>② 效果集中在“压缩、发现、提效、初判”：</strong>建行告警聚合率接近 100%、投产部署周→日 +70%；农行故障发现率 +50%、定位 &lt;5 分钟；东方证券监控 1h→5min；TD Bank 交易失败率 0.16%→0.06%；Monument 初判 30 分钟→30 秒。<strong>③ 公开证据的最大缺口是“责任与代价”：</strong>没有一家公开根因正确率、误报/错派存储比例、盲测样本量或自动处置率；Monument 明确“agents propose, engineers approve”，TD 仍在“向 zero touch 过渡”，工行/建行强调可审批、可留痕。<strong>结论：AIOps 在生产“出建议”已被证明，“替人按按钮”尚未在任何公开案例中被证明。</strong></p>
+  </div>
+
+  <div class="grid2">
+    <div class="card"><h4>对存储 AIOps 的直接启示</h4>
+      <p><strong>客户已经买了：</strong>数据中心级智能运维平台（工行、建行、交行、国投证券、苏州农商行、上海银行）；存储统一管理/AIOps 平台（东方证券 DME 3 个数据中心几十台设备、交行 DME/DataMaster、İşbank DME IQ 7×24+自动工单+双周巡检）；数据库/存储智能运维的“产品+人天”打包（中信银行数据库智能运维平台约 305 万元招标；中信存储维保含月巡检/季度性能分析/微码变更；中国外汇交易中心 81.49 万元含 12 套华为存储维保+5 人天专家）。</p>
+      <p><strong>基础前提（不收费）：</strong>业务/交易 ↔ 存储卷/主机路径的“带生效日期”映射（农行承认映射靠业务+应用团队维护；交行/东方证券公开材料没有把结果落到卷/池/阵列）——只作前提，不单独售卖。<strong>真正的智能运维 GAP：</strong>根因正确率/误报代价的公开口径与盲测集；模型/Agent 评测、权限与审计；变更风险模型与回退复验；预测漂移/放权门禁；多中心模型重校准。</p>
+    </div>
+    <div class="card"><h4>最可能追加付费的 5 类智能运维服务</h4>
+      <ol style="padding-left:18px;margin:6px 0;font-size:13px;color:var(--text-2)">
+        <li><strong>AI-1 智能根因定界盲测</strong>：建行聚合率已接近 100% 仍以分钟级定位为目标；交行/东方证券用厂商专家/联创跨层取证——下一笔钱花在可盲测的根因/责任层判断，不是“再聚合告警”。</li>
+        <li><strong>AI-2 变更风险模型与回退复验</strong>：工行/建行已有投产变更风险感知；ECB 数据显示变更是非计划停机首因——可卖变更风险盲测、回退演练与复验证据包。</li>
+        <li><strong>AI-3 预测影子对账与放权门禁</strong>：金融预测/健康分缺公开误报/漏报/提前期口径；先做影子对账与误换盘成本账，再谈 L1–L3 放权。</li>
+        <li><strong>AI-4 LLM/Agent 评测治理</strong>：交行企业级知识库、广发证券 2026 年运维智能体管控框架征集、民生智能体身份与权限管理——客户愿为“可评测、可审计、可控的 Agent”付费。</li>
+        <li><strong>多中心模型复制与年度订阅</strong>：东方证券跨 3 个 DC 纳管存储，模型跨中心需重校准；以第二中心锁盲复跑和年度模型运营订阅续费。</li>
+      </ol>
+    </div>
+  </div>
+  <p class="foot">来源：信通院 AIOps 评估（工行，2023-04-27）；移动支付网（2024-10-17）；dbaplus（建行，2023-08-22）；《金融电子化》2024-02（农行）；华为官方案例（交行 DataMaster，2025-10-26；东方证券 DME，2023-12-25）；腾讯云开发者社区（交行，2025-12-21）；凤凰网（国投证券，2025-12-15）；Dynatrace 客户案例（TD Bank 2026-06-24、Monument Bank 2026-11-16、Macquarie Bank 2026-12-04）；ECB 2024 压力测试（2024-07-26）。完整 URL 见第 9 章。</p>
+
+  <h3 id="cust-tel">5.2　运营商：AIOps 已在网络域规模化，但存储/IT 域被边缘化</h3>
+  <div class="meta" style="margin:6px 0 14px">
+    <span>跨域集成</span><span>数据质量/孤岛</span><span>多省泛化</span><span>变更受控</span><span>L4 证据</span><span>存储域缺位</span><span>模型可信</span><span>无独立预算</span>
+  </div>
+  <p class="deck">运营商是本报告里 AIOps 生产证据最丰富的行业，但有一个必须说清的事实：<strong>已规模化的是网络域（故障、投诉、节能）和计费域，存储几乎不在公开案例与 L4 认证清单里。</strong>TM Forum 170 篇案例中无存储主题；True 的 4 项认证、Telefónica 的 12 个 L4 用例、中国移动的 4 类高价值场景均无存储。存储数字只作为计费优化的副产品出现（中国联通山东：AI 预测后存储需求“减半以上”）。</p>
+
+  <h4>真实案例：AIOps 在生产用没用、效果是什么</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:104px">运营商/国家</th><th style="width:150px">AIOps 用在哪</th><th style="width:96px">生产状态</th><th>公开效果（原数字 + 口径）</th><th style="width:140px">来源 / 可信度</th></tr></thead>
+    <tbody>
+      <tr><td><strong>中国移动</strong><br>（集团 NOC，广东/浙江先行）</td><td>网络运维中心 AN Level 4：IP 回传、家宽投诉、RAN、核心网故障；角色 Copilot + 场景 Agent；10B+ 参数大模型 + 大小模型协同 + RAG</td><td><strong>生产</strong>：广东、浙江两省投运约一年后开始全国复制</td><td>截至 2024 年底等效替代 <strong>5,500 个全职人工</strong>，后台运维人力 &gt;30%、一线装维人力 &gt;5%；<strong>故障与客户投诉 MTTR 平均 −30%</strong>；NOC <strong>自评</strong> AN 3.2→4；问答准确率 90%、幻觉率 3%、运维知识问答平均准确率 97%。分省：广东 IP 回传 MTTR −25%、工单 −15%、月诊断 &gt;14,000 张；家宽投诉 MTTR −50%、投诉率 −30%、&gt;9,000 名装维用 Copilot；浙江 RAN 数字员工承担 23%，MTTR −27%；核心网数字员工 40%，故障 MTTR −87%、端到端投诉 MTTR −65%、投诉预防率 5%→75%。<strong>4 类场景均无存储。</strong></td><td>TM Forum 案例，2025-09-03（运营商+华为联合，自评 ANL）<br><span class="ev fact">高（自评/联合披露）</span></td></tr>
+      <tr><td><strong>中国移动上海公司</strong><br>（车联网）</td><td>车联网连接投诉工单：大模型意图解析 + 大小模型协同 + EOMS 工单自动对接，建单→查询→诊断→回填→修复→验证</td><td><strong>生产</strong>（2024Q4 投产，历时 18 个月建设）</td><td><strong>超千条</strong>投诉工单自动处置；实测准确率 <strong>&gt;90%</strong>；定界定位处置时长<strong>小时级→分钟级</strong>；车联网投诉细分场景全流程自动化率 <strong>43%</strong>。</td><td>C114，2025-05-06（厂商/媒体稿）<br><span class="ev infer">中</span></td></tr>
+      <tr><td><strong>中国联通</strong><br>（+ Nokia / 百度）</td><td>5G 网络故障管理：AI 知识图谱做故障识别与根因分析（多移动域）</td><td><strong>生产</strong>（2021 起建设，2024 披露）</td><td>故障处理效率 <strong>+67%</strong>；年成本 <strong>−1,130 万欧元</strong>；基线：40% 故障分析为人工、158,400 人天/年、约 1,800 万欧元/年；单张 5G 故障 30 分钟–1 小时、人均日均最多 12 条。</td><td>TM Forum 案例，2024-01-25<br><span class="ev fact">高（运营商+厂商）</span></td></tr>
+      <tr><td><strong>中国联通山东</strong></td><td>5G 数据计费/信用控制预测：AI 预测流量/用量，减少 Diameter CCR 与话单（CDR）生成量</td><td><strong>生产</strong>（2020 披露）</td><td>基线：一省 CCR 消息不到一年 <strong>+126%</strong>、日均 <strong>15.7 亿条</strong>；AI 预测后 CCR <strong>−63%</strong>、CDR <strong>−52%</strong>；带宽与算力 −50%；<strong>存储需求“减半以上”</strong>——这是公开案例中唯一直接连到存储容量的运营商 AIOps 数字。</td><td>TM Forum 案例，2020-06-15<br><span class="ev fact">高（运营商自述）</span></td></tr>
+      <tr><td><strong>中国电信</strong></td><td>网络故障根因分析：知识图谱 + LLM（非公网模型），发现→根因→决策→执行→评估</td><td><strong>现网测试</strong>（2023）</td><td>相对人工流程生产效率<strong>最高 +50%</strong>（现网测试口径）；基线：<strong>75%</strong> 的体验问题由用户投诉才发现。</td><td>TM Forum 访谈，2023-05-10<br><span class="ev fact">中高（高管访谈）</span></td></tr>
+      <tr><td><strong>Telefónica</strong><br>（西/巴/德）</td><td>12 个 Level 4 用例：意图驱动自治、5G 核心自愈、传输数字孪生、客户级多域关联定界、NetCheck 变更配置、智能容量规划</td><td><strong>生产</strong>（2025 年底 12 个 L4 用例全部投运）</td><td>Vivo 5G Core 自愈 <strong>MTTR −30 分钟</strong>、达 L4；O2 德国传输数字孪生：分析时间 <strong>−80%</strong>、传输容量问题 −40%、高负载站点 −90%+、时延 −5%；路线图 2028 年 3.75、2030 年 4。</td><td>Telefónica 新闻稿 2026-02-18；Vivo 2025-07-17；O2 2025-05-27<br><span class="ev fact">高（运营商自述）</span></td></tr>
+      <tr><td><strong>Deutsche Telekom</strong><br>（德国）</td><td>RAN Guardian（Gemini 2.0）三智能体：扫描/评估/下发；MINDR 多智能体跨域诊断</td><td><strong>生产</strong>（RAN Guardian 2025-11 起德国现网）；MINDR 2026-02 发布</td><td>首月（圣诞集市）<strong>&gt;100 次自主处置动作</strong>；重大活动保障耗时<strong>小时级→约 1 分钟</strong>（自述改善 &gt;95%）；2026 年识别 237,000 个事件；狂欢节约 130 场活动、611 个站点预检、仅 5 个站点出现峰值；已在捷克、克罗地亚复制。</td><td>DT 新闻稿 2026-02-25；RCR 2026-10-21<br><span class="ev fact">高（运营商+Google Cloud）</span></td></tr>
+      <tr><td><strong>True / DNB</strong><br>（泰国 / 马来西亚）+ Ericsson</td><td>RAN 节能、5G 服务保障、RAN 故障、IP 网络故障；意图驱动运营 IBO</td><td><strong>生产</strong>（live network；TM Forum 认证/评估）</td><td>True 获 <strong>4 项 TM Forum L4.0 / L4 Partial 认证</strong>（RAN 节能、5G 服务保障、RAN 故障、IP 故障）；DNB 覆盖 RAN 故障 5 类中的 3 类，评估期内 98% 事故被解决、<strong>MTTR −54%</strong>（TM Forum CEO 主题演讲口径）。</td><td>Ericsson 2026-12-09；2026-11-17；TM Forum 2026-04-15<br><span class="ev fact">高（厂商+标准评估）</span></td></tr>
+      <tr><td><strong>Bharti Airtel</strong><br>（印度）+ Amdocs</td><td>BSS/客服与订单 AIOps：AIOps 框架改造存量 BSS，Customer Frustration Index 实时度量</td><td><strong>生产</strong>（2021 披露，6 个月窗口）</td><td>客户 frustration 降至接近零；客服中心来话量 <strong>−60%</strong>（6 个月）；订单失败/流失 −90%；线上与移动端缴费准确率接近 100%；覆盖 &gt;3 亿在网用户。</td><td>TM Forum 案例，2021-09-27<br><span class="ev fact">高（运营商+厂商）</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">“生产/试点/现网测试”按原文表述判定；中国移动 AN Level 4 为 TM Forum ANL <strong>自评</strong>，True/DNB/Rakuten 为 TM Forum 评估/验证，不可混用。所有数字均为运营商自述或厂商披露，未发现独立审计。</p>
+
+  <div class="callout">
+    <h4>运营商 AIOps 的真实成熟度：单域、单场景、单省；跨域与数据质量仍是墙</h4>
+    <p><strong>① 规模化只集中在“网络域故障/投诉/节能”与“计费域”：</strong>中国移动是最硬证据——广东、浙江先行约一年后全国复制，NOC 自评 3.2→4、替代 5,500 个全职人力、故障与投诉 MTTR 平均 −30%；但公开的 4 类高价值场景（IP 回传、家宽投诉、RAN、核心网）<strong>没有一项是存储</strong>。国际侧：Telefónica 12 个 L4 用例、True 4 项认证、DNB 3/5 类故障、Rakuten 仅能效一项 L4。<strong>② 行业整体水位仍低：</strong>TM Forum 2026 调查（125 人 / 80 家公司）显示 60% 认为跨域自动化集成“非常困难”、44% 缺端到端 L4 路径、61% 认为数据质量非常困难、45% 认为数据分处孤岛；TM Forum CTO 给出的行业整体约 <strong>L1.5–2.1</strong>。<strong>③ 存储的位置极不对称：</strong>计费/投诉是钱袋子，存储几乎不在案例清单；唯一直接连到存储的是中国联通山东计费优化带来的“存储需求减半”。<strong>结论：运营商已经有一套“标准 + 评估 + 证据”的采购语言（AN Level/KBI-KEI-KCI），存储 AIOps 必须挂到投诉/计费/传输/割接这些已验证场景上卖，而不是另起“存储 AIOps”科目。</strong></p>
+  </div>
+
+  <div class="grid2">
+    <div class="card"><h4>最可能被追加采购的 5 类服务（按确定性）</h4>
+      <ol style="padding-left:18px;margin:6px 0;font-size:13px;color:var(--text-2)">
+        <li><strong>AN Level 4 申报支撑包（含存储域证据）</strong>：L4 认证已是 True/DNB/Rakuten/Telefónica 的对外资产与考核指标；补齐存储/传输域 KBI-KEI-KCI、盲测与复核，而不是新建平台。</li>
+        <li><strong>跨域定界（投诉/计费/传输→存储）</strong>：接上海移动（43% 自动化率、小时→分钟）、中国移动家宽投诉（MTTR −50%）、中国联通计费（CCR/CDR 降幅）的已验证主线，把存储作为“最后一公里定界”。</li>
+        <li><strong>变更/割接前预检与回退证据</strong>：对标 Telefónica NetCheck 与 O2 InService Software Upgrade 两个 L4 用例，切入存储微码升级、卷迁移、双活切换。</li>
+        <li><strong>容量与性能提前量回测</strong>：贴 O2 传输数字孪生（分析时间 −80%、高负载站点 −90%）与运营商 IDC 能耗指标；验收“提前量是否覆盖采购/交付周期”，不卖“AI 预测准确率”。</li>
+        <li><strong>多省复制包（80% 标准内核 + 20% 配置）</strong>：对应中国移动“城市→省→全国”复制与各省数据差异，按“第二省接入人日/复用周期”计价。</li>
+      </ol>
+    </div>
+    <div class="card"><h4>不建议先卖</h4>
+      <p>独立的“坏盘预测/健康度打分”：运营商公开案例中没有任何存储预测被采购的证据；金融/存储厂商案例（交行 DataMaster、DME Data Sheet）只能证明“能力存在”，不能证明运营商愿意单独立项。</p>
+      <p><strong>对报告的纠错（已采纳）：</strong>中国移动 AN L4 为自评；MTTR −30% 的完整口径是“故障与客户投诉 MTTR 平均”，且不含存储；True 的链接更新为 Ericsson 2026-12-09 新闻稿；Bouygues/NetApp 页面 403，不作为证据。TM Forum 调查与案例原文 URL 见第 9 章。</p>
+      <p class="foot">来源：TM Forum 案例（中国移动 2025-09-03、2024-08-02、2021-10-11、2020-04-09；中国联通 2024-01-25、2020-06-15；中国电信 2023-05-10；Airtel 2021-09-27）；C114 2025-05-06；Telefónica 2026-02-18；DT 2026-02-25；Ericsson 2026-12-09/2026-11-17；TM Forum 2026-04-15 调查。完整 URL 见第 9 章。</p>
+    </div>
+  </div>
+
+  <h3 id="cust-health">5.3　医疗：AIOps 有用，但生产证据仍稀缺、以只读/影子为主</h3>
+  <div class="meta" style="margin:6px 0 14px">
+    <span>多厂商责任割裂</span><span>跨层对象链</span><span>临床不可停</span><span>只读/影子验证</span><span>模型治理</span><span>多院区复制</span><span>信息科/预算</span><span>证据稀缺</span>
+  </div>
+  <p class="deck">医疗是本报告证据最稀缺的领域，必须先把话说清楚：<strong>医疗确实有人在生产环境用 AIOps，但形态是“信息科统一监控平台 + 告警/知识库助手 + 存储侧全闪与双活”，不是“存储阵列自治”。</strong>能核实的“具名医院 + 生产 + 量化”案例只有少数几家，且都不是存储侧 AIOps；中国医院部署 DME/DME IQ 并公开披露生产效果：<strong>未找到</strong>。</p>
+
+  <h4>真实案例：AIOps 用没用、效果是什么</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:110px">医院/机构</th><th style="width:170px">用在哪</th><th style="width:90px">状态</th><th>公开效果（原数字 + 口径）</th><th style="width:140px">来源 / 可信度</th></tr></thead>
+    <tbody>
+      <tr><td><strong>复旦大学附属中山医院</strong></td><td>全院 IT 统一智能运维：设备/VM/数据库/网络/存储统一监控；LSTM、Prophet 做 CPU/内存/存储趋势预测；本地大模型做告警聚类、根因分析与建议推送</td><td><strong>生产</strong>（CHIMA 2026 典型案例，供应方口径）</td><td>纳管 547 个业务系统、57 套数据库、249 台物理服务器、1,114 台虚拟机、<strong>19 套存储设备</strong>、332 台网络设备；日均告警 200+ 条、<strong>误报率下降超 70%</strong>（原文无分母、无基线窗口）；核心系统年可用率“稳定提升至 99.9% 以上”；MTTR“显著缩短”（无数字）；满意度 82→94 分；影像报告平均出具时间缩短约 30%；挂号缴费投诉下降 65%；自动修复仍写在“下一步规划”，拟在测试环境试点。</td><td>CHIMA 2026 案例（院方联合署名），2026-05-07<br><span class="ev infer">中低（供应方口径）</span></td></tr>
+      <tr><td><strong>武汉协和医院</strong></td><td>RAG + 多智能体做报修/调度/设备知识匹配：语音报修解析、智能派单、故障知识图谱、预测性运维</td><td><strong>生产在用</strong>（入选国家卫健委统计信息中心首届医学 AI 大会典型案例）</td><td>院方官网确认案例入选；效果数字来自厂商稿：运维响应“15 分钟→3 分钟自愈”、故障处理时效 +70%、90% 潜在故障提前 4–6 小时拦截、设备故障率 −35%（口径未给分母，“自愈”不可核）。</td><td>院方官网 2025-09-30；厂商稿 2025-11-05<br><span class="ev infer">存在性中 / 效果低</span></td></tr>
+      <tr><td><strong>北京积水潭医院</strong></td><td>一院三区统一纳管与国产化：统一资源管控平台、自动巡检多院区资源池、存储网络 RTT 流量可视化、跨集群热迁移</td><td><strong>生产</strong>（2025-02 启动，2025-07 完成）</td><td>首次“新街口院区巡检提前预警<strong>存储设备性能下降</strong>”；回龙观院区服务器维护时热迁移虚拟机至其他院区，业务不受影响；等保 2.0 达标；核心业务迁移未出现业务中断。<strong>无 AI 算法、无预警提前量、无 RTO/RPO、无卷级对象。</strong></td><td>CHIMA 2026-07-01（院方署名）<br><span class="ev fact">中高</span></td></tr>
+      <tr><td><strong>图卢兹大学医院</strong><br>（法国）</td><td>HIS/PACS/EMR 全闪化 + <strong>DME 存储</strong>：故障预测、资源发放、容量/性能预测、双活可视化</td><td><strong>生产</strong>（POC 后部署）</td><td>设备运行 6 个月后平均读时延 0.8ms、写 0.144ms、数据缩减 4.468:1；<strong>影像调阅 5 秒→1 秒</strong>；影像报告输出 45 分钟→15 分钟；存储时延 −30%、性能 +40%、<strong>运维效率 +30%</strong>；高峰 1 秒挂号、7×24 报告获取。<strong>收益与全闪改造混在一起，不能全归给 DME/AI。</strong></td><td>华为案例页（2022 路径年份）<br><span class="ev infer">中（厂商案例）</span></td></tr>
+      <tr><td><strong>柳州市人民医院</strong></td><td><strong>非 AIOps</strong>：HIS/PACS 全闪 + 免网关跨站点 Active-Active 双活、在线扩容</td><td><strong>生产</strong></td><td>高峰期 HIS 挂号/缴费时延稳定在 1 秒内；<strong>PACS 4 秒完成含 3000+ 小文件的影像调阅</strong>；RPO=0、RTO≈0；影像数据约 5TB/月增长；助力互联互通五乙。无改造前基线。</td><td>华为案例页（具名院方主任引语）<br><span class="ev infer">中</span></td></tr>
+      <tr><td><strong>日本松波综合医院</strong></td><td>AirGap 离线隔离 + WORM 防篡改备份 + Dorado；内置 AI 异常检测；统一可视化</td><td><strong>生产</strong>（部署到上线约几周）</td><td>备份与生产同域“同时被加密”的风险被隔离；恢复速度提升约 <strong>10 倍</strong>，由天级缩短至分钟–小时级，关键系统数小时恢复；实际安全演习数小时恢复且对医疗护理无影响。<strong>未给 RTO/RPO 数值；AI 异常检测仅一句，无准确率/误报。</strong></td><td>华为案例页<br><span class="ev infer">中（厂商案例）</span></td></tr>
+      <tr><td><strong>某三甲医院</strong><br>（深信服，匿名）</td><td>PACS/HIS 影像数据库性能：全闪/混闪分级、Huge Page、NUMA 亲和；数据库智能巡检诊断工具（基线诊断/事件快照/SQL 分析）</td><td><strong>生产</strong>（匿名）</td><td><strong>PACS 查询 4 秒→1 秒</strong>；HIS Oracle 平均 SQL 响应 18ms→13ms（约 28%）；PACS 库大页后 CPU 75%→65%；ESB 并发 3000→4500 TPS；HIS 月结异常<strong>平台没有触发明显告警</strong>，远程接入约 10 分钟定位 TEMP/UNDO 表空间不足并扩 30GB；SLA 99.975%。原文声明不同案例基线不同、不能直接相加。</td><td>IT之家（商业信息转载），2026-11-24<br><span class="ev infer">中低（匿名/软文）</span></td></tr>
+      <tr><td><strong>北京大学肿瘤医院</strong><br>（信息部 衡反修）</td><td><strong>现状基线（非 AIOps）</strong>：机房巡检每日两次、年度运维计划、故障台账</td><td>生产现状</td><td>2021 年至今巡检预警故障 80 次（硬件 64%、软/系统 10%、其他 26%）；检出弱口令 86 项；2020 年因 <strong>DG 服务停机未及时发现</strong>、2021 年因<strong>空间和日志增长造成存储溢满</strong>，才补上同步与容量巡检；“出现问题但巡检结果正常或系统未告警”。</td><td>HIT 专家网 2025-03-20（具名院方演讲整理）<br><span class="ev fact">中高</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">生产状态判定仅依据原文表述；中山、协和的部分效果数字来自供应方或厂商稿，已按可信度降级。医疗行业“智能运维”常与后勤/楼宇 BIM、医工设备运维混用，本表只取 IT/存储基础设施运维。</p>
+
+  <div class="callout">
+    <h4>医疗 AIOps 的真实成熟度：有用、但很窄；证据缺口是“对象链、基线、动作、预算”</h4>
+    <p><strong>① 生产在用，但形态是“信息科工具 + 厂商维保”：</strong>中山/积水潭是统一监控与巡检平台，武汉协和是报修/知识库助手，图卢兹是 DME+全闪，柳州/东方/华西/松波是全闪、双活、防勒索。真正把影像调阅、HIS 时延、RTO/RPO 做上去的是<strong>全闪与双活架构</strong>，不是 AI 模型；中山的自动修复仍是“拟试点”。<strong>② 公开证据的四个硬缺口：</strong>缺“HIS/PACS→数据库→VM→主机→存储端口→卷→池”的对象链（中山的 19 是存储台数，不是卷数）；缺可验收基线（“误报下降 70%”无分母；“5s→1s”与全闪改造同时发生）；缺动作与审计（没有平台下发存储动作、谁批准、结果回读的证据）；缺独立预算（公开采购以维保、容灾、扩容、建设+质保为主）。<strong>③ 结论：医疗客户会为“片子能打开、系统能恢复、评审能过”付钱；不会为“模型准确率”或“坏盘预测”单独立项。</strong></p>
+  </div>
+
+  <div class="grid2">
+    <div class="card"><h4>价值证据：智能运维场景按证据强度排序</h4>
+      <ul style="padding-left:18px;margin:6px 0;font-size:13px;color:var(--text-2)">
+        <li><strong>影像“片子能打开”</strong>：图卢兹影像调阅 5s→1s、柳州 4 秒调阅 3000+ 小文件、深信服 PACS 4s→1s——可感知、可测算、临床会投诉，是 AI-1（≥30 起后）/AI-3（影子对账）的入口；DME 已含是前提。</li>
+        <li><strong>核心业务“不停、能接管”</strong>：双活/RPO=0/RTO≈0 是最主流的采购语言；启东市人民医院存储与容灾维保限价 15.8 万元，明确含<strong>生产接管、业务恢复、回切验证</strong>。</li>
+        <li><strong>合规“评审能过、演练能交差”</strong>：电子病历五级、互联互通四甲/五乙、等保 2.0、三甲关键业务 RTO&lt;15 分钟/RPO&lt;10 分钟（东方医院案例引用的规范口径）。</li>
+        <li><strong>新院区/多院区与信创替换</strong>：积水潭一院三区、深信服四大院区、VMware 替代——对应 7.4.4 可复制性（第二院区），不是服务包。</li>
+        <li><strong>备份/防勒索的“可恢复证据”</strong>：松波恢复速度约 10 倍、Synnovis 事件导致配血系统访问受阻——客户要 AirGap/WORM/演练，不是模型准确率。</li>
+      </ul>
+    </div>
+    <div class="card"><h4>什么不能卖 / 三步入法</h4>
+      <p><strong>不能卖：</strong>坏盘预测/自动换盘/无人值守（中山自动修复仍规划；无平台自动下发存储动作证据）；独立 AIOps 平台的模型准确率（基线弱、无分母）；跨厂商根因承诺却不做 CMDB/对象链；把“AI 运维”与后勤 BIM/医工设备运维混卖。</p>
+      <p><strong>三步入法：</strong>① 先做<strong>影像链路只读定界</strong>（检查号→索引库→VM→卷，交付缺测清单与首幅 P95 基线）；② 再做<strong>隔离环境下的恢复/回切演练</strong>（RTO/RPO 实测 + 业务复测）；③ 最后才谈告警降噪与同源隐患清零。验收用业务口径：报告临床可见、改约完成、回切通过，而不是设备告警清除。</p>
+      <p class="foot">来源：CHIMA 2026 案例（中山 2026-05-07、积水潭 2026-07-01）；武汉协和官网 2025-09-30 与厂商稿；华为案例（图卢兹、柳州、松波、上海东方医院、华西、St. Marien）；IT之家/深信服 2026-11-24、2026-11-10；HIT 专家网 2025-03-20；Gateshead NHS、Ascension SEC 10-Q、NHSBT 年报；启东/襄阳/云南中医医院采购文件。完整 URL 见第 9 章。</p>
+  </div>
+    </div>
+
+  <h3 id="cust-common">5.4　三类客户的共同付费逻辑与证据边界</h3>
+  <div class="grid3">
+    <div class="card"><h4>为“少停机”付费</h4><p>公开案例都在用“发现/定位/恢复时间”说话：工行 1 分钟监控报警 / 5 分钟故障定位 / 10 分钟恢复；建行故障分钟级发现/处置；TD Bank 交易失败率 0.16%→0.06%；Telefónica Vivo 5G 核心自愈 MTTR −30 分钟。验收必须落到业务指标或业务签字，而不是“模型准确率”。</p></div>
+    <div class="card"><h4>为“可证明”付费</h4><p>监管、评审、L4 认证要求可举证：ECB 2024 压力测试 109 家参测银行仅 28 家实际恢复举证；启东市人民医院维保明确“生产接管、业务恢复、回切验证”；医疗电子病历五级/互联互通/等保；运营商 AN Level 4 认证。证据链本身就是交付物。</p></div>
+    <div class="card"><h4>为“少用人 / 少花钱”付费</h4><p>工行日均监控 150 亿笔交易、累计定位与应急处理超 30 万次；中国移动等效替代 5,500 个全职人工；中国联通年成本 −1,130 万欧元；建行投产部署效率 +70%；东方证券监控 1h→5min；图卢兹运维效率 +30%。节省要区分“腾出时间”与“实际现金减少”。</p></div>
+  </div>
+  <div class="callout warn">
+    <h4>证据边界：所有公开数字都要带着口径读</h4>
+    <p>本报告引用的生产案例，绝大多数是<strong>客户自述或厂商发布</strong>，没有独立审计、没有对照组；<strong>没有一家公开根因正确率、误报/错派存储比例、自动处置率或“高危变更 100% 预检拦截率”</strong>。可公开验证的强证据集中在“告警压缩、发现、定位、初判、人效替代”一侧；涉及“自动执行/无人值守”的表述，均需降级为“探索/规划/人工审批”。因此，专业服务的验收条款应优先写“盲测命中率、责任层命中率、告警压缩率且关键漏报=0、工单可追溯、恢复复验通过、第二站复用工期”，而不是“AI 准确率”或“MTTR 降低 X%”。</p>
+  </div>
+</section>

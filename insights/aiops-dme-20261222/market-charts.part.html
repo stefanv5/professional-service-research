@@ -1,0 +1,54 @@
+  <h3 id="market-map">4.4　用五张图看 2024–2026：存储 AIOps 市场到底是什么样</h3>
+  <p class="deck">IDC 没有单列“存储 AIOps”这一口径。本报告用四层数据把它还原出来：<strong>① AIOps 软件盘子</strong>（2024 实际 34.1 亿元 → 2028E 43.7 亿元）；<strong>② 软件内部结构</strong>（传统设备监控下滑，NPM 与一体化平台增长）；<strong>③ 存储 AIOps 专业服务测算</strong>（TAM/SAM/SOM，报告测算）；<strong>④ 外部存储装机基数</strong>（2025 全球 +3.9%、中国 +7.4%；2026 年 Q1–Q3 全球加速至 +22.7% / +33.6% / +39.8%）。</p>
+
+  <div class="chart-grid">
+    <div class="chart-card wide">
+      <div class="chart-head"><h4>图 1　中国 AIOps 软件市场：2024–2028E</h4><span>亿元 · 软件销售额口径</span></div>
+      <p class="chart-sub">2024 年实际 34.1 亿元；2028 年 IDC 预测 43.7 亿元（2024–2028 CAGR 6.4%）；2025–2027 为报告按基准情景（2026 年 40 亿元）分段插值（E），不是 IDC 逐年发布值。</p>
+      <div data-chart="aiops-trend"></div>
+      <div class="chart-legend"><span><i style="background:var(--viz-1)"></i>实际（IDC）</span><span><i style="background:var(--viz-1b)"></i>预测 / 插值（E）</span></div>
+      <p class="chart-note">来源：IDC《2024 年中国 IT 智能运维软件产品市场报告》摘要（2025-06-09）：2024 年 34.1 亿元、2028 年 43.7 亿元、CAGR 6.4%。2025–2027 为报告按基准情景插值（2026 年取 40 亿元，与 4.5 节基准情景一致），仅用于观察趋势区间；保守 38 亿元 / 乐观 43 亿元见 4.5 节。口径提示：2022 年 42.6 亿元、2023 年 40.6 亿元为 ITUO 旧口径，与 2024 年 ITAO+IOMP 不可直接连线。</p>
+      <details class="chart-table"><summary>查看数据表</summary><table><thead><tr><th>年份</th><th>规模（亿元）</th><th>口径</th></tr></thead><tbody><tr><td>2024</td><td>34.1</td><td>IDC 实际</td></tr><tr><td>2025E</td><td>36.9</td><td>基准情景插值</td></tr><tr><td>2026E</td><td>40.0</td><td>基准情景（与 4.5 节一致）</td></tr><tr><td>2027E</td><td>41.8</td><td>基准情景插值</td></tr><tr><td>2028E</td><td>43.7</td><td>IDC 预测</td></tr></tbody></table></details>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head"><h4>图 2　2024 年细分市场：谁在增长，谁在下滑</h4><span>%</span></div>
+      <p class="chart-sub">2024 年规模（份额×34.1 亿元推算）：ITIM 12.8 亿、NPM 7.1 亿、APMO 6.2 亿、IOMP 7.9 亿。ITIM / NPM / APMO 为 2024 年同比；IOMP 为三年 CAGR 约 10%（口径不同，已在横轴标注）。</p>
+      <div data-chart="aiops-growth"></div>
+      <p class="chart-note">来源：IDC 2024 年中国 IT 智能运维软件市场报告摘要。ITIM −0.3%、NPM +7.6%、APMO +4.4%、IOMP 三年 CAGR 近 10%。</p>
+      <details class="chart-table"><summary>查看数据表</summary><table><thead><tr><th>细分</th><th>增速</th><th>口径</th></tr></thead><tbody><tr><td>ITIM（基础设施监控）</td><td>−0.3%</td><td>2024 同比</td></tr><tr><td>NPM（网络性能管理）</td><td>+7.6%</td><td>2024 同比</td></tr><tr><td>APMO（应用性能管理/可观测）</td><td>+4.4%</td><td>2024 同比</td></tr><tr><td>IOMP（一体化运维平台）</td><td>≈+10%</td><td>三年 CAGR</td></tr></tbody></table></details>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head"><h4>图 3　客户最想先要的 AIOps 能力</h4><span>% · 多选两项</span></div>
+      <p class="chart-sub">IDC 2024 年运维中心研究（PagerDuty 赞助，n=104，2023-10 调查，多选、未加权）：“实施 AIOps 最重要的两项能力”。</p>
+      <div data-chart="noc-priority"></div>
+      <p class="chart-note">来源：IDC《From Legacy NOC to Modern Operations Center》（2024-08），图 1。反映购买意愿与优先级，不能当作部署率。</p>
+      <details class="chart-table"><summary>查看数据表</summary><table><thead><tr><th>能力</th><th>占比</th></tr></thead><tbody><tr><td>根因分析</td><td>29.8%</td></tr><tr><td>预测与趋势分析</td><td>28.8%</td></tr><tr><td>事件响应流程自动化</td><td>25.0%</td></tr></tbody></table></details>
+    </div>
+
+    <div class="chart-card wide">
+      <div class="chart-head"><h4>图 4　存储 AIOps 专业服务：TAM / SAM / SOM（报告测算）</h4><span>亿元/年 · 区间条=保守–乐观</span></div>
+      <p class="chart-sub">上半部分为 TAM / SAM（0–50 亿元/年）；下半部分为第 3 年 SOM（0–2.5 亿元/年，独立刻度）。圆点=基准情景。按基准情景窄口径 TAM：2024 约 6.8 亿元 → 2025E 约 7.4 亿元 → 2026E 约 8.0 亿元（报告测算）。所有数值为本报告测算，不是 IDC/埃森哲口径。</p>
+      <div style="font-size:11px;color:var(--text-3);margin:2px 0 0">TAM / SAM</div>
+      <div data-chart="tam-range"></div>
+      <div class="chart-legend"><span><i style="background:var(--viz-1)"></i>保守–乐观区间</span><span><i style="background:var(--viz-2);border-radius:50%"></i>基准值</span></div>
+      <div style="font-size:11px;color:var(--text-3);margin:6px 0 0">第 3 年 SOM</div>
+      <div data-chart="som-range"></div>
+      <p class="chart-note">测算口径：宽口径 TAM 来自 IDC 中国 IT 服务（管理类服务 → 运维/托管 → 存储相关 AIOps）；窄口径 TAM 来自 AIOps 软件 × 服务倍数 × 存储占比；SAM 为窄口径 × DME 可服务占比；SOM 为 SAM × 第 3 年获取率。详见 4.5 节与 9.1 节假设。</p>
+      <details class="chart-table"><summary>查看数据表</summary><table><thead><tr><th>口径</th><th>保守</th><th>基准</th><th>乐观</th></tr></thead><tbody><tr><td>宽口径 TAM（亿元/年）</td><td>15</td><td>25–30</td><td>43</td></tr><tr><td>窄口径 TAM（亿元/年）</td><td>4.6</td><td>8.0</td><td>14.0</td></tr><tr><td>SAM（亿元/年）</td><td>2.3</td><td>4.8</td><td>9.8</td></tr><tr><td>第 3 年 SOM（亿元/年）</td><td>0.23</td><td>0.72</td><td>1.96</td></tr></tbody></table></details>
+    </div>
+
+    <div class="chart-card wide">
+      <div class="chart-head"><h4>图 5　外部存储市场：服务需求为什么会滞后到来</h4><span>同比增速 %</span></div>
+      <p class="chart-sub">2025 年为全球 / 中国年度增速（中国全年 +7.4%，4Q25 单季 +8.0%）；2026 年为全球外部存储 Q1–Q3 季度同比。2026 年高增速由 AI 基础设施需求与延迟换代支出驱动。</p>
+      <div data-chart="storage-growth"></div>
+      <p class="chart-note">来源：IDC 全球 ESS Tracker（2026-03-12、2026-06-15、2026-09-10、2026-12-10）；IDC 中国企业级外部存储市场跟踪（2025-04，媒体转引）、2025 中国 74.4 亿美元（转引，+7.4%）。2026 Q1 首报 +22.7%（后续季度稿有改述 28.7%，本图用首报口径）。硬件销售增长不等于服务收入；服务需求按经验假设滞后 6–18 个月（待验证），且 2026 高增速含内存涨价因素，不能线性外推。</p>
+      <details class="chart-table"><summary>查看数据表</summary><table><thead><tr><th>期间 / 范围</th><th>同比增速</th><th>口径</th></tr></thead><tbody><tr><td>2025 全球</td><td>+3.9%</td><td>全球外部存储年度</td></tr><tr><td>2025 中国</td><td>+7.4%</td><td>中国区年度（4Q25 单季 +8.0%）</td></tr><tr><td>2026 Q1 全球</td><td>+22.7%</td><td>全球外部存储季度</td></tr><tr><td>2026 Q2 全球</td><td>+33.6%</td><td>全球外部存储季度</td></tr><tr><td>2026 Q3 全球</td><td>+39.8%</td><td>全球外部存储季度（连续第三个加速季度）</td></tr></tbody></table></details>
+    </div>
+  </div>
+
+  <div class="callout">
+    <h4>五张图连起来说明什么</h4>
+    <p><strong>第一，AIOps 软件是一个温和增长的几十亿元市场，不是爆发式市场。</strong>2024 年 34.1 亿元，按 IDC 预测 2028 年 43.7 亿元，CAGR 6.4%；增量在 NPM、APMO 与一体化平台，传统 ITIM 已在下滑。<strong>第二，客户先买“查原因”和“看趋势”，不是先买“自动改”。</strong>IDC 调研中根因分析 29.8%、预测 28.8%、自动化 25%。<strong>第三，存储 AIOps 专业服务是一个数亿至十亿元级的服务市场，而不是软件市场的简单翻倍。</strong>宽口径 TAM 15–43 亿元/年，但真正能由标准化服务包承接的窄口径只有 4.6–14.0 亿元/年（基准 8.0 亿元）；SAM 约 4.8 亿元/年（基准）；第 3 年 SOM 约 0.72 亿元/年（基准）。<strong>第四，2026 年外部存储 +22.7% / +33.6% / +39.8% 的加速是由 AI 基础设施与延迟换代拉动的装机增长，服务收入不会同步到来，按经验假设滞后 6–18 个月（待试点验证）。</strong>这意味着现在布局专业服务、明年后年收获，比追当年的硬件增速更现实。</p>
+  </div>

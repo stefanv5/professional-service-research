@@ -1,0 +1,31 @@
+state" type="hidden" value='/en/user' />     <input type="hidden" id="hidLoginUrl" value="/external/api/services/pep/v1/account/login" />     <input type="hidden" id="hidLogoutUrl" value="/external/api/services/pep/v1/account/logout" />     <input ty
+---
+l/api/services/pep/v1/account/login" />     <input type="hidden" id="hidLogoutUrl" value="/external/api/services/pep/v1/account/logout" />     <input type="hidden" id="appId" value="com.huawei.meta.crm.experiencecloud.eds">     <div class="e-module-2
+---
+        $('.login', loginBoxWap).attr("href", link);           });         }          function useMeApi() {           const userStatusUrl = 'https://e.huawei.com/external/api/services/pep/v1/support/userQuery';           $.ajax({             url: use
+---
+    }          function useMeApi() {           const userStatusUrl = 'https://e.huawei.com/external/api/services/pep/v1/support/userQuery';           $.ajax({             url: userStatusUrl,             dataType: 'json',             cache: false,    
+---
+: function(ex) {               loginFailHandle()             },           })         }         useMeApi();          function getLanguage() {           const language = $('#siteLangValue').val() || 'en';           console.log(language, 'defaultSiteLan
+---
+                                  <a rel="nofollow" href="https://partner.huawei.com/eplus/#/cn/web/api-home" target="_self">                                           <span class="text">华为e+API中心</span>                                           <spa
+---
+#/cn/web/api-home" target="_self">                                           <span class="text">华为e+API中心</span>                                           <span class="iconfont icon-arrow-r-2"></span>                                         </a>     
+---
+           xhr.withCredentials = true;               var directUrl = "https://e.huawei.com/external/api/services/pep/services/api/dynamic/apiserver/searchdirectnew";               if (isCn) {                 directUrl = directUrl.replace('huawei.com'
+---
+ials = true;               var directUrl = "https://e.huawei.com/external/api/services/pep/services/api/dynamic/apiserver/searchdirectnew";               if (isCn) {                 directUrl = directUrl.replace('huawei.com', 'huawei.cn') + '/cn';   
+---
+               var directUrl = "https://e.huawei.com/external/api/services/pep/services/api/dynamic/apiserver/searchdirectnew";               if (isCn) {                 directUrl = directUrl.replace('huawei.com', 'huawei.cn') + '/cn';               
+---
+       Promise.all([                 $.ajax({                   url: "https://e.huawei.com/external/api/services/pep/services/api/dynamic/apiserver/searchsuggestionsnew/op",                   type: "POST",                   data: JSON.stringify({    
+---
+           $.ajax({                   url: "https://e.huawei.com/external/api/services/pep/services/api/dynamic/apiserver/searchsuggestionsnew/op",                   type: "POST",                   data: JSON.stringify({                     "language
+---
+.ajax({                   url: "https://e.huawei.com/external/api/services/pep/services/api/dynamic/apiserver/searchsuggestionsnew/op",                   type: "POST",                   data: JSON.stringify({                     "language": "zh",    
+---
+     xhr.withCredentials = true;           $.ajax({             url: "https://e.huawei.com/external/api/services/pep/services/api/dynamic/apiserver/searchhotsnew/op",             type: "POST",             async: false,             data: JSON.stringif
+---
+ true;           $.ajax({             url: "https://e.huawei.com/external/api/services/pep/services/api/dynamic/apiserver/searchhotsnew/op",             type: "POST",             async: false,             data: JSON.stringify({               "languag
+---
+     $.ajax({             url: "https://e.huawei.com/external/api/services/pep/services/api/dynamic/apiserver/searchhotsnew/op",             type: "POST",             async: false,             data: JSON.stringify({               "language": "zh",   

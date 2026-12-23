@@ -1,0 +1,43 @@
+  <h3 id="cust-health">5.3　医疗：AIOps 有用，但先落在“影像能打开、系统能恢复、评审能过”</h3>
+  <div class="meta" style="margin:6px 0 14px">
+    <span>影像分段定界</span><span>多厂商责任割裂</span><span>临床不可停</span><span>备份可恢复</span><span>告警沉默而业务慢</span><span>多院区复制</span><span>信息科人少</span><span>合规可证</span>
+  </div>
+  <p class="deck">医疗是本报告证据最稀缺的领域，必须先把话说清楚：<strong>医疗确实有人在生产环境用 AIOps，但形态是“信息科统一监控平台 + 告警/知识库助手 + 存储侧全闪与双活”，不是“存储阵列自治”。</strong>能核实的“具名医院 + 生产 + 量化”案例只有少数几家，且都不是存储侧 AIOps；中国医院部署 DME/DME IQ 并公开披露生产效果：<strong>未找到</strong>。</p>
+
+  <h4>真实案例：AIOps 用没用、效果是什么</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:110px">医院/机构</th><th style="width:170px">用在哪</th><th style="width:90px">状态</th><th>公开效果（原数字 + 口径）</th><th style="width:140px">来源 / 可信度</th></tr></thead>
+    <tbody>
+      <tr><td><strong>复旦大学附属中山医院</strong></td><td>全院 IT 统一智能运维：设备/VM/数据库/网络/存储统一监控；LSTM、Prophet 做 CPU/内存/存储趋势预测；本地大模型做告警聚类、根因分析与建议推送</td><td><strong>生产</strong>（CHIMA 2026 典型案例，供应方口径）</td><td>纳管 547 个业务系统、57 套数据库、249 台物理服务器、1,114 台虚拟机、<strong>19 套存储设备</strong>、332 台网络设备；日均告警 200+ 条、<strong>误报率下降超 70%</strong>（原文无分母、无基线窗口）；核心系统年可用率“稳定提升至 99.9% 以上”；MTTR“显著缩短”（无数字）；满意度 82→94 分；影像报告平均出具时间缩短约 30%；挂号缴费投诉下降 65%；自动修复仍写在“下一步规划”，拟在测试环境试点。</td><td>CHIMA 2026 案例（院方联合署名），2026-05-07<br><span class="ev infer">中低（供应方口径）</span></td></tr>
+      <tr><td><strong>武汉协和医院</strong></td><td>RAG + 多智能体做报修/调度/设备知识匹配：语音报修解析、智能派单、故障知识图谱、预测性运维</td><td><strong>生产在用</strong>（入选国家卫健委统计信息中心首届医学 AI 大会典型案例）</td><td>院方官网确认案例入选；效果数字来自厂商稿：运维响应“15 分钟→3 分钟自愈”、故障处理时效 +70%、90% 潜在故障提前 4–6 小时拦截、设备故障率 −35%（口径未给分母，“自愈”不可核）。</td><td>院方官网 2025-09-30；厂商稿 2025-11-05<br><span class="ev infer">存在性中 / 效果低</span></td></tr>
+      <tr><td><strong>北京积水潭医院</strong></td><td>一院三区统一纳管与国产化：统一资源管控平台、自动巡检多院区资源池、存储网络 RTT 流量可视化、跨集群热迁移</td><td><strong>生产</strong>（2025-02 启动，2025-07 完成）</td><td>首次“新街口院区巡检提前预警<strong>存储设备性能下降</strong>”；回龙观院区服务器维护时热迁移虚拟机至其他院区，业务不受影响；等保 2.0 达标；核心业务迁移未出现业务中断。<strong>无 AI 算法、无预警提前量、无 RTO/RPO、无卷级对象。</strong></td><td>CHIMA 2026-07-01（院方署名）<br><span class="ev fact">中高</span></td></tr>
+      <tr><td><strong>图卢兹大学医院</strong><br>（法国）</td><td>HIS/PACS/EMR 全闪化 + <strong>DME 存储</strong>：故障预测、资源发放、容量/性能预测、双活可视化</td><td><strong>生产</strong>（POC 后部署）</td><td>设备运行 6 个月后平均读时延 0.8ms、写 0.144ms、数据缩减 4.468:1；<strong>影像调阅 5 秒→1 秒</strong>；影像报告输出 45 分钟→15 分钟；存储时延 −30%、性能 +40%、<strong>运维效率 +30%</strong>；高峰 1 秒挂号、7×24 报告获取。<strong>收益与全闪改造混在一起，不能全归给 DME/AI。</strong></td><td>华为案例页（2022 路径年份）<br><span class="ev infer">中（厂商案例）</span></td></tr>
+      <tr><td><strong>柳州市人民医院</strong></td><td><strong>非 AIOps</strong>：HIS/PACS 全闪 + 免网关跨站点 Active-Active 双活、在线扩容</td><td><strong>生产</strong></td><td>高峰期 HIS 挂号/缴费时延稳定在 1 秒内；<strong>PACS 4 秒完成含 3000+ 小文件的影像调阅</strong>；RPO=0、RTO≈0；影像数据约 5TB/月增长；助力互联互通五乙。无改造前基线。</td><td>华为案例页（具名院方主任引语）<br><span class="ev infer">中</span></td></tr>
+      <tr><td><strong>日本松波综合医院</strong></td><td>AirGap 离线隔离 + WORM 防篡改备份 + Dorado；内置 AI 异常检测；统一可视化</td><td><strong>生产</strong>（部署到上线约几周）</td><td>备份与生产同域“同时被加密”的风险被隔离；恢复速度提升约 <strong>10 倍</strong>，由天级缩短至分钟–小时级，关键系统数小时恢复；实际安全演习数小时恢复且对医疗护理无影响。<strong>未给 RTO/RPO 数值；AI 异常检测仅一句，无准确率/误报。</strong></td><td>华为案例页<br><span class="ev infer">中（厂商案例）</span></td></tr>
+      <tr><td><strong>某三甲医院</strong><br>（深信服，匿名）</td><td>PACS/HIS 影像数据库性能：全闪/混闪分级、Huge Page、NUMA 亲和；数据库智能巡检诊断工具（基线诊断/事件快照/SQL 分析）</td><td><strong>生产</strong>（匿名）</td><td><strong>PACS 查询 4 秒→1 秒</strong>；HIS Oracle 平均 SQL 响应 18ms→13ms（约 28%）；PACS 库大页后 CPU 75%→65%；ESB 并发 3000→4500 TPS；HIS 月结异常<strong>平台没有触发明显告警</strong>，远程接入约 10 分钟定位 TEMP/UNDO 表空间不足并扩 30GB；SLA 99.975%。原文声明不同案例基线不同、不能直接相加。</td><td>IT之家（商业信息转载），2026-11-24<br><span class="ev infer">中低（匿名/软文）</span></td></tr>
+      <tr><td><strong>北京大学肿瘤医院</strong><br>（信息部 衡反修）</td><td><strong>现状基线（非 AIOps）</strong>：机房巡检每日两次、年度运维计划、故障台账</td><td>生产现状</td><td>2021 年至今巡检预警故障 80 次（硬件 64%、软/系统 10%、其他 26%）；检出弱口令 86 项；2020 年因 <strong>DG 服务停机未及时发现</strong>、2021 年因<strong>空间和日志增长造成存储溢满</strong>，才补上同步与容量巡检；“出现问题但巡检结果正常或系统未告警”。</td><td>HIT 专家网 2025-03-20（具名院方演讲整理）<br><span class="ev fact">中高</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">生产状态判定仅依据原文表述；中山、协和的部分效果数字来自供应方或厂商稿，已按可信度降级。医疗行业“智能运维”常与后勤/楼宇 BIM、医工设备运维混用，本表只取 IT/存储基础设施运维。</p>
+
+  <div class="callout">
+    <h4>医疗 AIOps 的真实成熟度：有用、但很窄；证据缺口是“对象链、基线、动作、预算”</h4>
+    <p><strong>① 生产在用，但形态是“信息科工具 + 厂商维保”：</strong>中山/积水潭是统一监控与巡检平台，武汉协和是报修/知识库助手，图卢兹是 DME+全闪，柳州/东方/华西/松波是全闪、双活、防勒索。真正把影像调阅、HIS 时延、RTO/RPO 做上去的是<strong>全闪与双活架构</strong>，不是 AI 模型；中山的自动修复仍是“拟试点”。<strong>② 公开证据的四个硬缺口：</strong>缺“HIS/PACS→数据库→VM→主机→存储端口→卷→池”的对象链（中山的 19 是存储台数，不是卷数）；缺可验收基线（“误报下降 70%”无分母；“5s→1s”与全闪改造同时发生）；缺动作与审计（没有平台下发存储动作、谁批准、结果回读的证据）；缺独立预算（公开采购以维保、容灾、扩容、建设+质保为主）。<strong>③ 结论：医疗客户会为“片子能打开、系统能恢复、评审能过”付钱；不会为“模型准确率”或“坏盘预测”单独立项。</strong></p>
+  </div>
+
+  <div class="grid2">
+    <div class="card"><h4>客户为什么付费（按证据强度）</h4>
+      <ul style="padding-left:18px;margin:6px 0;font-size:13px;color:var(--text-2)">
+        <li><strong>影像“片子能打开”</strong>：图卢兹影像调阅 5s→1s、柳州 4 秒调阅 3000+ 小文件、深信服 PACS 4s→1s——可感知、可测算、临床会投诉，是 AI-1（≥30 起后）/AI-3（影子对账）的入口；DME 已含是前提。</li>
+        <li><strong>核心业务“不停、能接管”</strong>：双活/RPO=0/RTO≈0 是最主流的采购语言；启东市人民医院存储与容灾维保限价 15.8 万元，明确含<strong>生产接管、业务恢复、回切验证</strong>。</li>
+        <li><strong>合规“评审能过、演练能交差”</strong>：电子病历五级、互联互通四甲/五乙、等保 2.0、三甲关键业务 RTO&lt;15 分钟/RPO&lt;10 分钟（东方医院案例引用的规范口径）。</li>
+        <li><strong>新院区/多院区与信创替换</strong>：积水潭一院三区、深信服四大院区、VMware 替代——对应 7.4.4 可复制性（第二院区），不是服务包。</li>
+        <li><strong>备份/防勒索的“可恢复证据”</strong>：松波恢复速度约 10 倍、Synnovis 事件导致配血系统访问受阻——客户要 AirGap/WORM/演练，不是模型准确率。</li>
+      </ul>
+    </div>
+    <div class="card"><h4>什么不能卖 / 三步入法</h4>
+      <p><strong>不能卖：</strong>坏盘预测/自动换盘/无人值守（中山自动修复仍规划；无平台自动下发存储动作证据）；独立 AIOps 平台的模型准确率（基线弱、无分母）；跨厂商根因承诺却不做 CMDB/对象链；把“AI 运维”与后勤 BIM/医工设备运维混卖。</p>
+      <p><strong>三步入法：</strong>① 先做<strong>影像链路只读定界</strong>（检查号→索引库→VM→卷，交付缺测清单与首幅 P95 基线）；② 再做<strong>隔离环境下的恢复/回切演练</strong>（RTO/RPO 实测 + 业务复测）；③ 最后才谈告警降噪与同源隐患清零。验收用业务口径：报告临床可见、改约完成、回切通过，而不是设备告警清除。</p>
+      <p class="foot">来源：CHIMA 2026 案例（中山 2026-05-07、积水潭 2026-07-01）；武汉协和官网 2025-09-30 与厂商稿；华为案例（图卢兹、柳州、松波、上海东方医院、华西、St. Marien）；IT之家/深信服 2026-11-24、2026-11-10；HIT 专家网 2025-03-20；Gateshead NHS、Ascension SEC 10-Q、NHSBT 年报；启东/襄阳/云南中医医院采购文件。完整 URL 见第 9 章。</p>
+  </div>
+    </div>

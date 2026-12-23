@@ -1,0 +1,106 @@
+<section id="dme">
+  <div class="sec-head"><span class="sec-num">07</span><h2>看华为 DME：能力、差距与可落地的专业服务</h2></div>
+  <p class="deck">本章以 iMaster DME 25.1.0 技术白皮书（2026-01-04）、DME IQ 公开页（2026-12-20 查阅）、DataMaster/智能体公开材料（2026-08-18）与公开案例为依据。原则是：<strong>先把 DME 已具备的能力用足，再谈专业服务补位</strong>；不把产品宣传口径当作实测效果，也不把尚未发布的路线图写成交付承诺。</p>
+
+  <h3 id="dme-cap">7.1　DME 能力盘点：底座已经有什么</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:110px">能力域</th><th style="width:120px">组件 / 版本</th><th>公开能力（以官方资料为准）</th><th style="width:64px">证据</th><th style="width:70px">对应 P</th></tr></thead>
+    <tbody>
+      <tr><td><strong>集中纳管</strong></td><td>DME 25.1.0</td><td>纳管华为全系全闪/分布式/备份；第三方存储经插件转换容量、配置、性能、告警；纳管华为/Brocade FC 交换机、IP 交换机、主流服务器及 SUSE/RHEL/AIX/HP-UX 等 OS；单实例 ≤175 台。</td><td><span class="ev fact">官方</span></td><td>P1 · P8</td></tr>
+      <tr><td><strong>拓扑与性能</strong></td><td>DME</td><td>自动生成 E2E 拓扑；SAN/NAS/容器拓扑（Pod→PVC→PV→LUN）；按 I/O 路径同图对比；秒级性能；NAS 吵闹邻居；FC-SAN 定界。智能性能诊断仅覆盖华为存储；5 秒历史需存储侧开启且 DME 不保存。</td><td><span class="ev fact">官方</span></td><td>P1 · P3</td></tr>
+      <tr><td><strong>告警治理</strong></td><td>DME</td><td>告警屏蔽、闪断/振荡、汇聚、相关性、自动确认、重定义；按告警 ID/源/级别/根因父子过滤后 SNMP Trap 北向；与 HCS 协同降低爆炸半径。</td><td><span class="ev fact">官方</span></td><td>P2 · P6</td></tr>
+      <tr><td><strong>健康检查</strong></td><td>DME</td><td>预置 80+ 专家经验；每日关键风险巡检与自定义计划；按告警、性能异常/预警、容量预警扣分的健康分。</td><td><span class="ev fact">官方</span></td><td>P5 · P9</td></tr>
+      <tr><td><strong>预测能力</strong></td><td>DME 25.1.0 / DME IQ</td><td>DME 本地：性能瓶颈提前 14 天、容量提前 1 年、盘健康度 14 天（SSD/NVMe/SATA/SAS/NL-SAS）；“提前 30 天”仅对希捷/日立 SAS HDD；次日动态阈值。DME IQ：硬盘故障 14 天、性能趋势 2 个月、容量趋势 365 天（仅华为存储）。</td><td><span class="ev fact">官方</span></td><td>P3 · P7 · P9</td></tr>
+      <tr><td><strong>容量与优化</strong></td><td>DME</td><td>容量阈值、低负载与可回收识别；冷热分析、跨设备分级、过期与重复清理；负载仿真（24.1 版起，25.1 文档仅见标题）。</td><td><span class="ev fact">官方</span></td><td>P9</td></tr>
+      <tr><td><strong>自动化</strong></td><td>DME</td><td>SLA 资源发放、自动建 Zone；待办任务 + 参数预检 + 低权规划/高权审核；工作流含预检/主流程/异常流程；可调用 Ansible Playbook；API Explorer；配置检查与 FC 配置备份。</td><td><span class="ev fact">官方</span></td><td>P4 · P6</td></tr>
+      <tr><td><strong>开放接口</strong></td><td>DME</td><td>北向 RESTful、SNMP、K8s CSI/Ansible 插件；南向 SSH/SNMP/RESTful；SNMP Trap 上报。P99/P999、队列、重试、UNC 清单与南向白名单未公开。</td><td><span class="ev fact">官方</span></td><td>P1 · P6 · P8</td></tr>
+      <tr><td><strong>智能体</strong></td><td>DataMaster</td><td>运维助手自然语言取证；故障智能体 = 场景匹配 + 资源关联 + 诊断执行，公开材料称覆盖 64% 闪存场景；未覆盖对象/迁移/容灾/备份/AI 存储全局及主机、交换机侧关联排查。优化 Agent 按 SLO 在管理员确认后执行；工作台自定义动作由华为专业服务定义、驻场执行。</td><td><span class="ev fact">官方</span></td><td>P3 · P4 · P7</td></tr>
+      <tr><td><strong>云端服务</strong></td><td>DME IQ</td><td>仅华为存储；Call Home 故障 10 分钟感知、工单跟踪（需绑维保）；远程巡检/诊断/升级；移动 APP；数据上云。</td><td><span class="ev fact">官方</span></td><td>P2 · P5 · P6 · P7</td></tr>
+      <tr><td><strong>原厂服务</strong></td><td>云健康检查 / 提升服务</td><td>云健康检查覆盖 EVS/OBS/SFS，明确不含存储硬件巡检/更换/诊断；提升/护航/驻场有国际站目录价；实体阵列专项服务说明未取得。SmartKit 仅见设计稿，按待证处理；AIDP/OceanProtect/iDRP/Hi-Care 属相邻产品线，不合并计算。</td><td><span class="ev fact">官方</span></td><td>P5 · P9</td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">公开案例（仅作使用方式参照，不作效果承诺）：交通银行 DataMaster 联合署名（单轮问答 90%+、多轮 85%+）；东方证券纳管 3 个数据中心数十台设备、监控 1 小时→5 分钟；İşbank 自动建单 + 双周巡检；IFEU 远程调优 15 分钟恢复。以上均未披露根因准确率、自动执行率与 MTTR。</p>
+
+  <div class="verdict"><b>DME 的真实定位：</b>在华为同构环境里，DME 的“纳管—拓扑—性能—容量—告警—健康检查—预测—开放接口—本地部署”是一条完整底座；<strong>它不是“跨层跨厂商的 AIOps 成品”</strong>。DME 的强项恰好是华为专业服务可以放心依托的底座；DME 的未覆盖区，恰好是专业服务应当补位的边界。</div>
+
+  <h3 id="dme-gap">7.2　DME 与行业头部的差距：差在哪、谁能补</h3>
+  <p class="deck">产品基线：iMaster DME Data Sheet（202603_CN）与 DME 25.1.0 白皮书、DME IQ 产品页（2026-12-22 复核）、DataMaster/AgenticOps 公开博客（2026）；对标 Dell AIOps（2026-01-29）、Pure1（2025）、NetApp Active IQ/Digital Advisor（2025-10-31）、IBM Instana/Turbonomic/Storage Insights、Hitachi VSP 360 等公开材料。结论先说：<strong>差距不在“有没有预测/拓扑”，而在跨层异构深度、证据透明度、变更爆炸半径、流程生态与离线复制；按 16 维判断，DME 1 项领先、3 项接近、9 项部分覆盖、3 项明显落后。</strong>头部友商同样没有解决所有问题，这正是第三方专业服务的共同空白。</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:104px">维度</th><th>DME 现状</th><th style="width:220px">行业标杆（公开可见）</th><th style="width:110px">差距性质</th><th style="width:88px">服务能否补</th></tr></thead>
+    <tbody>
+      <tr><td><strong>可观测深度</strong></td><td>对象到池/卷/端口/盘框；盘序列号/槽位、主机→卷逐跳未公开；1 分钟原始数据存 7 天。</td><td>Pure1 提供 VM→datastore→host→HBA→卷逐跳（仅 vSphere）；NetApp UM 拓扑 + 三选一归因（仅 ONTAP）。</td><td>产品 + 数据</td><td>是：只读旁路采集</td></tr>
+      <tr><td><strong>SAN / 主机 / K8s / 异构</strong></td><td>需 FC 端口 WWN 匹配；容器依赖华为 CSI；NAS 拓扑仅闪存；第三方品牌与深度未公开。</td><td>Pure1/NetApp 仅 vSphere/ONTAP；IBM Spectrum Control 本地多品牌只读。</td><td>产品 + 生态</td><td>是：交换机 CRC/FEC、multipath/lspath、CSI 卷 ID</td></tr>
+      <tr><td><strong>告警降噪</strong></td><td>屏蔽/汇聚/相关性/根因父子；故障智能体按时间窗聚合为“问题”。</td><td>各家均能收敛；未见跨域风暴与自动熔断的完整闭环。</td><td>产品（跨域、限流）</td><td>是：事件回放 + 父子抑制规则；熔断需授权</td></tr>
+      <tr><td><strong>跨层根因</strong></td><td>因果推理 + 知识图谱、智能分析（时延分段/中断/CPU 高/流量）；不含主机与交换机；准确率未公开。</td><td>Dell/NetApp 有归因，准确率均未公开；Pure1 无根因。</td><td>数据 + 产品</td><td>是：同窗对齐 + 证据链 + 盲测</td></tr>
+      <tr><td><strong>变更仿真</strong></td><td>负载仿真（24.1）、待办预检、高低权审核、异常流程；无业务级爆炸半径、无回退演练。</td><td>Pure1 Workload Planner 30 秒粒度；NetApp 升级 C2 无审批/灰度/回退。</td><td>产品</td><td>是：前置闸门状态机 + 回退演练</td></tr>
+      <tr><td><strong>预测白盒 / 精确率</strong></td><td>算法已公开（lasso/岭/随机森林；SVM/ARIMA；sigmoid 健康度&lt;60 判风险）；无客户误报率/漏报率/提前期分布。</td><td>全行业均未公开误报率与提前期分布；厂商“85%”类数字无客户分母。</td><td>数据</td><td>是：影子模式 Precision 对账 + SMART/MAD 证据</td></tr>
+      <tr><td><strong>ITSM / CMDB</strong></td><td>北向 SNMP Trap/RESTful/Ansible/API Explorer；DME IQ 建单需绑维保；ServiceNow 等“原生对接”未见原文。</td><td>Dell API + Webhooks；NetApp 100+ 端点；Pure1 OpenMetrics。</td><td>生态 + 数据</td><td>是：四接口适配器（按现场字段配置）</td></tr>
+      <tr><td><strong>离线隔离</strong></td><td>本地可不出域；DME IQ 可选；DataMaster 可调 MaaS 或客户三方模型；无驻留审计/加密公开。</td><td>Dell/Pure1/NetApp 默认 SaaS 或云遥测；IBM 有本地形态。</td><td>部署形态差异</td><td>是：本地 DME + 离线降级基线</td></tr>
+      <tr><td><strong>多局点复制</strong></td><td>单实例 ≤175 台；多租户；模板化纳管；跨代际字段差异未公开。</td><td>NetApp 30 万套遥测、同业基数对比。</td><td>数据 + 生态</td><td>是：站点差异包 + 仅改配置复制</td></tr>
+      <tr><td><strong>容量成本</strong></td><td>容量 1 年预测、低负载/可回收、冷热；无性能拐点联合预测、无部门账单。</td><td>Pure1 30 秒规划；NetApp 90% 阈值 + 6 个月到期预警；Dell SSD/内存预测。</td><td>产品 + 数据</td><td>是：回测 + 采购日历 + ROI 账单</td></tr>
+      <tr><td><strong>知识运营</strong></td><td>DataMaster 知识库/知识图谱/Skill 库，随版本与 MaaS 周迭代；客户业务日历等知识无注入。</td><td>NetApp 语义检索历史问题；各家客户成功角色。</td><td>生态 + 交付</td><td>是：规则库 + 客户知识运营</td></tr>
+      <tr><td><strong>自动化权限</strong></td><td>优化 Agent C2、故障智能体 C1；权限围栏/爆炸半径/交叉校验/回退为官方“必须建”，现状未披露。</td><td>Pure1 C0；NetApp 升级 C2；Dell 未取得。</td><td>产品（治理）</td><td>是：L1/L2/L3 分级授权与回退</td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">“差距性质”= 产品缺口（DME 自身路线）/ 数据缺口（需要客户现场证据）/ 生态缺口（第三方与流程）/ 交付缺口（靠专业服务）。评级依据公开官方材料，未取得友商内部数据的维度标“未取得”。</p>
+  <div class="callout">
+    <h4>量化判读：16 维里 1 项领先、3 项接近、9 项部分覆盖、3 项明显落后</h4>
+    <p><strong>领先</strong>：离线/本地部署（本地 DME 可不出域，DME IQ 可选，DataMaster 可调 MaaS 或客户模型）。<strong>接近</strong>：异常检测、预测窗口、开放接口。<strong>部分覆盖</strong>：采集广度、拓扑对象链、告警降噪、自动化权限、ITSM/CMDB、容量成本、多租多局点、知识/智能体、历史回放。<strong>明显落后</strong>：根因/因果（性能智能诊断仅支持华为存储，主机/交换机侧未覆盖）、变更影响/仿真（无业务级爆炸半径、无回退演练）、准确率公开度（全行业都未公开误报率/漏报率/提前期分布）。</p>
+    <p><strong>可补位判断</strong>：16 维中约 14 维可由专业服务显著补位，其中约 10 维可做到写进合同的硬验收；4 项属产品路线，服务只能旁路补位、不得作合同承诺（应用层遥测、跨厂商智能体协同、数字孪生/统一语义底座、第三方写操作）。<span class="ev infer">推断</span></p>
+  </div>
+
+  <h4 id="dme-strength">DME 的 7 条真实强项（先释放，不重复收费）</h4>
+  <div class="grid2">
+    <div class="card"><ul style="padding-left:18px;margin:4px 0;font-size:13px;color:var(--text-2)">
+      <li><strong>同构全栈广度与规模</strong>：华为全系闪存/分布式/备份/备份一体机；主机 OS 含 AIX/HP-UX；FC 交换机含 Brocade；单/三/五节点 L1/L2 纳管 16/35、48/105、80/175 台。</li>
+      <li><strong>本地优先、离线可用</strong>：本地部署可不出域；DME IQ 可选；DataMaster 可调 MaaS 或客户三方模型。</li>
+      <li><strong>提前期窗口已公开</strong>：HDD 30 天、SAS-SSD 14 天、SSD 寿命；性能 14 天、容量 1 年、次日动态阈值；DME IQ 14 天 / 2 个月 / 365 天（仅华为存储）。</li>
+      <li><strong>开箱即用的运维零件</strong>：80+ 专家经验、每日巡检、健康分、告警屏蔽/关联/聚合、E2E 拓扑、2 年历史报表、SLA 发放、自动建 Zone、TO-DO、自定义工作流、Ansible、API Explorer。</li>
+    </ul></div>
+    <div class="card"><ul style="padding-left:18px;margin:4px 0;font-size:13px;color:var(--text-2)">
+      <li><strong>华为存储 FC-SAN 智能定界 / NAS 扰邻分析</strong>：同链路多网元同图对比、1-3-5 场景、NAS 多客户端诊断；仅华为存储，不能外推第三方。</li>
+      <li><strong>DataMaster 智能体起点</strong>：Copilot / 故障 Agent / 优化 Agent / 云地协同；知识库 + Skill 库 + 工具库；本地处理、云端周迭代（按许可/版本核）。</li>
+      <li><strong>开放接口与周边产品线</strong>：RESTful / SNMP / Ansible / CSI / API Explorer；SNMP Trap 父子过滤；防勒索集中管理/网存联动、副本批量管理/倒换、备份统一运维、Omni-Dataverse。</li>
+    </ul></div>
+  </div>
+
+  <h4 id="dme-service-gap">AIOps 专业服务能力差距（10 维）：差在“命名—方法—验收—定价”</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:96px">维度</th><th>华为 / DME 现状</th><th style="width:250px">行业做法（公开）</th><th style="width:100px">差距性质</th><th style="width:200px">可产品化机会</th></tr></thead>
+    <tbody>
+      <tr><td><strong>服务目录命名</strong></td><td>Hi-Care、提升服务（性能容量评估、版本管理、重大变更保障）、云健康检查、灾备/演练、驻场/护航；公开目录中<strong>没有以 AIOps 命名、带量化验收的结果型服务包</strong>。</td><td>Dell Optimize for Storage（月度/季度两档，须配 ProSupport）；NetApp SAM（须先有 SupportEdge）；Hitachi EverFlex COD/Consumption/Managed + IT Residency；IBM TLS；Accenture 的 AIOps 服务组合。</td><td>交付（命名化、版本化、验收化）</td><td>把 AI-1–AI-4 命名可报价服务包（固定价/年订阅），每包“四件套 + DoD”；先与已购逐项对照。</td></tr>
+      <tr><td><strong>评估方法</strong></td><td>DME 健康分/巡检是产品内建，不是服务方法；AIOps 成熟度与跨层定界评估方法未见公开。</td><td>Dell Optimize 初始评估（架构图、容量/性能基线、健康评审）；NetApp SAM 按月跟踪最佳实践/工单趋势、按季度规划升级；Accenture“先只读观察、再可逆动作、独立验证后扩权”。</td><td>交付</td><td>成熟度评估 + 基线工具（覆盖率、压缩率、盲测命中率）；只验现状、不打包收益。</td></tr>
+      <tr><td><strong>实施 / 集成</strong></td><td>DME 部署/集成由华为或伙伴实施；跨层异构采集插件、国产 ITSM/CMDB 适配未见标准服务。</td><td>Dell ProDeploy；Accenture（Dynatrace/Splunk/ServiceNow）集成；IBM Expert Labs；Kyndryl 等 SI 集成。</td><td>交付 + 生态</td><td>只读采集扩展包 + 四接口适配器 + 80/20 标准内核；不改 DME 内核。</td></tr>
+      <tr><td><strong>托管运营</strong></td><td>驻场/护航、伙伴主动运维、DME IQ 远程巡检诊断升级（需联网+维保）；跨层证据运营的年订阅目录未见公开。</td><td>Hitachi Managed 7×24（最高档 SLA）；IBM TLS 单一联系点；NetApp SAM 共享式服务人员；Dell Optimize TAM 月/季评审。</td><td>交付</td><td>月度运营订阅（按业务链/站点/受管资源/覆盖时段）；不按告警条数收费；客户可自接。</td></tr>
+      <tr><td><strong>按结果验收</strong></td><td>公开目录以范围/人天/年为主；AIOps 按结果验收条款未见公开。</td><td>Hitachi STaaS 为阵列级 outcome-based SLA；Dell 明文排除迁移/安装/脚本；NetApp TSC 明确不做 ONTAP 主动性能体检；Accenture 强调独立验证业务结果。</td><td>交付（行业共同空白）</td><td>把“盲测 Top-1 ≥85%、压缩 ≥80%、0 悬空单、影子 Precision、第二站 5 工作日”写进合同。</td></tr>
+      <tr><td><strong>合同 / SLA</strong></td><td>Hi-Care 维保 SLA、7×24 原厂支持；AIOps 服务 SLA 未见公开。</td><td>Hitachi SLA-backed availability/performance/security/sustainability；Dell ProSupport；NetApp SupportEdge；IBM TLS；合同普遍把“建议”与“执行”切开。</td><td>交付</td><td>区分“交付 SLA / 证据 SLA / 业务 SLA”；不签业务恢复目标。</td></tr>
+      <tr><td><strong>定价模式</strong></td><td>提升/护航/驻场有国际站目录价；AIOps 按业务链/按结果定价目录未见公开。</td><td>订阅/消费：Dell APEX、NetApp Keystone、Hitachi EverFlex/STaaS、HPE GreenLake；TAM/SAM 年费；价格多不公开、计费结构公开。</td><td>交付（商业化包装）</td><td>首站里程碑 + 年订阅；按站点/业务链/受管资源；与维保/人天对照。</td></tr>
+      <tr><td><strong>伙伴生态</strong></td><td>伙伴主动运维与伙伴纳管；DME IQ 服务商模式（Informática Feu 案例：约 90% 华为设备上云、30+ 客户健康检查）。</td><td>Hitachi STaaS 伙伴可嵌入标准化/定制服务；Dell 伙伴网络；Accenture/Kyndryl 等大型 SI 提供 AIOps 托管。</td><td>生态</td><td>伙伴交付套件（SOP/DoD/工具）+ 认证 + 分润；总部版本化内核，现场只改配置。</td></tr>
+      <tr><td><strong>驻场能力</strong></td><td>驻场服务（国际站目录价）；DataMaster 工作台自定义动作由华为专业服务定义、驻场执行（待核）。</td><td>Dell Optimize 月度档每年含 1 次现场；Hitachi IT Residency；IBM；Accenture 现场/离岸组合。</td><td>交付</td><td>驻场 + 远程混合；驻场守“最后一段责任链”（证据、审批、回退）。</td></tr>
+      <tr><td><strong>离线交付</strong></td><td>本地 DME 可不出域；DME IQ 可选；DataMaster 调 MaaS 或客户模型；DME IQ Local 未见公开一手页（待核）。</td><td>Dell/Pure/NetApp 默认 SaaS 或云遥测；IBM Spectrum Control 本地多品牌只读；Hitachi Clear Sight 为 as-a-service。</td><td>华为结构性优势（不是差距）</td><td>把“隔离网内可完整交付”写进合同：本地 DME + 离线脚本 + 客户模型。</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout warn">
+    <h4>服务差距的三个结论</h4>
+    <p><strong>① 差距最大不在“有无服务”，而在“命名—方法—验收—定价”的产品化。</strong>行业至少 3 家有命名的结果型服务目录（Dell Optimize、NetApp SAM、Hitachi EverFlex-Managed），但同样避开“根因准确率 SLA”和“代客户执行”；华为有维保/提升/云健康检查/驻场，但公开目录里没有以 AIOps 命名、带量化验收的服务包 <span class="ev infer">推断</span>。</p>
+    <p><strong>② 中国客户采购习惯是“分科目买”。</strong>维保、月巡检、季度性能分析、微码变更、演练、驻场分列（中信银行、兴业银行、中国外汇交易中心等采购公告）；AIOps 服务必须映射到既有科目与人天口径，否则一线无法立项。</p>
+    <p><strong>③ 华为的相对优势是“离线可交付 + 本地优先 + 伙伴 MSP 模式”。</strong>Dell/Pure/NetApp 多为云优先设计，Hitachi Clear Sight 为 as-a-service；把“隔离网内可完整交付”写进合同，是对云遥测派的真正差异。</p>
+  </div>
+
+  <h3 id="dme-boundary">7.3　边界：哪些不收费、哪些可收费、哪些不承诺</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:150px">类别</th><th>内容</th><th style="width:230px">商务处理</th></tr></thead>
+    <tbody>
+      <tr><td><strong>DME 已具备<br>（先释放，不重复收费）</strong></td><td>纳管/台账/搜索/拓扑；告警屏蔽、汇聚、根因父子；80+ 检查、每日巡检、健康分；性能 14 天 / 容量 1 年 / 盘 14–30 天 / 次日阈值；低负载、可回收、冷热；SLA 发放、Zone、待办预检、工作流、Ansible；故障智能体（公开称覆盖 64% 闪存场景）；运维助手；副本/双活/快照/防勒索；2 年指标报表。</td><td>先核订单、许可（L1–L10）、维保附件与版本；在许可与随版本能力内免费释放，作为销售入口。</td></tr>
+      <tr><td><strong>明确缺口<br>（可收费）</strong></td><td>跨层/异构只读补采与指标字典；跨品牌对象链与同一事件时间线；跨域风暴收敛与 QoS 熔断设计；变更爆炸半径与前置闸门；预测影子精确率对账与白盒证据；离线降级与本地知识；ITSM/CMDB 双向适配；多局点站点差异包；容量—性能联合规划与成本分摊/僵尸卷回收；规则库与知识运营；具名交付与业务签收。</td><td>合同外增量；须客户书面授权；按业务链/场景/站点/年订阅计价；与已购维保/驻场范围逐项对照。</td></tr>
+      <tr><td><strong>产品路线<br>（不承诺）</strong></td><td>主机/交换机侧关联排查（25.1 明确未覆盖）；跨厂商智能体协同（官方“早期探索”）；数字孪生仿真与因果图谱（官方“方向”）；权限围栏/爆炸半径/交叉校验/可熔断（官方“必须建”）；对象/迁移/容灾/备份/AI 存储全局场景；第三方存储写操作（插件依赖接口开放度）；统一存储语义数据底座。</td><td>只出前置检查单与建议，执行交原厂或客户；不写入合同承诺“自动闭环”。</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout red">
+    <h4>客户沟通红线：这 5 句话不能说错</h4>
+    <p><strong>① DataMaster“全链路运维自动化闭环”是 Data Sheet 口径；</strong>官方博客自承仍需权限围栏、爆炸半径、交叉校验、可熔断，跨域/跨厂商协同仍是“早期探索”——不能承诺无人值守闭环。</p>
+    <p><strong>② “故障处理周期缩短 90%”与“1-3-5”是场景说明，</strong>且 1-3-5 仅限华为 FC-SAN——不外推到第三方、主机或应用恢复。</p>
+    <p><strong>③ 交行“单轮 90%+/多轮 85%+”是问答准确率，</strong>不是根因准确率——不得写成定界准确率。</p>
+    <p><strong>④ DME IQ “14 天 / 2 个月 / 365 天”是预测窗口，</strong>不是精确率或有效提前期；公开材料均无客户分母，且 NVMe 寿命预测≠14 天故障预测。</p>
+    <p><strong>⑤ 华为同构 + 第三方混合时，</strong>可承诺“统一视图与跨系统关联”，不把第三方设备纳入 FC-SAN 定位时限承诺；第三方写操作只出前置检查单与建议，执行交原厂或人工。</p>
+  </div>

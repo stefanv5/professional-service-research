@@ -1,0 +1,116 @@
+total 115
+2026-12-16 IDC Survey: Price Increases Will Absorb About 40% of Enterprise 2027 Technology Budget Growth
+2026-12-10 IDC Releases 2027 Global Semiconductor Industry Predictions
+2026-12-10 IDC公布2027全球半導體產業趨勢預測
+2026-12-10 Worldwide Server Market Revenue Nearly Doubles to a Record $227.6 Billion in Q3 2026 as AI Infrastructure Investment Acc
+2026-12-10 Worldwide External Enterprise Storage Systems Market Grows 39.8% in Q3 2026, Marking a Third Consecutive Quarter of Acce
+2026-12-07 IDC公布2026年台灣ICT產業趨勢預測
+2026-12-03 Label Printing Shipments Hold at $332 Million Despite Global Economic Uncertainty
+2026-11-20 IDC FutureScape预测论坛：AI不是加法，而是“重写”
+2026-11-19 40% of New AI Spend at China’s Largest Enterprises Will Require Proven Outcomes
+2026-11-17 India’s Smartphone Shipments Fall 23.3% in Q3 2026 as Thin Festive Offers Meet Record Prices
+2026-11-13 9% to 50% by 2029: The AI-First Pivot Rewrites Everything at Once
+2026-11-09 Asia/Pacific* AI infrastructure Spending to Nearly Double to US$32 Billion by 2030, Growing at a 14.3% CAGR, as AI Moves
+2026-11-05 Higher Energy Costs Will Push Telecom Operators to Raise Prices, Lifting Global Services Revenue to $1.585 Trillion in 2
+2026-11-03 IDC FutureScape 2027年度预测：2029年，60%的企业多数业务流程将AI优先，2026年仅为13%
+2026-11-02 North American IT Distribution Revenue Hits Record $28.9 Billion in 3Q26, up 29.2% Year Over Year
+2026-11-02 IDC Research Names Lisa Nadler Chief People Officer 
+2026-10-29 第11届2026 IDC中国CIO峰会圆满落幕，未来企业大奖——卓越奖荣耀揭晓！
+2026-10-27 IDC FutureScape 2027 Predicts 60% of Enterprises Will Run a Majority of Their Business Processes AI-first by 2029, up fr
+2026-10-15 Global Smartphone Shipments Drop Record High of 22% in Q3 2026 as the Memory Crisis Hits Hard, According to IDC
+2026-10-14 Rising Component Costs Push Smartphone Prices Higher: China Shipments Down 15.4% in Q3 as Huawei Bucks the Trend
+2026-10-13 成本推高售价，Q3中国手机出货跌15.4%，华为逆势增长
+2026-10-08 PC Market Woes Continue: Shipments Fall 20.1% in Q3 2026 as Pull-In Hangover and Supply Constraints Bite
+2026-10-08 IDC、テクノロジーリーダー向けAIプラットフォーム「IDC Quanta」を発表――AI時代に向け、企業の意思決定を加速し、投資の将来性を確保
+2026-10-07 IDC empowers Technology Leaders with IDC Quanta, an AI platform that accelerates enterprise decisions and future-proofs 
+2026-10-05 OEM-Refurbished MFP and Printer Demand Grows 14.5% in 2026H1 Despite a Global Energy Price Shock
+2026-09-29 2026年 IDC Future Enterprise Awards &#8211; Best in Artificial and Generative Intelligence の国内受賞者を発表
+2026-09-23 暑促带动云台相机热销，26Q2全球手持智能相机出货量同比增长57%创新高
+2026-09-17 Asia/Pacific AI and GenAI Spending to Reach $555 Billion by 2030 as Enterprises Scale AI Beyond Pilots: IDC
+2026-09-17 European AI Spending on Track for $470 Billion by 2030 as Agentic AI Widens the Divide Between Western and Central &amp;
+2026-09-10 Worldwide External Enterprise Storage Systems Market Grows 33.6% in the Second Quarter of 2026, Extending Its Strongest 
+2026-09-10 Worldwide Server Market Revenue Hits Record $166.3 Billion in the Second Quarter of 2026 as AI Infrastructure Investment
+2026-09-10 2026 IDC FinTech Rankings: Top Firms Grew Financial-Services Revenue 20% in 2025, Nearly Double Overall IT Spend Growth
+2026-09-09 AI加速进入经营全链路，135亿元零售云市场迎来全新价值坐标—— IDC最新零售云报告发布
+2026-09-08 Ink Tank Growth a Bright Spot in Q2, as Worldwide Hardcopy Peripherals Decline Overall
+2026-09-08 IDC Appoints AI Marketing Veteran Avi Bhagtani as Chief Marketing Officer 
+2026-09-08 India's Smart Wearable Shipments Fall 7.4% in Q2 2026 As Premiumisation Drives Record 8.8% YoY ASP Growth to US$21.0
+2026-09-01 India's Tablet Market Rises 3.4% YoY in Q2 2026 to 1.1 Million Units, Says IDC
+2026-09-01 India's PC Market Grows 12.1% YoY in Q2 2026 as Channel Stocking and Enterprise Demand Sustain Momentum
+2026-08-31 中国AI基础数据服务市场规模达62.62亿元，头部厂商格局初显
+2026-08-25 India’s Enterprise Infrastructure* Market Surges 30% YoY as AI Investment and Rising Component Costs Fuel Growth
+2026-08-24 【重磅】2026 IDC中国“人工智能创新奖”揭晓 | 人工智能与数据峰会圆满里程
+2026-08-12 IDC Names 2026 CIO Awards Canada Winners, Recognizing Five Years of Digital Transformation Leadership 
+2026-08-11 India's Smartphone Shipments Fall 11.1% in Q2 2026 Amid Deepening Memory Chip Shortage
+2026-08-10 从200万到500万：智能体从概念走向规模化落地，企业级AI平台的“六层全栈架构”
+2026-08-04 IDC首次发布中国外骨骼市场份额报告：医疗稳守基本盘，消费冲击量，行业探新路
+2026-07-31 IDC AI行业云系列报告发布：AI游戏云，开启游戏工业化新篇章
+2026-07-27 IDC最新跟踪报告：中国混合云市场首次突破千亿，增长逻辑已从通算扩容转向AI就绪能力
+2026-07-27 IDC：二季度中国智能手机市场延续小幅下滑，头部厂商表现亮眼
+2026-07-20 IDC最新报告：医院核心业务系统市场规模破100亿大关，智能体与医共体成为“十五五”时期新增长极
+2026-07-20 IDC最新报告：揭秘金融生成式AI规模化卡点，端到端落地能力决定胜负
+2026-07-14 ​​​ IDC最新数据——2026Q2全球智能手机出货量下滑6.7%，内存危机导致市场两极分化
+2026-07-13 Global Smartphone Shipments Fall 6.7% in Q2 2026 as the Memory Crisis Splits the Market in Two, according to IDC 
+2026-07-08 PC Market Runs Low on RAM to Grow: Shipments Decline 4.9% as Memory Crunch Bites, according to IDC. 
+2026-07-07 IDC、テクノロジーインテリジェンスと企業の実行力の間のギャップを埋める「IDC Quanta™」を発表
+2026-07-07 IDC Launches IDC Quanta™ to Close the Gap Between Tech Intelligence and Enterprise Execution  
+2026-06-30 한국 IDC, 2025년 국내 태블릿 시장 268만대 출하… 프리미엄 시장 확대로 수익성 개선 노력
+2026-06-22 한국 IDC, 2026년 1분기 국내 스마트폰 시장 378만대 출하하며 전년 대비 0.5% 역성장
+2026-06-15 Worldwide External Enterprise Storage Systems Market Accelerates to 22.7% Growth in the First Quarter of 2026, Driven by
+2026-06-15 Worldwide Server Market Revenue Surpasses $122 Billion in the First Quarter of 2026, Driven by AI Infrastructure Demand,
+2026-06-15 IDC首发智能体开发平台市场份额报告——私有化初具规模，公有云商业化起步
+2026-06-10 IDC Strengthens Its C-Suite as It Enters a New Phase of Accelerated Growth
+2026-05-29 IDC趋势论坛：全球AI超级周期开启，中国领先优势日益扩大
+2026-05-21 China Is Leading the AI Supercycle — and the Distance Is Growing
+2026-05-12 国内ソフトウェア開発・運用におけるAI活用 ユーザー動向調査の結果を発表
+2026-05-11 Global Telecom Services Market Navigates Near-Term Headwinds as Satellite Broadband Signals Stronger Mid-Term Growth
+2026-04-27 IDC首发金融行业生成式AI市场全景图谱：中国市场规模将突破445亿元
+2026-04-14 Samsung and Apple Grew in Q1 2026 as Global Smartphone Shipments Decline 4.1% amid memory constraints, according to IDC
+2026-04-13 IDC: Asia/Pacific AI and GenAI Spending to Reach $370 Billion by 2029, Growing 5x
+2026-04-09 IDC Highlights New AI Research at Directions 2026 on Economic Impact, Agentic Buyers, and the Rise of AI Agents 
+2026-04-08 PC Market Enters Volatile Year with Confidence, Recording Another Quarter of Positive Growth, according to IDC
+2026-04-08 IDC Defines the Next Era of Technology Intelligence with the Introduction of IDC Quanta™ at Directions 2026 
+2026-04-07 IDC最新报告：掲示中国金融行业大模型及智能体市场六大洞察
+2026-04-03 European AI Spending to Reach $290 Billion by 2029, Driven by Banking, Software, and Agentic AI Adoption
+2026-04-01 IDC作为首批会员加入世界数据组织 共绘全球数字治理新蓝图
+2026-03-30 ICT Spend in Asia/Pacific* to Reach $647 billion in 2026
+2026-03-30 IDC：AI算力擴張帶動製造全面升溫，2026年晶圓代工2.0市場規模預估突破3,600億美元，年成長17%
+2026-03-30 IDC: AI Compute Boom Propels Foundry 2.0 Market to USD 360 billion, Up 17% in 2026
+2026-03-24 Asia/Pacific* PC Market Grew 11.6% in 2025, Supply Constraints and Pricing Pressures Expected to Impact 2026 
+2026-03-23 XR Market Grew 44.4% in 2025 as Smart Glasses Redefine the Category 
+2026-03-23 IDC最新研究报告：2025年全球手持智能相机出货量猛增83%，未来五年复合增长率接近20%
+2026-03-19 한국IDC, 2025년 국내 PC 458만대 출하, 전년 대비 3.3% 감소
+2026-03-17 国内地域金融機関／地方自治体の2026年最新IT支出動向を発表～高市政権下においても地方創生施策を牽引～
+2026-03-17 国内AI／データプラットフォームソフトウェア市場予測をIDCが発表～AIエージェント活用への進化が市場成長を牽引～～
+2026-03-13 Le infrastrutture per l’AI in una nuova fase di espansione globale
+2026-03-12 Worldwide External Enterprise Storage Systems Market closed with a solid 3.9% year over year growth in revenue, accordin
+2026-03-12 Worldwide Server Market finished 2025 with an all-time record of 444 billion dollars revenue, according to IDC
+2026-03-12 IDC Cuts 2026 PC Outlook to -11.3% as Memory Shortages and Supply Chain Disruptions Persist Into 2027 
+2026-03-12 2026年、AIとセキュリティ投資は不確実な経済環境でも優先・維持されるIT領域 ～国内と世界の企業のIT投資における予算動向比較調査を発表～
+2026-03-12 国内パブリッククラウドサービス市場予測をIDCが発表 ～高い成長を継続し、2030年に10兆円規模に ～
+2026-03-11 IDC: Consumer Tablet Shipments Grow 19.7% in 2025, While Delays in Manifesto Deals Weigh on Overall Market
+2026-03-09 国内ITサービス市場予測を発表 ～データ・AI活用を含むデジタルビジネス化への支出が牽引し、2030年に10兆円を超える規模へ拡大～
+2026-03-05 IDC: India’s PC Market Records Its Strongest-Ever Year, Shipping 15.9 Million Units in 2025
+2026-03-04 Global Public Cloud Spending to Surpass $1 Trillion in 2026, Driven by PaaS and AI Platform Adoption 
+2026-03-03 Global Security Spend to Exceed $300 Billion in 2026 as the Adoption of AI-Driven Security Platforms Gains Momentum 
+2026-03-02 IDC: India’s Wearables Market Declines 4.0% to 114 Million Units in 2025 as Smartwatch Shipments Fall 17.6%
+2026-02-26 Worldwide Smartphone Market to Decline 13% in 2026, Marking the Largest Drop Ever Due to the Memory Shortage Crisis, acc
+2026-02-26 Edge Computing Global Spending to Grow at 15%, reaching $450 Billion by 2029
+2026-02-24 Global ICT Spend to Reach $4 Trillion in 2026, Driven by Accelerated AI Platform Investments in Aerospace and Defense 
+2026-02-16 IDC: India Smartphone Market Flat at 152 Million Units in 2025, With 2026 Volumes Expected to Fall
+2026-02-13 3376万台！2025中国平板市场双位数增长，背后是“国补”与换机的双重推力
+2026-02-10 国内ITモダナイゼーションサービス市場予測を発表 ～大・中堅企業の約8割がレガシーシステムを保有、ITモダナイゼーションサービス市場は2030年にかけ年間平均成長率10％で拡大～
+2026-02-10 先進企業の取材から見えたデジタル変革を定着させる「企業風土／組織文化」の共通点 ～国内企業における組織文化変革の課題と実践～
+2026-02-09 人形机器人规模化元年已至，中国厂商抢占先发优势
+2026-02-05 AI Infrastructure Spending Reached a Record $86B in Q3 2025, According to IDC
+2026-01-27 IT Distribution Revenues Reached a Record $24.3B in Q4 2025, according to IDC 
+2026-01-22 IDC Appoints Lorenzo Larini as Chief Executive Officer
+2026-01-20 2025年中国智能手机市场出货维稳，Huawei重登榜首
+2026-01-19 Almost 90% of India’s Server Demand Concentrated in West and South, as Tier II and Tier III Cities Drive Next Wave of Di
+2026-01-15 国内IT市場産業分野別／従業員規模別／地域別2026年最新予測を発表～2026年も大企業中心にIT支出は堅調に拡大～
+2026-01-15 国内ローカル5G市場予測を発表
+2026-01-14 IDC: China Smartphone Market Declined 0.8% in 4Q25, With Apple Reclaiming the Top Spot with Double-Digit Growth
+2026-01-13 Worldwide Smartphone Market Grows 2.3% in Q4 2025, Driven by Strong Performances from Samsung and Apple, according to ID
+2026-01-12 2025 Holiday PC Shipments Exceed Expectations as Vendors Accelerate Inventory Purchases Amid Supply Concerns
+2026-01-12 IDC：新品密集迭代，2025年前三季度全球腕戴设备市场同比增长10%
+2026-01-12 IDC：进入新品密集发布期，三季度中国智能眼镜市场出货量持续攀升

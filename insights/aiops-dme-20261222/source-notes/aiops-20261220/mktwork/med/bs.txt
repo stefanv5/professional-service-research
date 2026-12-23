@@ -1,0 +1,9 @@
+10
+什么是AIOps？AIOps有什么特点和价值？ - 华为 | https://info.support.huawei.com/info-finder/encyclopedia/zh/AIOps.html
+智能运维_百度百科 | https://baike.baidu.com/item/智能运维/57933759
+智慧运维（智能运维模式）_百度百科 | https://baike.baidu.com/item/智慧运维/68613375
+智能运维AIOps实战教程（非常详细），技术架构与落地实践 ... | https://blog.csdn.net/m0_59164520/article/details/158621404
+2026年运维方向深度分析报告 - 知乎 | https://zhuanlan.zhihu.com/p/2006421279176138854
+什么是智能运维 AIOps (智能运维平台)?| IBM | https://www.ibm.com/cn-zh/think/topics/aiops
+全域智能运维平台 STAROps - 阿里云 | https://www.aliyun.com/product/starops
+智能运维（AIOps）实战 | AI Insights | https://ming-h.github.io/ai-insights/series/series_9_ai_applications/082-智能运维aiops实战/

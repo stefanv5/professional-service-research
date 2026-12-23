@@ -1,0 +1,71 @@
+<section id="rivals">
+  <div class="sec-head"><span class="sec-num">06</span><h2>看友商：不是“有没有存储服务”，而是“有没有 AIOps 专业服务、怎么做”</h2></div>
+  <p class="deck">上一版把“存储专业服务”铺得太宽。这一版把问题收窄：每家存储/云厂商<strong>到底有没有以 AIOps 命名的专业服务？服务名是什么？交付模式是什么？有没有公开价值证据？</strong>结论先行：<strong>头部存储厂商都有很强的 AIOps 平台与遥测，但公开服务目录里几乎没有“命名化的 AIOps 专业服务”；真正把“评估→架构→实施→托管”做成服务链的是 IBM Consulting、Kyndryl、Wipro、Cognizant 等 SI/咨询侧。</strong>华为 DME 在“命名 AIOps 专业服务”上与存储友商同档，机会在于把 AI-1–AI-4 做成有名字、有验收、有合同条款的服务包。</p>
+
+  <h3 id="rivals-map">6.1　谁有明确命名的 AIOps 专业服务</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:82px">厂商</th><th style="width:140px">AIOps 产品 / 平台</th><th style="width:210px">明确命名的 AIOps 专业服务</th><th style="width:120px">交付模式</th><th style="width:100px">是否绑定许可/维保</th><th style="width:170px">公开价值证据</th><th style="width:60px">证据</th></tr></thead>
+    <tbody>
+      <tr><td><strong>IBM</strong></td><td>Instana、Turbonomic、Storage Insights、IBM Consulting AIOps 资产</td><td><strong>有</strong>：IBM Consulting <strong>IBM AIOps services</strong>，含 Foundation（DevOps/IT 自动化/AIOps readiness）、AI-first ITSM、可观测/事件关联与跨域关联、IT value stream intelligence、Agentic AIOps deployment/governance/operations 五个能力。</td><td>咨询 + 实施 + 运营；基于客户现有 ITSM/可观测/自动化“增强而非替换”；资产化交付</td><td>不强制绑定自家许可；可跨平台</td><td>Heineken、Oregon OIS、neoleap 案例；Everest Group AMS PEAK Matrix 2026 引用；未给统一 ROI 数字</td><td>官方</td></tr>
+      <tr><td><strong>Dell</strong></td><td>Dell AIOps（CloudIQ 能力）、Infrastructure Analytics</td><td><strong>未见公开命名的 AIOps 专业服务</strong>。有 ProConsult（顾问）、<strong>Optimize for Storage</strong>（季度/月度两档评审）、ProSupport/ProDeploy、APEX/Managed Services。</td><td>远程遥测 + 顾问项目 + 订阅/托管；Optimize 有默认季度/月度档</td><td><strong>是</strong>：Optimize 须配 ProSupport；合同明文排除迁移、安装与脚本服务，切换测试另约</td><td>技术说明：按星期/小时学习容量性能、光模块失效预测（周/月/季）；Optimize 为条款级证据（2020 版，仅作参照）</td><td>条款/文档</td></tr>
+      <tr><td><strong>NetApp</strong></td><td>Active IQ / Digital Advisor、ONTAP、Data Infrastructure Insights（SAN Analyzer）</td><td><strong>未见公开命名的 AIOps 专业服务</strong>。有 <strong>Support Account Manager（SAM）</strong>、Professional Services、Keystone STaaS。</td><td>远程/共享支持 + 顾问 + 订阅</td><td><strong>是</strong>：SAM 须先有 SupportEdge；官方 KB 明确 TSC 不做 ONTAP 主动性能健康检查</td><td>Digital Advisor 90% 容量阈值、半年到期提醒（管理阈值，非模型准确率）；SAM 按月/季人工评审</td><td>官方</td></tr>
+      <tr><td><strong>Pure Storage</strong></td><td>Pure1（Meta / Workload Planner）、Evergreen</td><td><strong>未见公开命名的 AIOps 专业服务</strong>。有 Professional Services、Evergreen//One、Storage as a Service。</td><td>SaaS 遥测 + 订阅 + 托管</td><td>遥测随产品/维保；PS 另购</td><td>Pure1 Meta 已知问题指纹匹配→自动建单；Workload Planner 情景模拟（非生产实测）</td><td>官方（2025）</td></tr>
+      <tr><td><strong>HPE</strong></td><td>InfoSight、OpsRamp、GreenLake、Compute Ops Management</td><td><strong>本轮未核实</strong>（hpe.com 返回 Incapsula）；<strong>未见公开命名的 AIOps 专业服务页</strong>。</td><td>云遥测 + 消费订阅 + 顾问（据既有材料）</td><td>未核实</td><td>未核实</td><td>未核实</td></tr>
+      <tr><td><strong>Hitachi Vantara</strong></td><td><strong>VSP 360 AIOps</strong>、VSP 360 Clear Sight（AIOps 可观测，SaaS 化）、Ops Center</td><td><strong>无 AIOps 命名的独立服务</strong>。有 Professional Services 三档（Consulting / Implementation / Operations Management）与 <strong>Services Operations Management（SOM）</strong>（含备份/恢复/DR run 服务）。</td><td>顾问 + 实施 + 托管/run 服务；Clear Sight 可 as-a-service</td><td>SOM 属服务订阅；AIOps 能力在 VSP 360/Clear Sight 平台内</td><td>产品/方案话术（异常检测、预测、容量规划），无量化效果口径</td><td>官方</td></tr>
+      <tr><td><strong>华为</strong></td><td>iMaster DME / DME IQ、DataMaster</td><td><strong>未见以“AIOps 专业服务”命名的服务</strong>。有 Hi-Care、性能容量评估/版本管理/重大变更保障、灾备演练、<strong>Co-Ops</strong>、<strong>Co-Care</strong>、伙伴主动运维。</td><td>本地/离线为主 + 可选云协同 + 伙伴；专业服务另购</td><td><strong>是</strong>：DME IQ 的 7×24/Call Home/工单跟踪页面明示需绑定维保服务</td><td>DME IQ 页面：硬盘故障提前 14 天、性能 2 个月、容量 365 天；Call Home 10 分钟感知、“响应时效性提升 90%+”（营销口径）；交行 DataMaster 问答准确率 &gt;90%</td><td>官方+案例</td></tr>
+      <tr><td><strong>Kyndryl</strong></td><td>Kyndryl Bridge（AI 驱动开放平台）、Modern Operations</td><td><strong>未见“AIOps 专业服务”命名</strong>；有 <strong>Modern Operations</strong>、Agentic Managed、Platform Engineering / FinOps / SIAM。</td><td>托管运营 + 咨询 + 平台订阅；平台中立；跨多厂商</td><td>不与存储许可绑定</td><td>2026-05：1,400 客户在用 Bridge；每月 1,600 万条 AI 洞察；事件最多降 50%；年化客户节省 30 亿美元；“部分客户关键生产中断降 90%+”</td><td>官方新闻（营销口径）</td></tr>
+      <tr><td><strong>Wipro</strong></td><td>Wipro AIOps（自有 Applied Observability Automation, AOA 框架）、HOLMES、与 Moogsoft 合作</td><td><strong>有</strong>：Wipro AIOps 服务；含 <strong>Observability Maturity Assessment（OMA）</strong>（成熟度评估）。</td><td>咨询 + 实施 + AMS/托管（Next-Gen AMS）</td><td>工具中立 + 伙伴（Moogsoft/Dynatrace/Splunk）</td><td>未给量化结果</td><td>官方</td></tr>
+      <tr><td><strong>Cognizant</strong></td><td>Cognizant Neuro® IT Operations</td><td><strong>有</strong>：<strong>Cognizant Resilient IT Operations</strong>（AI 驱动运维方案，3S：Self-serve / Self-heal / Self-adapt）。</td><td>咨询 + 平台 + 托管运营</td><td>平台自有（Neuro）+ 客户现有工具</td><td>案例口径：重大事件 MTTR −40%；覆盖 +30%；45% 自助可观测；效率 +30%；零售 AIOps 事件关联降噪 90%</td><td>官方案例（营销口径）</td></tr>
+      <tr><td><strong>Dynatrace</strong></td><td>Dynatrace AIOps 平台（Davis、Grail 等）</td><td><strong>有</strong>：Dynatrace Professional Services，命名交付物包括 Velocity Services、Logs Migration Service、Roadmap &amp; Strategy、Architecture Services、Program Management；三条线 Implement &amp; onboard / Integrate &amp; optimize / Enable &amp; adopt。</td><td>远程/现场顾问项目 + 订阅（Dynatrace ONE）+ 培训</td><td>强绑自家平台</td><td>TD Bank 案例“客户不满减少 60%”；Forrester Wave AIOps Q4 2026 最高分（营销口径）</td><td>官方</td></tr>
+      <tr><td><strong>Accenture</strong></td><td>智能运营/AIOps 解决方案（Dynatrace、Splunk 联合方案）</td><td><strong>未见单一命名的 AIOps 专业服务</strong>；AIOps 嵌在 Intelligent Operations / Managed Services 与生态联合方案中。</td><td>咨询 + 集成 + 托管（项目/T&amp;M）</td><td>工具中立，绑定生态伙伴（Dynatrace/Splunk/ServiceNow）</td><td>方案文档未给对照组业务改善数字</td><td>方案 PDF</td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">“明确命名”指厂商官网/服务说明中出现独立 AIOps 服务名称，或服务目录中有明确 AIOps 交付物；仅产品功能（遥测、预测、告警）不算专业服务。HPE/ServiceNow/TCS/Infosys 等因站点不可达或未取得服务页，标“本轮未核实”。来源见第 9 章 H 节。</p>
+
+  <h3 id="rivals-layers">6.2　四种做法：存量厂商在哪一层，SI 在哪一层</h3>
+  <div class="grid2">
+    <div class="card"><h4>① 产品 + 支持（无独立 AIOps 专业服务）</h4><p><strong>NetApp</strong>（SAM 共享服务 + Digital Advisor，须 SupportEdge）、<strong>Pure</strong>（Pure1 + PS/订阅）、<strong>华为</strong>（DME/DME IQ + 维保 + 伙伴）、<strong>Dell 的一部分</strong>（Optimize for Storage 是产品与维保的延伸，合同排除迁移/安装/脚本）。共同点：价值主要是“平台遥测 + 主动支持 + 容量/到期提醒”，与维保/订阅强绑定。</p></div>
+    <div class="card"><h4>② 产品 + 实施服务（服务是平台落地的延伸）</h4><p><strong>Dynatrace Professional Services</strong>（Roadmap/Architecture/Migration/Program Management/Enablement，强绑自家平台）、<strong>Hitachi</strong>（VSP 360 AIOps/Clear Sight + Consulting/Implementation + SOM）、<strong>IBM 的一部分</strong>（增强既有 ITSM/可观测栈）。特征：评估→架构→实施→赋能，服务随平台许可走，SLA 停在阵列/平台层。</p></div>
+    <div class="card"><h4>③ 真正的 AIOps 咨询/托管（服务本身是商品）</h4><p><strong>IBM Consulting AIOps services</strong>（readiness + 跨域关联 + 价值流 + agentic 治理，资产化、跨平台）、<strong>Cognizant Resilient IT Operations</strong>（3S + Neuro + 托管）、<strong>Wipro AIOps</strong>（AOA + OMA 成熟度评估 + AMS）、<strong>Kyndryl Modern Operations / Bridge</strong>（平台中立、跨多厂商）、<strong>Capgemini AI-powered IT</strong>（并入 ADM/托管）。以“运营结果”×订阅/托管计价，可跨客户现有工具链，不依附某一家存储许可。</p></div>
+    <div class="card"><h4>④ 生态型平台</h4><p><strong>Dynatrace、BigPanda、ServiceNow</strong> 等：平台 + 伙伴/PS 生态；“专业服务”高度绑定自家平台，不提供独立于平台的存储 AIOps 咨询。<strong>空白点：没有一家把“跨厂商存储 + SAN/主机/K8s + 本地自定义 ITSM/CMDB + 物理隔离/多局点复制”做成标准服务包并公开验收口径。</strong></p></div>
+  </div>
+
+  <h3 id="rivals-common">6.3　行业共同规律：存储厂商卖“平台名 + 支持等级”，SI 卖“运维方案名 + 平台”</h3>
+  <div class="callout">
+    <p><strong>① 命名规律：</strong>存储五强（Dell/NetApp/Pure/HPE/Hitachi）公开目录里几乎没有以“AIOps 专业服务”命名的独立 SKU；真正有命名的（IBM AIOps services、Cognizant Resilient IT Operations、Wipro AIOps、Dynatrace Professional Services）都来自 SI/咨询或平台侧，且把“评估（readiness/OMA/maturity）→ 架构 → 实施 → 托管”串成服务链。</p>
+    <p><strong>② 商业模式规律：</strong>工具随维保，收入在服务等级与订阅。Dell Optimize 须配 ProSupport；NetApp SAM 须先有 SupportEdge；华为 DME IQ 高端能力须绑定维保；Hitachi/IBM 把主动支持并入订阅/服务。收费点集中在季度/月度评审、托管档、人天/驻场、run 服务（Hitachi SOM）。</p>
+    <p><strong>③ 合同规律：</strong>普遍把“建议”和“执行”切开。Dell Optimize 明文排除迁移/安装/脚本，切换测试另约；NetApp KB 明确不做 ONTAP 主动性能体检；<strong>没有一家把“跨层定界 + 可撤销变更 + 业务级复验”写成标准合同条款。</strong></p>
+    <p><strong>④ 价值证据规律：</strong>普遍只有厂商侧营销口径，缺对照组与验收指标。Kyndryl（事件 −50%、部分生产中断 −90%、年省 30 亿美元）、Cognizant（MTTR −40%、降噪 90%）、Dynatrace（TD Bank −60%）、华为（14 天/2 月/365 天、响应 +90%、问答 &gt;90%）均为单一厂商口径；未见公开的“漏报/误报、首次定界时长、业务恢复通过率”分布。</p>
+    <p><strong>⑤ 交付落点规律：</strong>评估/成熟度（Wipro OMA、IBM readiness、Dynatrace Roadmap）都已商品化；真正未被标准化的仍是：<strong>事发时点的历史拓扑、跨厂商/跨层证据、本地 ITSM/CMDB 对接、多局点/离线复制、变更护栏与业务复验。</strong></p>
+  </div>
+
+  <h3 id="rivals-matrix">6.4　附：AIOps 平台能力对照（产品侧，不等于专业服务）</h3>
+  <div class="legend">
+    <span><strong>●</strong> 公开资料显示可覆盖该领域主场景</span>
+    <span><strong>◐</strong> 部分覆盖，需额外服务/第三方补齐</span>
+    <span><strong>○</strong> 未见公开证据</span>
+  </div>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:170px">厂商 / 组合</th><th>P1 看不全</th><th>P2 压不住</th><th>P3 定不准</th><th>P4 改不敢</th><th>P5 除不尽</th><th>P6 关不上</th><th>P7 信不过</th><th>P8 铺不开</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Dell（CloudIQ/AIOps + 服务）</strong></td><td>●</td><td>◐</td><td>●</td><td>◐</td><td>●</td><td>◐</td><td>●</td><td>◐</td></tr>
+      <tr><td><strong>NetApp（Active IQ + SAM/PS）</strong></td><td>●</td><td>◐</td><td>●</td><td>◐</td><td>●</td><td>◐</td><td>●</td><td>◐</td></tr>
+      <tr><td><strong>Pure（Pure1 + PS）</strong></td><td>●</td><td>◐</td><td>◐</td><td>◐</td><td>●</td><td>●</td><td>●</td><td>◐</td></tr>
+      <tr><td><strong>HPE（InfoSight/GreenLake/OpsRamp）</strong></td><td>●</td><td>◐</td><td>●</td><td>◐</td><td>●</td><td>◐</td><td>●</td><td>◐</td></tr>
+      <tr><td><strong>Hitachi（VSP 360 AIOps/Clear Sight + SOM）</strong></td><td>◐</td><td>◐</td><td>◐</td><td>◐</td><td>◐</td><td>◐</td><td>◐</td><td>◐</td></tr>
+      <tr><td><strong>IBM（Instana/Turbonomic/Storage Insights）</strong></td><td>●</td><td>●</td><td>●</td><td>◐</td><td>◐</td><td>◐</td><td>◐</td><td>◐</td></tr>
+      <tr><td><strong>华为 DME 原生</strong></td><td>◐</td><td>◐</td><td>◐</td><td>◐</td><td>●</td><td>◐</td><td>●</td><td>◐</td></tr>
+      <tr style="background:var(--teal-bg)"><td><strong>华为 DME + 专业服务</strong></td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">评级依据公开产品/服务材料，不代表内部能力或客户实测；最后一行是<b>本报告提出的服务组合目标</b>，不是现状。IBM 的 ● 来自 Instana/Turbonomic/Storage Insights 的公开产品资料（2026-12 复核），并非其 AIOps 服务本身。</p>
+
+  <h3 id="rivals-implication">6.5　对华为 DME 的启示：服务化程度差在“命名—验收—合同”</h3>
+  <div class="verdict">
+    <p><strong>① 服务化程度：</strong>华为在“命名 AIOps 专业服务”上与存储友商同档（未见公开命名），落后于 IBM/Wipro/Cognizant 的“命名化 + 框架化”。机会 = 把 DME/DME IQ 的遥测能力<strong>外挂</strong>为有名字、有验收口径的服务包（readiness→跨层定界→变更护栏→业务复验→局点复制），而不是再堆产品功能。</p>
+    <p><strong>② 交付模式：</strong>友商普遍“远程遥测 + 顾问/订阅”，华为强项是本地/离线可不出域 + 伙伴（Co-Care/Co-Ops）；可主打<strong>“离线优先 + 伙伴联合交付 + 可选云（DME IQ）”</strong>的混合模式，这是 Dell/NetApp/Pure 云遥测路径做不到的。</p>
+    <p><strong>③ 合同/验收：</strong>友商合同普遍“只给建议、不做执行”。华为可反向把<strong>“只读回放 → 影子模式 → 可撤销动作 → 业务签字”</strong>写进阶段验收（对应 AI-3/AI-4→AI-1/AI-2→模型运营订阅），用“首次定界时长、错派率、业务复验通过率”替代“模型准确率”。</p>
+    <p><strong>④ 生态：</strong>SI（IBM/Wipro/Cognizant/Kyndryl）才是“AIOps 服务化”的领先者。华为应把伙伴从“交付/维保代理”升级为“服务品牌共建”（类似 Co-Care 模式），并开放适配器给 SI 做跨厂商/跨层证据。</p>
+    <p><strong>⑤ 尚缺的证据：</strong>公开的量化复盘（漏报/误报、提前期分布）、独立于维保的“纯服务 SKU”价格/合同证据、业务级恢复而非阵列级 SLA 的验收样本——这三项不补，“AIOps 专业服务”很容易被客户理解成“产品 + 支持”。</p>
+  </div>
+</section>

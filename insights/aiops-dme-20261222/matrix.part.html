@@ -1,0 +1,163 @@
+<section id="method">
+  <div class="sec-head"><span class="sec-num">01</span><h2>研究口径：用同一把尺子量六个领域</h2></div>
+  <p class="deck">旧稿把“行业故事、痛点、DME 能力、服务包”混在一起，读者无法比较。本报告先固定三件事：痛点定义、证据等级、分析单位。全文所有判断都回到同一套 P1–P8 口径。</p>
+
+  <h3 id="p-def">1.1　P1–P8：三层递进的存储 AIOps 痛点</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:64px">编号</th><th style="width:120px">痛点</th><th style="width:150px">四字界定</th><th>在存储语境里的判定标准</th><th style="width:150px">智能运维服务 / 边界</th></tr></thead>
+    <tbody>
+    <tr><td><strong>P1</strong></td><td><strong>看不全</strong></td><td>观测有盲区</td><td>应用/主机/SAN/阵列/池/卷/文件/对象之间缺少可追溯的对象链；关键指标缺采、断流或以汇总值掩盖缺报。</td><td>基础前提（不单独收费）</td></tr>
+    <tr><td><strong>P2</strong></td><td><strong>压不住</strong></td><td>风暴控不住、争用停不下</td><td>告警不能按故障域与父子关系收敛；共享池被突发负载挤占时，无法按业务等级限流或熔断。</td><td>基础前提 + AI-1 输入</td></tr>
+    <tr><td><strong>P3</strong></td><td><strong>定不准</strong></td><td>跨层难定界、风险判不准</td><td>同一时延/积压现象可来自多层；缺少同对象同窗口的对照证据，定界靠开会与经验。</td><td>AI-1 智能根因定界</td></tr>
+    <tr><td><strong>P4</strong></td><td><strong>改不敢</strong></td><td>变更怕出事</td><td>高危变更前缺爆炸半径、冗余/余量、回退路径的强制校验；变更后缺业务级复核。</td><td>AI-2 智能变更风险</td></tr>
+    <tr><td><strong>P5</strong></td><td><strong>除不尽</strong></td><td>隐患易复发</td><td>修复止于单点，同批次固件/同模板配置/同源隐患仍留在全网；缺台账与 90 天复发验证。</td><td>AI-3 预测对账与自治</td></tr>
+    <tr><td><strong>P6</strong></td><td><strong>关不上</strong></td><td>闭环断链条</td><td>告警→工单→执行→业务复核→关单在某一段断开；CMDB/ITSM 与存储平台未双向对齐。</td><td>基础前提 / AI-4 治理</td></tr>
+    <tr><td><strong>P7</strong></td><td><strong>信不过</strong></td><td>黑盒难托付</td><td>预测/健康分缺少可复核的物理证据与精确率对账；不敢把建议升级为动作。</td><td>AI-3 · AI-4</td></tr>
+    <tr><td><strong>P8</strong></td><td><strong>铺不开</strong></td><td>泛化复制难</td><td>第二中心/第二省/第二院区/第二工厂字段、接口、审批链不同；复制靠改代码与重复人天。</td><td>AI-3 · AI-4（复制运营）</td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">延伸：部分材料把“算不清（P9，容量与成本）”单列。容量/性能拐点与成本经营并入 AI-3 的可选模块 M1（不单卖），不改变 P1–P8 的主矩阵。</p>
+
+  <div class="grid3">
+    <div class="card"><h4>分析单位：领域，不是业务流</h4><p>一个“业务流案例”只能证明某次故障发生过；本报告要求每个领域回答的是：该领域<strong>共享了什么资源、由谁分治、受什么约束</strong>。领域痛点必须能同时解释多个系统与多个团队的问题。</p></div>
+    <div class="card"><h4>强度评级：按架构属性打</h4><p><span class="t t-h">高</span> 该领域架构天然放大此痛点，且客户已为此付出可见代价；<span class="t t-m">中</span> 存在但受现有工具/组织缓解；<span class="t t-l">低</span> 不是主矛盾。强度是<strong>痛点严重度</strong>，不等于付费意愿。</p></div>
+    <div class="card"><h4>证据分级：四种标记</h4><p><span class="ev fact">事实</span> 有公开来源或采购公告；<span class="ev calc">测算</span> 基于公开数字的推算；<span class="ev assume">假设</span> 报告设定的可调参数；<span class="ev infer">推断</span> 基于架构与公开材料的分析判断。</p></div>
+  </div>
+</section>
+
+<section id="matrix">
+  <div class="sec-head"><span class="sec-num">02</span><h2>交叉矩阵：P1–P8 × 六大领域</h2></div>
+  <p class="deck">横向看一个痛点在哪些领域最痛，纵向看一个领域的主矛盾是什么。每格写的是<strong>领域级表现</strong>，不是某一家客户的单一业务流。颜色只表示痛点强度，不表示市场机会大小。</p>
+
+  <div class="legend">
+    <span><i class="sw h"></i>高：架构性放大，主矛盾</span>
+    <span><i class="sw m"></i>中：存在，部分被现有工具/组织缓解</span>
+    <span><i class="sw l"></i>低：非主矛盾或已有明确归属</span>
+  </div>
+
+  <div class="table-wrap">
+  <table class="matrix">
+    <thead><tr>
+      <th>痛点</th><th>金融</th><th>运营商</th><th>医疗</th><th>制造</th><th>互联网 / AI 算力</th><th>车联网 / 智驾</th>
+    </tr></thead>
+    <tbody>
+    <tr>
+      <td><span class="pain">P1 看不全<small>AIOps 数据与对象盲区</small></span></td>
+      <td class="c-h"><span class="t t-h">高</span>多中心/异构/信创下 AIOps 数据与对象模型碎片化；模型缺全量跨层上下文，故障后难还原证据。</td>
+      <td class="c-h"><span class="t t-h">高</span>跨专业/跨省数据孤岛与口径不一；模型缺端到端对象与标签，存储/IT 域常不在 AIOps 数据范围。</td>
+      <td class="c-m"><span class="t t-m">中</span>多厂商系统数据割裂，检查号/申请单到存储对象链缺失；AIOps 模型缺临床上下文。</td>
+      <td class="c-h"><span class="t t-h">高</span>OT/IT 两套数据与时序，边缘/SCADA/MES/存储历史不齐；模型缺完整生产上下文。</td>
+      <td class="c-h"><span class="t t-h">高</span>Pod/训练任务生命周期短、资源归属与标签丢失；指标平均值掩盖长尾，模型数据不完整。</td>
+      <td class="c-m"><span class="t t-m">中</span>在线/研发/车端多域数据版本与标签不一；跨区域数据目录与任务版本不统一。</td>
+    </tr>
+    <tr>
+      <td><span class="pain">P2 压不住<small>噪声、事件与争用</small></span></td>
+      <td class="c-h"><span class="t t-h">高</span>百万级监控对象、多团队分责带来高噪声告警；告警聚合≠根因，事件风暴下模型难获干净输入。</td>
+      <td class="c-h"><span class="t t-h">高</span>跨专业/跨省告警风暴与数据质量差导致误报/漏报；多套监控事件未统一。</td>
+      <td class="c-m"><span class="t t-m">中</span>多厂商告警噪声、误报与阈值维护成本高，信息科人力少；事件难统一。</td>
+      <td class="c-m"><span class="t t-m">中</span>换型/班次/补传形成班次级告警；OT 与 IT 告警口径不一致，模型难定优先级。</td>
+      <td class="c-h"><span class="t t-h">高</span>多租户/检查点写峰/共享网关制造噪声；集群均值掩盖少数请求，事件关联难。</td>
+      <td class="c-h"><span class="t t-h">高</span>在线回执与研发回灌告警混杂；多区域/多车型口径不一，误限流风险高。</td>
+    </tr>
+    <tr>
+      <td><span class="pain">P3 定不准<small>根因与风险判断</small></span></td>
+      <td class="c-h"><span class="t t-h">高</span>跨系统根因难规模化定界；缺根因正确率/误报代价公开口径，模型证据链不完整。</td>
+      <td class="c-h"><span class="t t-h">高</span>跨域故障定界难（60% 认为跨域集成非常困难）；数据孤岛/对象模型不一，AI 根因难跨域泛化。</td>
+      <td class="c-h"><span class="t t-h">高</span>多厂商责任域割裂，索引/网络/存储/终端分段定界难；AIOps 证据弱、缺盲测。</td>
+      <td class="c-h"><span class="t t-h">高</span>节拍/停机异常跨 PLC/边缘/MES/存储多层；缺带标签历史，根因模型难训练。</td>
+      <td class="c-h"><span class="t t-h">高</span>训练/批任务长尾跨节点/分片/存储/调度；GPU 空闲不等于存储慢，根因难。</td>
+      <td class="c-m"><span class="t t-m">中</span>慢任务随场景/节点/版本迁移；在线/研发边界误判，根因难。</td>
+    </tr>
+    <tr>
+      <td><span class="pain">P4 改不敢<small>变更与自动化风险</small></span></td>
+      <td class="c-h"><span class="t t-h">高</span>生产变更/双活/微码等高风险；监管要求审批/回退/举证，AI 建议难直接进入执行。</td>
+      <td class="c-h"><span class="t t-h">高</span>割接/版本升级跨专业、审批链长；AI 受控执行缺爆炸半径/可熔断/回退证据。</td>
+      <td class="c-h"><span class="t t-h">高</span>临床不可停、变更窗口稀缺；AI 自动修复缺授权链，只能只读/影子。</td>
+      <td class="c-m"><span class="t t-m">中</span>产线不停，SCADA/固件/网关变更审批互不认可；AI 不应写控制。</td>
+      <td class="c-l"><span class="t t-l">低</span>变更已由 GitOps/调度器接管；AI 需接 API 门禁而非再造审批，重点在租户隔离风险。</td>
+      <td class="c-m"><span class="t t-m">中</span>在线/研发双目标共用资源；配额/网关调整需授权与回退，车端安全边界。</td>
+    </tr>
+    <tr>
+      <td><span class="pain">P5 除不尽<small>模型漂移与复发</small></span></td>
+      <td class="c-h"><span class="t t-h">高</span>同源配置/固件/模板缺陷批量传播；模型漂移/误报累积，缺持续运营。</td>
+      <td class="c-h"><span class="t t-h">高</span>同型号/同版本跨省复现；模型跨省需重训，数据/概念漂移缺监控。</td>
+      <td class="c-h"><span class="t t-h">高</span>多院区同版本 PACS/接口节点缺陷复发；模型/知识更新缺持续运营。</td>
+      <td class="c-m"><span class="t t-m">中</span>同型号/同固件跨厂复现；边缘/产线配置与模型漂移。</td>
+      <td class="c-h"><span class="t t-h">高</span>孤儿卷/僵尸快照/镜像/驱动版本漂移；模型随集群/租户漂移。</td>
+      <td class="c-h"><span class="t t-h">高</span>同版本数据管道/车型/区域配置问题复现；模型随版本/区域漂移。</td>
+    </tr>
+    <tr>
+      <td><span class="pain">P6 关不上<small>AI 闭环与治理</small></span></td>
+      <td class="c-h"><span class="t t-h">高</span>AIOps 平台/工单/AI 建议之间断链；模型输出无审计/责任闭环，Agent 权限治理缺失。</td>
+      <td class="c-h"><span class="t t-h">高</span>网络/计费/存储/IT 多套 AI 平台与工单；L4 评估与模型运营未闭环。</td>
+      <td class="c-m"><span class="t t-m">中</span>信息科/厂商/集成商多套工单；AI 只读建议无业务复验/审计。</td>
+      <td class="c-m"><span class="t t-m">中</span>IT/OT 工单与设备台账分离；AI 诊断建议不进入工单/复验。</td>
+      <td class="c-m"><span class="t t-m">中</span>GitOps/调度/可观测多平台；AI 建议缺写回/回滚/审计闭环。</td>
+      <td class="c-m"><span class="t t-m">中</span>在线运维/研发调度/数据治理多套流程；AI 结论无跨域复核。</td>
+    </tr>
+    <tr>
+      <td><span class="pain">P7 信不过<small>模型可信与审计</small></span></td>
+      <td class="c-m"><span class="t t-m">中</span>缺根因正确率/误报代价/盲测；监管审计与权限要求高，模型/Agent 黑盒。</td>
+      <td class="c-m"><span class="t t-m">中</span>问答准确率/幻觉率口径不一，缺误报/漏报/提前期分布；L4 评估证据不透明。</td>
+      <td class="c-l"><span class="t t-l">低</span>AI 证据弱、效果与全闪/硬件混算；临床不可停，模型不可黑盒。</td>
+      <td class="c-m"><span class="t t-m">中</span>工艺负责人不信黑盒，需原始引用/覆盖期；误判停线代价高。</td>
+      <td class="c-l"><span class="t t-l">低</span>自建坏盘预测收益难算；模型漂移/租户影响难证明，默认沿用原厂告警。</td>
+      <td class="c-h"><span class="t t-h">高</span>慢节点名单需交叉读取/原厂裁定；误换盘代价高，模型不能代判车端。</td>
+    </tr>
+    <tr>
+      <td><span class="pain">P8 铺不开<small>泛化与复制</small></span></td>
+      <td class="c-h"><span class="t t-h">高</span>多中心/异构/信创，模型跨 DC 需重校准；AI 服务缺独立预算与复制资产。</td>
+      <td class="c-h"><span class="t t-h">高</span>31 省+集团+多代际，模型/数据/审批各异；存储/IT AIOps 缺独立科目。</td>
+      <td class="c-h"><span class="t t-h">高</span>多院区/医联体异构与数据不出院，模型/知识难复制；预算/人才受限。</td>
+      <td class="c-h"><span class="t t-h">高</span>多工厂/多产线/OT 异构，规则/模型复制成本高。</td>
+      <td class="c-m"><span class="t t-m">中</span>多集群/多地域/调度标签/驱动/队列各异，第二集群仍需适配。</td>
+      <td class="c-m"><span class="t t-m">中</span>多区域/多车型/多国，版本/数据出口/节点标识不同，第二中心重跑。</td>
+    </tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="cap">矩阵为作者基于公开参考架构、案例与本地调研材料的综合判定；强度评级属于分析推断 <span class="ev infer">推断</span>，不是厂商或客户的绩效承诺。</p>
+
+  <h3 id="matrix-read">2.1　矩阵告诉我们什么：领域级 AIOps 痛点，不是单业务流</h3>
+  <div class="grid2">
+    <div class="card">
+      <h4>① 三个“共性硬核”横跨六个领域</h4>
+      <ul>
+        <li><strong>P3 定不准</strong>：六个领域都是“同一现象、多层可解释、各段证据口径不同”，AI 根因/定界缺统一盲测与责任层证据。</li>
+        <li><strong>P7 信不过</strong>：模型/智能体的误报/漏报/幻觉/越权与审计口径不透明；全行业少有公开的盲测与误报代价分布。</li>
+        <li><strong>P8 铺不开</strong>：第二中心/第二省/第二院区/第二工厂/第二集群/第二区域，模型、标签、审批链和接口各异，复制成本决定智能运维服务能否产品化。</li>
+      </ul>
+      <p style="font-size:12px;color:var(--text-3)">P1 看不全与 P6 关不上多数是智能运维的<strong>前提</strong>（数据/对象/工单/权限），不单独作为服务售卖；但会直接影响模型效果与治理。</p>
+    </div>
+    <div class="card">
+      <h4>② 各领域的智能运维主矛盾不同，不能用一套话术打天下</h4>
+      <ul>
+        <li><strong>金融</strong>：高噪声/跨域定界 + 变更与审计 + 多中心模型泛化；P1/P3/P4/P7/P8 高。</li>
+        <li><strong>运营商</strong>：跨域数据/口径不一 + 多省模型泛化 + L4 证据压力 + 存储/IT 域缺位；P1/P3/P5/P8 高。</li>
+        <li><strong>医疗</strong>：多厂商责任割裂 + 临床不可停/只读影子 + 证据与预算稀缺 + 多院区复制；P1/P3/P4/P7/P8 高。</li>
+        <li><strong>制造</strong>：OT/IT 时序割裂 + 生产连续性约束 + 多工厂复制；P1/P3/P8 高。</li>
+        <li><strong>互联网/AI 算力</strong>：短生命周期归属断裂 + 多租户共享干扰 + 多集群异构适配；P1/P2/P3/P8 高。</li>
+        <li><strong>车联网/智驾</strong>：在线/研发双目标边界 + 数据版本血缘 + 多区域/车型复制；P2/P5/P8 高。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout warn">
+    <h4>读矩阵的边界：痛点强度 ≠ 付费意愿</h4>
+    <p>P7（信不过）在医疗、互联网被评为“低”，不代表预测没有需求，而是这些领域的现有约束下，预测不是主决策路径，客户不会先为它买单；P4（改不敢）在互联网被评为“低”，是因为其变更已由 GitOps/调度器接管，存储侧不该再造一套审批。专业服务的入口应选“痛点强 + 现有工具补不上 + 客户能验收”的格子，而不是选听起来最先进的格子。</p>
+  </div>
+
+  <h3 id="matrix-map">2.2　从矩阵到服务：先分清“基础前提”与“AI 服务”</h3>
+  <p class="deck">P1–P8 仍是痛点的坐标系，但<strong>不是每个 P 都对应一个可售卖的服务包</strong>。监控、采集、拓扑/CMDB、告警配置/聚合、ITSM/工单对接、巡检、维保、容量报表和普通自动化属于基础前提，既不单独收费，也不叫专业服务。只有 AI/ML/LLM/Agent 驱动的判断、预测、诊断、治理才进入服务目录。</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:160px">类别</th><th style="width:90px">对应 P</th><th>是什么</th><th style="width:150px">适用领域</th><th style="width:200px">验收/边界</th></tr></thead>
+    <tbody>
+      <tr><td><strong>AI-1 智能根因定界与证据链</strong></td><td>P3</td><td>以跨层只读证据 + 历史事故标签 + LLM/Agent 编排，输出 Top-1/责任层、反例、下一项检查与置信度；不做告警聚合、不派单。</td><td>金融、运营商、医疗（需 ≥30 起已结案事故）</td><td>盲测 Top-1/责任层相对基线；全部事故拒答≤10%，关键事故（预注册）拒答+漏定界≤5%；不承诺自动修复</td></tr>
+      <tr><td><strong>AI-2 智能变更风险与回退复验</strong></td><td>P4</td><td>用历史变更—事故—配置关系预测爆炸半径/失败概率，做灰度/回退演练与变更后复验；不含审批流程与发布脚本。</td><td>金融、运营商（割接）</td><td>高危召回≥95%（漏放≤5%）、正常变更误拒≤5%；变更期非预期中断 0 仅样本内观测，不写入 SLA</td></tr>
+      <tr><td><strong>AI-3 预测对账与分级自治</strong></td><td>P5 · P7（P9 为 M1 模块）</td><td>对 DME 已有盘/性能/容量预测做影子精确率、提前期与误换盘成本对账，建 L1→L3 放权门禁；容量/采购决策为可选模块 M1，不单卖。</td><td>金融、运营商、医疗</td><td>按型号/样本量签 Precision/Recall/提前期；样本不足不放权；L2 校验冗余与池余量</td></tr>
+      <tr><td><strong>AI-4 LLM/Agent 评测与治理</strong></td><td>P6 · P7 · P8</td><td>为运维知识库/Agent 建评测集、回归门禁、幻觉/越权审计、红队与护栏；支撑模型与 Agent 的跨站点复制。</td><td>全部；优先金融、运营商</td><td>引用可核、越权 0 放行、回归通过；不含知识录入/模型部署/培训</td></tr>
+      <tr style="background:var(--surface-2)"><td><strong>基础前提（不单独收费）</strong></td><td>P1 · P2 · P6 · P8 的基础部分</td><td>监控采集、拓扑/CMDB、告警配置与聚合、ITSM/工单对接、巡检/报表、维保/备件、普通自动化脚本。</td><td>—</td><td>DME 已含 / 维保内 / 伙伴实施；只在交付中作为前提，不作为服务包售卖</td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">AI-1–AI-4 的详细定义、DME 边界、客户价值、可复制性见 7.4 节；第 8 章给出市场空间与落地排序。</p>
+</section>

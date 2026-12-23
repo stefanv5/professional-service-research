@@ -1,0 +1,151 @@
+<script>
+window.ARCH_DATA = {
+  finance: {
+    key:'finance', title:'金融行业参考架构',
+    rows:[
+      {label:'业务与应用', sublabel:'渠道 → 核心系统', cls:'l1', nodes:[
+        {t:'渠道与入口', s:'手机银行·直联·柜面'},
+        {t:'核心账务', s:'存款·贷款·总账'},
+        {t:'支付与清算', s:'支付·报文·清算'},
+        {t:'信贷与风控', s:'授信·反欺诈'}
+      ]},
+      {label:'数据与平台', sublabel:'数据库·批处理·中间件', cls:'l2', nodes:[
+        {t:'核心数据库', s:'RAC·DB2·分布式', hot:true},
+        {t:'批处理与数仓', s:'月终跑批·报表'},
+        {t:'消息与中间件', s:'MQ·ESB·调度'},
+        {t:'影像与文档', s:'合同·凭证·归档'}
+      ]},
+      {label:'基础设施与存储', sublabel:'主机·SAN·存储·复制', cls:'l3', nodes:[
+        {t:'主机与虚拟化', s:'大型机·x86·容器'},
+        {t:'SAN 交换网络', s:'FC·多路径·Zone'},
+        {t:'高端全闪池', s:'核心生产卷 · 共享', hot:true},
+        {t:'复制与灾备', s:'同城双活·异地'}
+      ]}
+    ],
+    opsLabel:'运维与治理面',
+    ops:'DME Storage（拓扑/性能/容量/告警） · DME IQ（预测/巡检） · APM / NPM · CMDB · ITSM · 变更审批与灾备演练',
+    note:'参考：BIAN v14 业务能力模型；华为《金融数据中心存储顶层架构白皮书》。逻辑示意：箭头=依赖方向，红框=共享资源/爆炸半径中心。'
+  },
+  telecom: {
+    key:'telecom', title:'运营商参考架构',
+    rows:[
+      {label:'业务与网络', sublabel:'BSS · OSS · 5GC', cls:'l1', nodes:[
+        {t:'计费与账务', s:'出账·账务·信控'},
+        {t:'客户与营销', s:'CRM·客服·工单'},
+        {t:'网管与保障', s:'OSS·资源·性能'},
+        {t:'5G 核心网', s:'控制面·UPF·云池'}
+      ]},
+      {label:'采集与数据平台', sublabel:'省级汇聚 · 集团汇总', cls:'l2', nodes:[
+        {t:'省级采集汇聚', s:'话单·信令·指标', hot:true},
+        {t:'计费分区集群', s:'分区·队列·出账'},
+        {t:'大数据与数据湖', s:'分析·报表·归档'},
+        {t:'集团汇总', s:'跨省上报·集团视图'}
+      ]},
+      {label:'存储与承载', sublabel:'多局点 · 多代际', cls:'l3', nodes:[
+        {t:'区域存储池', s:'块·文件·对象 · 共享', hot:true},
+        {t:'分布式存储', s:'多局点资源池'},
+        {t:'跨区同步复制', s:'容灾·备份'},
+        {t:'承载与云专网', s:'城域·骨干·云网'}
+      ]}
+    ],
+    opsLabel:'两级运维控制面',
+    ops:'集团 / 省两级运维 · EOMS 工单 · 专业网管与调度 · DME Storage（纳管/拓扑/容量） · DME IQ（预测/巡检）',
+    note:'参考：TM Forum ODA / TMF429；ETSI ZSM 002；3GPP 5GC；GSMA OPG.02。逻辑示意，非单一省公司现网。'
+  },
+  healthcare: {
+    key:'healthcare', title:'医疗行业参考架构',
+    rows:[
+      {label:'临床业务', sublabel:'HIS · EMR · LIS · PACS', cls:'l1', nodes:[
+        {t:'HIS', s:'门急诊·住院'},
+        {t:'EMR', s:'电子病历·护理'},
+        {t:'LIS', s:'检验·报告'},
+        {t:'PACS / RIS', s:'影像·检查·调阅'}
+      ]},
+      {label:'平台与集成', sublabel:'接口 · 数据 · 区域', cls:'l2', nodes:[
+        {t:'集成引擎', s:'接口·消息·回执'},
+        {t:'CDR / EMPI', s:'临床数据·主索引'},
+        {t:'数据库与中间件', s:'事务库·文档库'},
+        {t:'区域/互联网医院', s:'医联体·远程诊疗'}
+      ]},
+      {label:'存储与数据保护', sublabel:'块 · NAS · 归档 · 备份', cls:'l3', nodes:[
+        {t:'事务块存储', s:'HIS·EMR·LIS 库', hot:true},
+        {t:'影像在线存储', s:'PACS·NAS·对象'},
+        {t:'近线归档', s:'影像·病历长期保存'},
+        {t:'备份与容灾', s:'双活·备份·防勒索'}
+      ]}
+    ],
+    opsLabel:'信息科与厂商协同面',
+    ops:'信息科 + 应用厂商 + 集成商 · DME Storage（卷/NAS/容量） · DME IQ（巡检/预测） · 日志审计与等保 · ITSM/CMDB',
+    note:'参考：IHE Scheduled Workflow / PaLM；电子病历应用水平分级与互联互通测评要求；医院公开采购文件。逻辑示意。'
+  },
+  mfg: {
+    key:'mfg', title:'制造行业参考架构',
+    rows:[
+      {label:'计划与工艺', sublabel:'ISA-95 L4', cls:'l1', nodes:[
+        {t:'产品工艺 PLM', s:'BOM·工艺路线'},
+        {t:'生产订单 ERP', s:'订单·排产'},
+        {t:'质量与批次档案', s:'检验·追溯'}
+      ]},
+      {label:'执行与监控', sublabel:'ISA-95 L3', cls:'l2', nodes:[
+        {t:'制造执行 MES', s:'工单·批次·报工'},
+        {t:'班组操作终端', s:'报工·异常呼叫'},
+        {t:'能源与环境监测', s:'能耗·环境'}
+      ]},
+      {label:'控制与承载', sublabel:'ISA-95 L1–L2', cls:'l3', nodes:[
+        {t:'产线 SCADA/PLC', s:'实时控制·采集'},
+        {t:'边缘采集网关', s:'协议转换·补传', hot:true},
+        {t:'厂区存储与时序库', s:'时序·文件·对象'}
+      ]}
+    ],
+    opsLabel:'IT / OT 运维面',
+    ops:'IT / OT 双运维 · 设备台账 · MES 工单 · DME Storage（厂区存储纳管） · DME IQ（巡检/容量）',
+    note:'参考：ISA-95 / IEC 62264 层级（折叠为三层）。逻辑示意：红框=采集时间轴入口/共享资源。'
+  },
+  internet: {
+    key:'internet', title:'互联网与 AI 算力参考架构',
+    rows:[
+      {label:'业务负载', sublabel:'在线 · 数据 · 训练', cls:'l1', nodes:[
+        {t:'在线服务与缓存', s:'请求·会话·缓存'},
+        {t:'数据加工与检索', s:'批任务·索引'},
+        {t:'训练与推理', s:'训练·检查点·推理'}
+      ]},
+      {label:'编排与数据', sublabel:'K8s · 队列 · 数据目录', cls:'l2', nodes:[
+        {t:'K8s 调度与 CSI', s:'Pod·PVC·动态供应'},
+        {t:'批任务与队列', s:'调度·队列'},
+        {t:'数据分区与目录', s:'数据集·版本·目录'}
+      ]},
+      {label:'承载与隔离', sublabel:'块 · 文件/对象 · 共享网络', cls:'l3', nodes:[
+        {t:'块存储与数据库卷', s:'CSI 卷·数据库'},
+        {t:'并行文件/对象存储', s:'训练数据·对象桶'},
+        {t:'多租户共享网络与池', s:'网关·后端·配额', hot:true}
+      ]}
+    ],
+    opsLabel:'平台与多租户运维面',
+    ops:'平台运维 · GitOps / 发布 · 可观测与调度器 · DME Storage（私有云/数据湖纳管） · DME IQ（容量/风险）',
+    note:'参考：Kubernetes 持久卷与 CSI、AWS 微服务/数据湖参考架构。逻辑示意。'
+  },
+  iov: {
+    key:'iov', title:'车联网与智驾参考架构',
+    rows:[
+      {label:'车端与接入', sublabel:'车辆 · 网络 · 消息', cls:'l1', nodes:[
+        {t:'车端网关与采集', s:'车辆·T-Box'},
+        {t:'蜂窝与 eSIM 接入', s:'运营商·跨境连接'},
+        {t:'消息网关 MQTT', s:'接入·消息路由'}
+      ]},
+      {label:'服务与数据', sublabel:'在线服务 · 入湖 · 标注', cls:'l2', nodes:[
+        {t:'在线车控与状态服务', s:'远程控制·状态'},
+        {t:'入湖与目录清单', s:'采集·筛选·入湖'},
+        {t:'标注与版本管理', s:'标注·数据集版本'}
+      ]},
+      {label:'算力与承载', sublabel:'在线库 · 数据湖 · 训练', cls:'l3', nodes:[
+        {t:'在线状态库', s:'在线状态·服务库'},
+        {t:'对象数据湖与数据集', s:'原始片段·训练集', hot:true},
+        {t:'训练仿真与回归', s:'训练·仿真·回归'}
+      ]}
+    ],
+    opsLabel:'在线 + 研发运维面',
+    ops:'在线运维 · 研发调度 · 数据治理 · DME Storage（数据湖/对象/文件纳管） · DME IQ（容量/风险预测）',
+    note:'参考：AWS Connected Mobility 远程诊断参考架构、AWS ADAS 仿真架构。逻辑示意；在线状态库与数据湖之间为待证实隔离边界，不画直接连线。'
+  }
+};
+</script>

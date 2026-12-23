@@ -1,0 +1,77 @@
+<script>
+/* ---------- progress + toc + theme ---------- */
+(function(){
+  const bar=document.getElementById('progress');
+  const toc=[...document.querySelectorAll('.toc a')];
+  const secs=toc.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement;
+    const max=h.scrollHeight-h.clientHeight;
+    if(bar) bar.style.width=(max>0?Math.min(100,h.scrollTop/max*100):0)+'%';
+    let cur=null;
+    for(const s of secs){ if(s.getBoundingClientRect().top<160) cur=s; }
+    toc.forEach(a=>a.classList.toggle('active',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  const btn=document.getElementById('themeBtn');
+  if(btn){
+    btn.addEventListener('click',()=>{
+      const el=document.documentElement;
+      const next=el.getAttribute('data-theme')==='dark'?'light':'dark';
+      el.setAttribute('data-theme',next);
+      btn.textContent=next==='dark'?'☀ 浅色':'☾ 深色';
+      try{localStorage.setItem('report-theme',next)}catch(e){}
+    });
+    try{const t=localStorage.getItem('report-theme'); if(t){document.documentElement.setAttribute('data-theme',t); btn.textContent=t==='dark'?'☀ 浅色':'☾ 深色';}}catch(e){}
+  }
+})();
+
+/* ---------- architecture diagrams ---------- */
+const ARCH = window.ARCH_DATA || {};
+const SVGNS='http://www.w3.org/2000/svg';
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function renderArch(host, d){
+  const W=1040, bandH=76, gap=12, padTop=8, labelW=124, left=14, right=W-14;
+  const nRows=d.rows.length;
+  const opsH=58;
+  const H=padTop + nRows*(bandH+gap) + opsH + 12;
+  let html=`<div class="arch-scroll"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(d.title)}" xmlns="${SVGNS}">
+  <defs><marker id="arrow-${d.key}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--line-2)"/></marker></defs>`;
+  d.rows.forEach((row,i)=>{
+    const y=padTop+i*(bandH+gap);
+    const cls=row.cls||'l1';
+    html+=`<rect class="sv-band sv-band-${cls}" x="${left-6}" y="${y}" width="${right-left+12}" height="${bandH}" rx="12"/>`;
+    html+=`<text class="sv-label" x="${left+14}" y="${y+31}">${esc(row.label)}</text>`;
+    if(row.sublabel) html+=`<text class="sv-label-sub" x="${left+14}" y="${y+48}">${esc(row.sublabel)}</text>`;
+    const nodes=row.nodes, n=nodes.length;
+    const x0=left+labelW, x1=right-6;
+    const ng=10;
+    const nw=Math.min(228,(x1-x0-ng*(n-1))/n);
+    const total=nw*n+ng*(n-1);
+    const start=x0+Math.max(0,(x1-x0-total)/2);
+    nodes.forEach((nd,j)=>{
+      const nx=start+j*(nw+ng), ny=y+11, nh=bandH-22;
+      html+=`<rect class="sv-node${nd.hot?' sv-hot':''}" x="${nx}" y="${ny}" width="${nw}" height="${nh}" rx="7"/>`;
+      html+=`<text class="sv-title" x="${nx+nw/2}" y="${ny+22}" text-anchor="middle">${esc(nd.t)}</text>`;
+      if(nd.s) html+=`<text class="sv-sub" x="${nx+nw/2}" y="${ny+38}" text-anchor="middle">${esc(nd.s)}</text>`;
+    });
+    if(i<nRows-1){
+      const cy=y+bandH;
+      html+=`<path d="M${W/2},${cy+1} L${W/2},${cy+gap-1}" class="sv-arrow" marker-end="url(#arrow-${d.key})"/>`;
+    }
+  });
+  const oy=padTop+nRows*(bandH+gap);
+  html+=`<rect class="sv-band sv-band-ops" x="${left-6}" y="${oy}" width="${right-left+12}" height="${opsH}" rx="12" stroke-dasharray="5 4"/>`;
+  html+=`<text class="sv-ops-title" x="${left+14}" y="${oy+22}">${esc(d.opsLabel||'运维控制面')}</text>`;
+  html+=`<text class="sv-ops-text" x="${left+14}" y="${oy+40}">${esc(d.ops)}</text>`;
+  html+='</svg></div>';
+  html+=`<div class="arch-cap">${esc(d.note||'')}</div>`;
+  host.innerHTML=html;
+}
+document.querySelectorAll('[data-arch]').forEach(host=>{
+  const k=host.getAttribute('data-arch'); const d=ARCH[k];
+  if(d) renderArch(host,d);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+  <h3 id="cust-tel">5.2　运营商：AIOps 已在网络域规模化，但“存储”不在 L4 清单里</h3>
+  <div class="meta" style="margin:6px 0 14px">
+    <span>跨域告警风暴</span><span>省级缺报平滑</span><span>账期/计费积压</span><span>多省复制摩擦</span><span>割接爆炸半径</span><span>专家依赖</span><span>投诉驱动</span><span>容量提前量不足</span>
+  </div>
+  <p class="deck">运营商是本报告里 AIOps 生产证据最丰富的行业，但有一个必须说清的事实：<strong>已规模化的是网络域（故障、投诉、节能）和计费域，存储几乎不在公开案例与 L4 认证清单里。</strong>TM Forum 170 篇案例中无存储主题；True 的 4 项认证、Telefónica 的 12 个 L4 用例、中国移动的 4 类高价值场景均无存储。存储数字只作为计费优化的副产品出现（中国联通山东：AI 预测后存储需求“减半以上”）。</p>
+
+  <h4>真实案例：AIOps 在生产用没用、效果是什么</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th style="width:104px">运营商/国家</th><th style="width:150px">AIOps 用在哪</th><th style="width:96px">生产状态</th><th>公开效果（原数字 + 口径）</th><th style="width:140px">来源 / 可信度</th></tr></thead>
+    <tbody>
+      <tr><td><strong>中国移动</strong><br>（集团 NOC，广东/浙江先行）</td><td>网络运维中心 AN Level 4：IP 回传、家宽投诉、RAN、核心网故障；角色 Copilot + 场景 Agent；10B+ 参数大模型 + 大小模型协同 + RAG</td><td><strong>生产</strong>：广东、浙江两省投运约一年后开始全国复制</td><td>截至 2024 年底等效替代 <strong>5,500 个全职人工</strong>，后台运维人力 &gt;30%、一线装维人力 &gt;5%；<strong>故障与客户投诉 MTTR 平均 −30%</strong>；NOC <strong>自评</strong> AN 3.2→4；问答准确率 90%、幻觉率 3%、运维知识问答平均准确率 97%。分省：广东 IP 回传 MTTR −25%、工单 −15%、月诊断 &gt;14,000 张；家宽投诉 MTTR −50%、投诉率 −30%、&gt;9,000 名装维用 Copilot；浙江 RAN 数字员工承担 23%，MTTR −27%；核心网数字员工 40%，故障 MTTR −87%、端到端投诉 MTTR −65%、投诉预防率 5%→75%。<strong>4 类场景均无存储。</strong></td><td>TM Forum 案例，2025-09-03（运营商+华为联合，自评 ANL）<br><span class="ev fact">高（自评/联合披露）</span></td></tr>
+      <tr><td><strong>中国移动上海公司</strong><br>（车联网）</td><td>车联网连接投诉工单：大模型意图解析 + 大小模型协同 + EOMS 工单自动对接，建单→查询→诊断→回填→修复→验证</td><td><strong>生产</strong>（2024Q4 投产，历时 18 个月建设）</td><td><strong>超千条</strong>投诉工单自动处置；实测准确率 <strong>&gt;90%</strong>；定界定位处置时长<strong>小时级→分钟级</strong>；车联网投诉细分场景全流程自动化率 <strong>43%</strong>。</td><td>C114，2025-05-06（厂商/媒体稿）<br><span class="ev infer">中</span></td></tr>
+      <tr><td><strong>中国联通</strong><br>（+ Nokia / 百度）</td><td>5G 网络故障管理：AI 知识图谱做故障识别与根因分析（多移动域）</td><td><strong>生产</strong>（2021 起建设，2024 披露）</td><td>故障处理效率 <strong>+67%</strong>；年成本 <strong>−1,130 万欧元</strong>；基线：40% 故障分析为人工、158,400 人天/年、约 1,800 万欧元/年；单张 5G 故障 30 分钟–1 小时、人均日均最多 12 条。</td><td>TM Forum 案例，2024-01-25<br><span class="ev fact">高（运营商+厂商）</span></td></tr>
+      <tr><td><strong>中国联通山东</strong></td><td>5G 数据计费/信用控制预测：AI 预测流量/用量，减少 Diameter CCR 与话单（CDR）生成量</td><td><strong>生产</strong>（2020 披露）</td><td>基线：一省 CCR 消息不到一年 <strong>+126%</strong>、日均 <strong>15.7 亿条</strong>；AI 预测后 CCR <strong>−63%</strong>、CDR <strong>−52%</strong>；带宽与算力 −50%；<strong>存储需求“减半以上”</strong>——这是公开案例中唯一直接连到存储容量的运营商 AIOps 数字。</td><td>TM Forum 案例，2020-06-15<br><span class="ev fact">高（运营商自述）</span></td></tr>
+      <tr><td><strong>中国电信</strong></td><td>网络故障根因分析：知识图谱 + LLM（非公网模型），发现→根因→决策→执行→评估</td><td><strong>现网测试</strong>（2023）</td><td>相对人工流程生产效率<strong>最高 +50%</strong>（现网测试口径）；基线：<strong>75%</strong> 的体验问题由用户投诉才发现。</td><td>TM Forum 访谈，2023-05-10<br><span class="ev fact">中高（高管访谈）</span></td></tr>
+      <tr><td><strong>Telefónica</strong><br>（西/巴/德）</td><td>12 个 Level 4 用例：意图驱动自治、5G 核心自愈、传输数字孪生、客户级多域关联定界、NetCheck 变更配置、智能容量规划</td><td><strong>生产</strong>（2025 年底 12 个 L4 用例全部投运）</td><td>Vivo 5G Core 自愈 <strong>MTTR −30 分钟</strong>、达 L4；O2 德国传输数字孪生：分析时间 <strong>−80%</strong>、传输容量问题 −40%、高负载站点 −90%+、时延 −5%；路线图 2028 年 3.75、2030 年 4。</td><td>Telefónica 新闻稿 2026-02-18；Vivo 2025-07-17；O2 2025-05-27<br><span class="ev fact">高（运营商自述）</span></td></tr>
+      <tr><td><strong>Deutsche Telekom</strong><br>（德国）</td><td>RAN Guardian（Gemini 2.0）三智能体：扫描/评估/下发；MINDR 多智能体跨域诊断</td><td><strong>生产</strong>（RAN Guardian 2025-11 起德国现网）；MINDR 2026-02 发布</td><td>首月（圣诞集市）<strong>&gt;100 次自主处置动作</strong>；重大活动保障耗时<strong>小时级→约 1 分钟</strong>（自述改善 &gt;95%）；2026 年识别 237,000 个事件；狂欢节约 130 场活动、611 个站点预检、仅 5 个站点出现峰值；已在捷克、克罗地亚复制。</td><td>DT 新闻稿 2026-02-25；RCR 2026-10-21<br><span class="ev fact">高（运营商+Google Cloud）</span></td></tr>
+      <tr><td><strong>True / DNB</strong><br>（泰国 / 马来西亚）+ Ericsson</td><td>RAN 节能、5G 服务保障、RAN 故障、IP 网络故障；意图驱动运营 IBO</td><td><strong>生产</strong>（live network；TM Forum 认证/评估）</td><td>True 获 <strong>4 项 TM Forum L4.0 / L4 Partial 认证</strong>（RAN 节能、5G 服务保障、RAN 故障、IP 故障）；DNB 覆盖 RAN 故障 5 类中的 3 类，评估期内 98% 事故被解决、<strong>MTTR −54%</strong>（TM Forum CEO 主题演讲口径）。</td><td>Ericsson 2026-12-09；2026-11-17；TM Forum 2026-04-15<br><span class="ev fact">高（厂商+标准评估）</span></td></tr>
+      <tr><td><strong>Bharti Airtel</strong><br>（印度）+ Amdocs</td><td>BSS/客服与订单 AIOps：AIOps 框架改造存量 BSS，Customer Frustration Index 实时度量</td><td><strong>生产</strong>（2021 披露，6 个月窗口）</td><td>客户 frustration 降至接近零；客服中心来话量 <strong>−60%</strong>（6 个月）；订单失败/流失 −90%；线上与移动端缴费准确率接近 100%；覆盖 &gt;3 亿在网用户。</td><td>TM Forum 案例，2021-09-27<br><span class="ev fact">高（运营商+厂商）</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">“生产/试点/现网测试”按原文表述判定；中国移动 AN Level 4 为 TM Forum ANL <strong>自评</strong>，True/DNB/Rakuten 为 TM Forum 评估/验证，不可混用。所有数字均为运营商自述或厂商披露，未发现独立审计。</p>
+
+  <div class="callout">
+    <h4>运营商 AIOps 的真实成熟度：单域、单场景、单省；跨域与数据质量仍是墙</h4>
+    <p><strong>① 规模化只集中在“网络域故障/投诉/节能”与“计费域”：</strong>中国移动是最硬证据——广东、浙江先行约一年后全国复制，NOC 自评 3.2→4、替代 5,500 个全职人力、故障与投诉 MTTR 平均 −30%；但公开的 4 类高价值场景（IP 回传、家宽投诉、RAN、核心网）<strong>没有一项是存储</strong>。国际侧：Telefónica 12 个 L4 用例、True 4 项认证、DNB 3/5 类故障、Rakuten 仅能效一项 L4。<strong>② 行业整体水位仍低：</strong>TM Forum 2026 调查（125 人 / 80 家公司）显示 60% 认为跨域自动化集成“非常困难”、44% 缺端到端 L4 路径、61% 认为数据质量非常困难、45% 认为数据分处孤岛；TM Forum CTO 给出的行业整体约 <strong>L1.5–2.1</strong>。<strong>③ 存储的位置极不对称：</strong>计费/投诉是钱袋子，存储几乎不在案例清单；唯一直接连到存储的是中国联通山东计费优化带来的“存储需求减半”。<strong>结论：运营商已经有一套“标准 + 评估 + 证据”的采购语言（AN Level/KBI-KEI-KCI），存储 AIOps 必须挂到投诉/计费/传输/割接这些已验证场景上卖，而不是另起“存储 AIOps”科目。</strong></p>
+  </div>
+
+  <div class="grid2">
+    <div class="card"><h4>最可能被追加采购的 5 类服务（按确定性）</h4>
+      <ol style="padding-left:18px;margin:6px 0;font-size:13px;color:var(--text-2)">
+        <li><strong>AN Level 4 申报支撑包（含存储域证据）</strong>：L4 认证已是 True/DNB/Rakuten/Telefónica 的对外资产与考核指标；补齐存储/传输域 KBI-KEI-KCI、盲测与复核，而不是新建平台。</li>
+        <li><strong>跨域定界（投诉/计费/传输→存储）</strong>：接上海移动（43% 自动化率、小时→分钟）、中国移动家宽投诉（MTTR −50%）、中国联通计费（CCR/CDR 降幅）的已验证主线，把存储作为“最后一公里定界”。</li>
+        <li><strong>变更/割接前预检与回退证据</strong>：对标 Telefónica NetCheck 与 O2 InService Software Upgrade 两个 L4 用例，切入存储微码升级、卷迁移、双活切换。</li>
+        <li><strong>容量与性能提前量回测</strong>：贴 O2 传输数字孪生（分析时间 −80%、高负载站点 −90%）与运营商 IDC 能耗指标；验收“提前量是否覆盖采购/交付周期”，不卖“AI 预测准确率”。</li>
+        <li><strong>多省复制包（80% 标准内核 + 20% 配置）</strong>：对应中国移动“城市→省→全国”复制与各省数据差异，按“第二省接入人日/复用周期”计价。</li>
+      </ol>
+    </div>
+    <div class="card"><h4>不建议先卖</h4>
+      <p>独立的“坏盘预测/健康度打分”：运营商公开案例中没有任何存储预测被采购的证据；金融/存储厂商案例（交行 DataMaster、DME Data Sheet）只能证明“能力存在”，不能证明运营商愿意单独立项。</p>
+      <p><strong>对报告的纠错（已采纳）：</strong>中国移动 AN L4 为自评；MTTR −30% 的完整口径是“故障与客户投诉 MTTR 平均”，且不含存储；True 的链接更新为 Ericsson 2026-12-09 新闻稿；Bouygues/NetApp 页面 403，不作为证据。TM Forum 调查与案例原文 URL 见第 9 章。</p>
+      <p class="foot">来源：TM Forum 案例（中国移动 2025-09-03、2024-08-02、2021-10-11、2020-04-09；中国联通 2024-01-25、2020-06-15；中国电信 2023-05-10；Airtel 2021-09-27）；C114 2025-05-06；Telefónica 2026-02-18；DT 2026-02-25；Ericsson 2026-12-09/2026-11-17；TM Forum 2026-04-15 调查。完整 URL 见第 9 章。</p>
+    </div>
+  </div>
