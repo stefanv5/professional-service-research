@@ -1,0 +1,712 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>存储 AIOps 专业服务｜市场、客户、友商、DME 与机会</title><style>*{box-sizing:border-box}
+:root{--text:#132f43;--text-secondary:#41596b;--accent:#09668a;--teal:#0e8379;--accent-soft:#e4f1fa;--surface:#fff;--surface-alt:#f4f8fb;--border:#dbe5ec;--border-strong:#c0d2df;--good:#e2f5ef;--warn:#fff1d8;--page:#edf3f7}
+.dark{color-scheme:dark;--text:#eef6ff;--text-secondary:#c6d6e2;--accent:#7ad4fa;--teal:#5cdac8;--accent-soft:#183953;--surface:#132937;--surface-alt:#193342;--border:#2e495d;--border-strong:#44718b;--good:#13433d;--warn:#493920;--page:#0b1e2b}
+body{margin:0;background:var(--page);color:var(--text);font:15px/1.75 "Microsoft YaHei","PingFang SC",sans-serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.layout{max-width:1580px;margin:auto;display:grid;grid-template-columns:245px minmax(0,1fr);gap:26px;padding:24px 2.5vw}
+aside{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;font-size:14px;background:var(--surface);padding:14px;border:1px solid var(--border);border-radius:16px}nav a,.toc-group{display:block;padding:6px 10px;border-radius:7px;color:var(--text-secondary)}.toc-group{font-size:12px;color:var(--teal);font-weight:bold;letter-spacing:.08em;margin-top:10px}nav a.active,nav a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+main,section,article{min-width:0;overflow-wrap:anywhere}button{font:inherit;cursor:pointer;border:1px solid var(--border-strong);color:var(--accent);background:var(--surface);padding:6px 13px;border-radius:8px;margin:4px 4px 4px 0}button:hover,.tab-btn.active,.export-template{color:white;background:#126887}
+.sidebar-actions{display:flex;flex-wrap:wrap;margin-top:10px;font-size:12px}
+.hero{background:linear-gradient(115deg,#0c2a43,#0c4861 69%,#095853);color:#fff;padding:clamp(20px,3.6vw,54px);border-radius:20px}
+.hero-meta,.route,.record-heading{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.chip{padding:4px 11px;border-radius:20px;border:1px solid #ffffff52;font-size:12px}.hero-thesis{max-width:870px;color:#e2f1fa;font-size:16px}.hero-thesis strong{color:white}h1{font-size:clamp(30px,4vw,54px);line-height:1.23;margin:24px 0;letter-spacing:-.035em}.hero .headline-values b{color:#94f1dd}
+h2{font-size:clamp(21px,2.2vw,30px);line-height:1.45;margin:38px 0 14px}.sec-num{font-size:.67em;color:var(--teal);margin-right:14px;font-family:monospace}h3,h4{line-height:1.55;margin:16px 0 8px}h4{font-size:16px}
+.guide,.method,.trial,.offer{border:1px solid var(--border);background:var(--surface);border-radius:14px;padding:22px;margin:15px 0;font-size:14px}.method,.trial,.offer{background:var(--surface-alt);padding:15px 18px}.trial,.offer{border:none;border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:6px}.offer{border-color:var(--teal);background:var(--good)}.guide strong,.offer strong,.trial strong{display:block;margin:4px 0}.guide>h3:first-child{margin-top:0}.proof>div,.steps>div{display:grid;grid-template-columns:94px 1fr;gap:14px;border-bottom:1px solid var(--border);padding:13px 0}.steps>div{grid-template-columns:150px 1fr}.proof b,.steps b{color:var(--accent)}.proof span,.steps span{color:var(--text-secondary)}.proof .vs b{color:var(--teal)}
+.case-record{border-top:1px solid var(--border);padding:14px 0}.record-heading{justify-content:space-between;font-size:16px}.record-heading a{font-size:13px}.map-scroll,.roll-wrap{overflow:auto;margin:14px 0}.map-scroll svg{display:block;min-width:745px;width:100%}.route span{background:var(--accent-soft);border-radius:6px;padding:8px 12px;font-weight:600}.roll-table{border-collapse:collapse;width:100%;min-width:570px}.roll-table th,.roll-table td{border:1px solid var(--border);padding:12px;text-align:left;vertical-align:top}.roll-table th{color:white;background:#164964}.roll-table td:first-child{font-weight:bold;background:var(--surface-alt)}.refs,footer{font-size:12px;color:var(--text-secondary)}footer{text-align:center;padding:20px}
+@media(max-width:940px){.layout{display:block;padding:12px}aside{position:static;margin-bottom:12px;max-height:none;padding:8px}nav{display:flex;overflow:auto;white-space:nowrap}.toc-group{display:none}.sidebar-actions{margin:0 0 0 8px}.proof>div,.steps>div{grid-template-columns:1fr;gap:4px}}
+.guide p{font-size:14px;color:var(--text-secondary);margin:12px 0}
+.guide h3{font-size:20px}
+.hero .chip{text-decoration:none;color:inherit}
+.headline-values,.inputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0}
+.headline-values>div{border-top:1px solid currentColor;padding:10px 0;font-size:14px}
+.headline-values b{display:block;font-size:clamp(22px,2.2vw,34px);font-variant-numeric:tabular-nums}
+.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:15px 0}
+.comparison>div,fieldset,.math{background:var(--surface-alt);padding:18px;border-radius:10px;border:1px solid var(--border);min-width:0}
+.comparison strong{font-size:23px;color:var(--accent)}
+.bars>div{display:grid;grid-template-columns:56px 1fr 125px;align-items:center;gap:12px;margin:10px 0}
+.bars span{padding:6px 12px;background:linear-gradient(90deg,var(--accent-soft) var(--pct),transparent var(--pct));border-left:3px solid var(--accent)}
+.bars em{font-style:normal;color:var(--accent);font-weight:700}
+.inputs label{display:flex;gap:6px;justify-content:space-between;align-items:center;padding:5px 0;font-size:13px}
+.inputs input{padding:7px 4px;font:inherit;font-weight:600;max-width:85px;width:40%;background:var(--surface);color:var(--text);border:1px solid var(--border-strong);border-radius:5px;text-align:right}
+.inputs input:invalid{border:2px solid #a62b1f}
+legend{padding:0 5px;color:var(--accent);font-weight:700}
+#staff{margin-top:0}
+.math{margin-top:14px}
+#calc td,#scenarios td{font-variant-numeric:tabular-nums}
+#calc tr:last-child{background:var(--accent-soft);font-weight:700}
+#opportunity .roll-table td,#scenarios th{padding:10px 6px}
+#packages .proof>div{grid-template-columns:92px minmax(0,1fr)}
+#packages .proof b{color:var(--accent)}
+.guide,.main section{scroll-margin-top:64px}
+#records .guide>h3:first-child,#packages .guide>h3:first-child{color:var(--accent);font-size:22px}
+#records .guide h3:not(:first-child){font-size:16px}
+#packages h4{margin:14px 0}
+@media(max-width:1000px){.inputs{grid-template-columns:1fr}.comparison{grid-template-columns:1fr}}
+@media(max-width:620px){.headline-values{grid-template-columns:1fr;gap:0}.headline-values b{font-size:23px}.bars>div{grid-template-columns:1fr;gap:0}#packages .proof>div{grid-template-columns:1fr}.guide{padding:13px}}
+@media print{#modes{display:none}.guide,.main section{break-inside:auto!important}.comparison>div,.breaks>div,.steps>div,.proof>div,.inputs,.trial,.math,.offer,.case-record{break-inside:avoid}#customers,#peers,#dme,#opportunity,#packages .guide,#records .guide:not(:first-child){break-before:page}.guide{padding:10px}.roll-table td,.guide p,.guide,.guide .proof,.method{font-size:12px}.hero{break-inside:avoid}.inputs{grid-template-columns:repeat(3,minmax(0,1fr))}fieldset{padding:6px}.inputs label{font-size:11px}h2,h3,h4{break-after:avoid}body{print-color-adjust:exact}}
+.mxscroll{overflow:auto}.mx{width:100%;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.48}.mx th,.mx td{border:1px solid var(--border);padding:8px 6px;text-align:left;vertical-align:middle;overflow-wrap:anywhere}.mx th{background:var(--surface-alt);color:var(--text)}.mx td:nth-child(2){background:#d9f1ec;color:#10473f;font-weight:600}.mx tr:first-child th{background:#164964;color:white}.mx tr:first-child th:nth-child(2){background:#09695e}.mx .na{text-align:center;color:#81929b}.mx .grp>*{border-top:2px solid #91b0bf}#matrix .offer{margin-top:7px}@media screen{.mx{min-width:1000px}.mx th:first-child{position:sticky;left:0}.mxscroll{max-height:78vh}.mx tr:first-child th{position:sticky;top:0;z-index:2}.mx tr:first-child th:first-child{z-index:3}}@media print{.mxscroll{overflow:visible}.mx{font-size:11.5px;line-height:1.32}.mx th,.mx td{padding:4px}.mx th:first-child{width:11%}#matrix .refs{font-size:10.5px}}
+.kpi th:first-child{width:14%}#numbers .kpi th:nth-child(2){width:24%}#numbers .kpi th:nth-child(3){width:34%}#score .kpi td:nth-child(2){background:var(--surface);color:var(--text);font-weight:400}
+@media print{@page{size:A4;margin:10mm}aside,button,.sidebar-actions{display:none}body{background:white;font-size:12px}.layout{padding:0;display:block}.quant{break-before:page}.guide,.method,.trial,.offer,.guide p,.proof,.steps,.case-record,.comparison>div,.hero-thesis{font-size:12px;line-height:1.5;padding:6px;margin:6px 0}.guide p{padding:0}.guide h3,#records .guide>h3:first-child,#packages .guide>h3:first-child{font-size:16px}h1{font-size:30px;margin:8px 0}h2{font-size:20px;margin:8px 0}.hero{padding:15px}.headline-values b,.comparison strong{font-size:18px}.headline-values{margin:10px 0}.map-scroll svg{min-width:0}.proof>div{padding:5px 0}.roll-table td,.roll-table th{padding:6px}.map-scroll,.roll-wrap{overflow:visible}tr{break-inside:avoid}}@media print{.hero .hero-meta:last-child{display:none}.hero .headline-values>div{padding:3px 0}.hero-thesis{font-size:12px;margin:0;padding:0}#market .guide{padding:8px;margin:5px 0}#market .bars>div,#market .comparison,#market h4,#market .offer,#market .trial{margin:5px 0}#market .guide p{margin:4px 0;font-size:11.5px}#market .comparison>div{padding:8px}#market .guide>h3{margin:4px 0}#market .comparison strong{font-size:16px}}
+</style></head>
+<body><div class="layout"><aside><nav aria-label="报告目录"><div class="toc-group">2026 · 经营决策</div>
+<a href="#market">01 看市场 · 数据口径</a>
+<a href="#customers">02 看客户 · 行业痛点与 GAP</a>
+<a href="#peers">03 看友商 · 对照 DME</a>
+<a href="#numbers">公开指标 · 数字与条件</a>
+<a href="#score">效果指标 · 评估方法</a>
+<a href="#dme">04 看华为 · 智能判断</a>
+<a href="#opportunity">05 看机会 · 收入测算</a>
+<div class="toc-group">五个领域 · 公开证据</div>
+<a href="#case-finance">金融 · 双路径诊断</a>
+<a href="#case-telecom">运营商 · 云盘时延边界</a>
+<a href="#case-healthcare">医疗 · 链路异常定位</a>
+<a href="#case-manufacturing">智能制造 · 质检图片写入</a>
+<a href="#case-iov">车联网 · 智驾训练干扰</a>
+<div class="toc-group">智能运维验证方案</div>
+<a href="#pack-finance">金融 · 复杂异常识别</a>
+<a href="#pack-healthcare">医疗 · 智能建议复核</a>
+<a href="#pack-manufacturing">制造 · 延迟风险识别</a>
+<a href="#pack-iov">智驾 · 跨域归因验证</a>
+</nav><div class="sidebar-actions"><button id="theme" onclick="toggleTheme()">切换深色模式</button><button onclick="window.print()">打印</button></div></aside>
+<main class="main">
+<header class="hero"><div class="hero-meta"><span class="chip">中国市场 · 2026 年 12 月</span><span class="chip">iMaster DME 软件 · 202603_CN</span><span class="chip">金融 / 运营商 / 医疗 / 智能制造 / 车联网</span></div>
+<h1>存储 AIOps 专业服务<br>市场空间与落地路径</h1>
+<div class="hero-thesis"><strong>五个领域中，金融和医疗有直接的 DME 智能诊断案例。</strong> 智能制造有质检图像写入压力，车联网有智驾训练流量干扰记录。两者都已有架构改进，只有现场仍存在可验证差距才考虑智能运维服务。运营商仅列技术证据。没有一项案例能单独证明增购预算。</div>
+<div class="headline-values"><div><b>2 个领域</b>有 DME 智能诊断案例</div><div><b>2 个领域</b>有架构问题，未证实智能服务需求</div><div><b>1 个领域</b>仅有技术口径，暂不立项</div></div>
+<div class="hero-meta"><a href="#customers" class="chip">核对五个领域的原始证据 ↓</a><a href="#opportunity" class="chip">独立采购情景测算 ↓</a></div>
+</header>
+<section id="market"><div class="sec-header"><h2><span class="sec-num">01</span>看市场｜公开数据能回答什么</h2></div>
+<article class="guide"><h3>没有找到 IDC 或埃森哲单列的中国存储 AIOps 专业服务收入</h3>
+<div class="trial"><strong>只估算客户为提升模型判断与控制效果单独购买的服务。</strong>不计硬件、许可证和已包含在其他合同中的收入。公开案例不作为订单和采购率样本。</div>
+<h4>IDC｜智能运维软件和存储设备是两种不同的市场</h4>
+<div class="comparison"><div><strong>34.1 亿元人民币</strong><b>中国 IT 智能运维软件 · 2024 年实绩</b><p>IDC 于 2025 年 6 月发布。新增的一体化运维平台约 7.9 亿元，其余基础设施管理、网络性能、应用性能与可观测性合计约 26.2 亿元。2.8% 增长仅对应后者。金融和运营商同比增长，医疗同比下降。</p><a href="https://www.idc.com/resource-center/press-releases/idc%EF%BC%9Ait%E6%99%BA%E8%83%BD%E8%BF%90%E7%BB%B4%E8%BD%AF%E4%BB%B6%EF%BC%9A%E4%B9%98%E6%95%B0%E6%99%BA%E5%8C%96%E6%B5%AA%E6%BD%AE%EF%BC%8C%E5%BC%80%E8%BE%9F%E6%99%BA%E8%83%BD%E8%BF%90%E7%BB%B4/">IDC 中国 ITAO 发布原文 ↗</a></div>
+<div><strong>353.13 → 457.59 亿美元</strong><b>全球外置 OEM 企业存储 · 2025 实绩与 2026 预测</b><p>IDC 2026 年 12 月版预计全年支出增 29.6%。三季度支出增长同时，出货容量同比下降 8.9%，价格贡献突出。设备支出增长不能按同一比例传导到服务收入。</p><a href="https://www.idc.com/tech-market-trends/enterprise-storage-systems/">IDC 3Q26 跟踪与年度表 ↗</a></div></div>
+<p>未找到同口径、可公开核对的 2025 或 2026 中国 ITAO 全年分项。未用硬件收入乘一个任意的服务占比，也未将软件和硬件相加。</p>
+<h4>埃森哲｜部署规模和价值兑现之间还有距离</h4>
+<div class="bars"><div><b>2025</b><span style="--pct:46%">46% 规模化应用生成式 AI</span><em>9% 显著价值</em></div><div><b>2026</b><span style="--pct:88%">88% 跨过先进 AI 试点</span><em>14% 显著价值</em></div></div>
+<p><a href="https://www.accenture.com/cn-zh/insights/china-digital-transformation-index-2025-release">2025 年指数</a>覆盖 7 个行业、163 家中国企业。<a href="https://www.accenture.com/cn-zh/about/newsroom/company-news-release-china-digital-transformation-index-2026-release">2026 年指数</a>覆盖 8 个行业、160 家，纳入保险与银行。2026 年有 44% 已明确人机决策权限，18% 着手系统性重构。两年问法与样本有差异，不能把这些数当作三行业购买率或同一批企业的前后测。</p>
+<div class="offer"><strong>计入市场的条件</strong>只计客户愿意为智能诊断、预测优化或反馈控制单独支付的服务增量。没有明确的业务目标、可用样本和评估方法时，不推算这家客户的订单。</div>
+</article></section>
+<section id="customers"><div class="sec-header"><h2><span class="sec-num">02</span>看客户｜五个领域 · 从公开问题判断服务机会</h2></div>
+<div class="method">证据分三类。金融、医疗有具名 DME 实践。智能制造、车联网有具体问题与既有解决方案，但没有证明 DME 增购需求。运营商只有技术口径证据，不推导收费项目。未标发布时间的案例按具名实践引用，不作为当年统计。个案不代表行业发生率。</div>
+<div id="records"></div></section>
+<section id="peers"><div class="sec-header"><h2><span class="sec-num">03</span>看友商｜存储 AIOps 能力对比</h2></div>
+<article class="guide" id="matrix"><h3>存储 AIOps 产品能力矩阵 · 7 款产品 × 15 项能力</h3>
+<p>按相同能力横向比较。表内只列软件功能，绿色列为华为基准。<b>—</b> 表示现有资料未确认同等能力，不代表不支持。不同产品的许可范围和设备要求可能不同。</p>
+<div class="mxscroll" tabindex="0"><table class="mx" aria-label="存储 AIOps 产品能力矩阵"><tr><th scope="col">能力维度</th><th scope="col">华为 iMaster DME</th><th scope="col">NetApp DII²</th><th scope="col">NetApp Digital Advisor</th><th scope="col">Everpure Pure1</th><th scope="col">Dell AIOps</th><th scope="col">IBM FlashSystem.ai¹</th><th scope="col">Hitachi VSP 360</th></tr>
+<tr><th scope="row">资源感知</th><td>主机、交换机、异构存储</td><td>跨平台采集器</td><td>AutoSupport 遥测</td><td>阵列与应用自动识别</td><td>服务器、存储、网络</td><td>阵列与应用负载</td><td>混合云存储</td></tr>
+<tr><th scope="row">关联分析</th><td>端到端拓扑与性能关联</td><td>共享池与负载关系</td><td class="na">—</td><td>应用与阵列关联</td><td>跨资源性能关联</td><td>应用资源分组</td><td>应用到卷、端口及缓存</td></tr>
+<tr class="grp"><th scope="row">动态基线</th><td>次日动态阈值</td><td>历史周期基线</td><td class="na">—</td><td class="na">—</td><td>历史正常范围</td><td class="na">—</td><td>持续更新，支持稳健统计</td></tr>
+<tr><th scope="row">异常检测</th><td>性能指标偏离</td><td>时序异常</td><td class="na">—</td><td>多指标与用户行为联合检测</td><td>性能偏离、容量突增</td><td>数据写入异常</td><td>多指标偏离及二次验证</td></tr>
+<tr><th scope="row">故障定位</th><td>华为 FC-SAN 定界、NAS 扰邻</td><td>识别争用源和受影响方</td><td class="na">—</td><td>AI 辅助根因诊断</td><td>区分自身负载与外部争用</td><td class="na">—</td><td>共享资源关联定位</td></tr>
+<tr><th scope="row">安全风险</th><td>勒索检测管理、安全核查</td><td>联动 ONTAP 防勒索</td><td>漏洞及防勒索评估</td><td>异常登录与访问</td><td>配置风险和勒索监测</td><td>勒索威胁检测</td><td class="na">—</td></tr>
+<tr class="grp"><th scope="row">容量预测</th><td>提前 1 年</td><td>卷容量耗尽时间</td><td>按周均增长外推</td><td>容量增长预测</td><td>容量耗尽时间</td><td>预测增长及缺口</td><td>容量增长曲线</td></tr>
+<tr><th scope="row">性能预测</th><td>提前 14 天</td><td class="na">—</td><td class="na">—</td><td>模拟性能需求</td><td>性能触顶时间</td><td class="na">—</td><td class="na">—</td></tr>
+<tr><th scope="row">部件预测</th><td>硬盘故障及寿命</td><td class="na">—</td><td class="na">—</td><td class="na">—</td><td>光模块等故障风险</td><td class="na">—</td><td class="na">—</td></tr>
+<tr class="grp"><th scope="row">变更模拟</th><td class="na">—</td><td class="na">—</td><td class="na">—</td><td>迁移、增长、升级模拟</td><td class="na">—</td><td class="na">—</td><td class="na">—</td></tr>
+<tr><th scope="row">优化建议</th><td>风险修复建议</td><td>负载迁移建议</td><td>配置和升级规划</td><td>升级与配置建议</td><td>资源优化建议</td><td>数据放置及调优</td><td>资源利用优化</td></tr>
+<tr class="grp"><th scope="row">自然语言交互</th><td>对话下发任务</td><td>AI 助手分析</td><td class="na">—</td><td>Copilot 诊断</td><td>助手查询排障</td><td>对话配置，逐次确认</td><td class="na">—</td></tr>
+<tr><th scope="row">自动执行</th><td>自定义工作流、策略联动</td><td>安全响应策略</td><td class="na">—</td><td>跨系统工作流</td><td class="na">—</td><td>主动调优</td><td>预设工作流</td></tr>
+<tr><th scope="row">人工反馈学习</th><td class="na">—</td><td class="na">—</td><td class="na">—</td><td class="na">—</td><td class="na">—</td><td>管理员反馈调整建议</td><td class="na">—</td></tr>
+<tr class="grp"><th scope="row">外部集成</th><td>API、脚本及插件</td><td>Webhook、MCP</td><td>API、MCP 早期访问</td><td>API、MCP、连接器</td><td>API、Webhook</td><td>API、Webhook</td><td class="na">—</td></tr></table></div>
+<p>¹ IBM 含配套 Storage Insights Pro。² DII 含 Workload Security 模块。DME 以 202603 软件资料第 1、3、4 页为准，外部集成补充自华为官网。人工反馈学习专指用管理员的意见调整后续建议，动态基线单列。</p>
+<div class="trial"><strong>DME 的能力边界</strong>华为存储的端到端诊断、性能与容量双预测、自定义工作流是明确能力。第三方存储能统一纳管，但第 4 页限定智能性能诊断仅支持华为存储。不能把纳管范围当成诊断范围。</div>
+<div class="offer"><strong>友商有明确依据的差异</strong>Pure1 支持多种变更模拟，IBM 能根据管理员反馈修改后续建议。DME 资料未确认这两项。DII 对争用双方的识别、VSP 360 对基线算法的说明也更具体。没有同条件测试，无法判断谁的定位准确率更高。</div>
+<p class="refs">产品资料　<a href="https://e.huawei.com/cn/products/storage/data-management/data-management-engine">华为接口</a> · <a href="https://docs.netapp.com/us-en/data-infrastructure-insights/ai_for_dii_overview.html">DII 助手</a> · <a href="https://docs.netapp.com/us-en/data-infrastructure-insights/concept_cs_integration_with_ontap_arp.html">安全</a> · <a href="https://docs.netapp.com/us-en/data-infrastructure-insights/concept_whats_new.html">容量</a> · <a href="https://docs.netapp.com/us-en/data-infrastructure-insights/mcp_security.html">MCP</a> · <a href="https://docs.netapp.com/us-en/active-iq/reference_aiq_faq.html">Digital Advisor 预测</a> · <a href="https://docs.netapp.com/us-en/active-iq/reference_new_activeiq.html">升级</a> · <a href="https://docs.netapp.com/us-en/digital-advisor-automation/learn-digital-advisor-mcp.html">接口</a> · <a href="https://www.everpuredata.com/content/dam/pdf/en/datasheets/ds-intelligent-storage-management-pure1.pdf">Pure1</a> · <a href="https://www.dell.com/en-us/shop/dell-aiops/sl/aiops">Dell</a> · <a href="https://www.ibm.com/docs/en/flashsystem-7x00/9.1.2?topic=guide-flashsystemai">IBM 助手</a> · <a href="https://www.ibm.com/docs/en/storage-insights?topic=planning-forecast-written-capacity">预测</a> · <a href="https://www.ibm.com/docs/en/storage-insights?topic=pro-alerts-workload-anomaly-detection">安全</a> · <a href="https://docs.hitachivantara.com/r/en-us/mk-25vsp360010/latest/monitoring-storage-infrastructure-with-advanced-analytics/monitoring-block-storage/monitoring-application-anomalies?contentId=9jjvT40_ZnZpmEEPu4Y8aQ">Hitachi 基线</a> · <a href="https://docs.hitachivantara.com/r/en-us/mk-25vsp360010/latest/hitachi-virtual-storage-platform-360-overview/product-overview?contentId=Tr_~M1a7a0luZa20BXQH8g">编排</a> · <a href="https://docs.hitachivantara.com/r/en-us/mk-25vsp360010/latest/monitoring-storage-systems-with-advanced-analytics/monitoring-block-storage/monitoring-capacity/monitoring-storage-capacity-and-forecast-usage?contentId=wu3DUDuDWNOw4a6_dWSHuQ">预测</a></p><p><a href="https://docs.netapp.com/us-en/data-infrastructure-insights/concept_high_consuming_workloads.html">DII 共享池争用</a>　<a href="https://newsroom.ibm.com/next-generation-ibm-flashsystem-portfolio">IBM 智能决策</a>　<a href="#numbers">公开指标对照 ↓</a></p></article>
+<article class="guide quant" id="numbers"><h3>公开指标对照｜哪些数字可以放在一起比？</h3>
+<div class="trial"><strong>没有足够证据判定 DME 整体领先。</strong>上一页比较功能覆盖。这里核对时间、对象与测试条件。DME 数据取自<a href="./aiops-dme-20261222/source-notes/华为iMaster%20DME%20Data%20Sheet-软件-202603_CN.pdf">指定软件资料第 1–4 页</a>，其他列链接至厂商资料。没有实测标记的数字为文档规格或厂商声明。</div>
+<div class="mxscroll" tabindex="0"><table class="mx kpi"><tr><th scope="col">指标</th><th scope="col">华为 DME</th><th scope="col">其他产品的公开数字及条件</th><th scope="col">可得出的结论</th></tr><tr><th scope="row">性能数据粒度</th><td>华为存储支持秒级性能统计。未给出所有对象的默认采集间隔。</td><td><a href="https://www.ibm.com/docs/en/storage-insights?topic=features-begin-data-collection">IBM Storage Insights</a> 通常每 5 分钟采集性能数据。<a href="https://docs.netapp.com/us-en/data-infrastructure-insights/task_dc_na_cdot.html">DII 的 ONTAP 采集器</a>默认每 900 秒轮询一次性能。</td><td>IBM 与该采集器可比默认频率。DME 的统计粒度不能直接换算成告警速度。</td></tr><tr><th scope="row">动态基线</th><td>预测未来 1 天的动态性能阈值。未列首次建模用时。</td><td><a href="https://docs.hitachivantara.com/r/en-us/mk-25vsp360010/latest/managing-vsp-360/configuring-report-settings/configuring-anomaly-detection-settings?contentId=EeK~d7QpcQFndYrAInWKFQ">VSP 360</a> 默认用 14–365 天历史数据建立标准基线，稳健算法用 3–7 天。两种算法均每日更新。</td><td>1 天是往前预测，3 天和 14 天是往回看。不能判定 DME 学得更快。</td></tr><tr><th scope="row">异常报出条件</th><td>支持告警聚合和关联。资料未列持续多久才触发告警。</td><td><a href="https://docs.netapp.com/us-en/data-infrastructure-insights/concept_anomaly_detection.html">NetApp DII</a> 首周学习期仅对持续超过 30 分钟的显著波动报警。<a href="https://www.dell.com/en-us/infohub/articles/dell-powerstore-cybersecurity-3">Dell AIOps</a> 每小时分析容量突增。</td><td>DII 有首周短事件漏报风险。Dell 是容量分析频次，不能当成性能告警延迟。</td></tr><tr><th scope="row">容量预测</th><td>容量瓶颈提前 1 年预测。</td><td><a href="https://docs.netapp.com/us-en/active-iq/reference_aiq_faq.html">Digital Advisor</a> 用过去 1 年的周均增长外推 6 个月。<a href="https://www.ibm.com/docs/en/storage-insights?topic=planning-capacity-details">IBM Pro</a> 默认 1 年，最长 3 年。<a href="https://www.everpuredata.com/products/monitoring-fleet-management/recommend.html">Pure1</a> 变更模拟最长 12 个月。</td><td>IBM 明确提供更长的规划范围。未来用量、越线日期、变更模拟要分别算误差。</td></tr><tr><th scope="row">性能预测</th><td>性能瓶颈提前 14 天预测。</td><td><a href="https://www.everpuredata.com/products/monitoring-fleet-management/recommend.html">Pure1</a> 对拟议变更模拟最长 12 个月的性能。<a href="https://www.dell.com/en-us/shop/dell-aiops/sl/aiops">Dell</a> 预测性能触顶时间，所引资料未列固定天数。</td><td>日常预警看提前量，方案模拟看改后偏差。不能把 12 个月除以 14 天排名。</td></tr><tr><th scope="row">部件失效预测</th><td>HDD 提前 30 天，SAS SSD 提前 14 天。NVMe SSD 只列寿命预测。</td><td><a href="https://www.dell.com/en-us/shop/dell-aiops/sl/aiops">Dell</a> 预测光模块等部件的失效风险。未找到相同盘型和相同故障定义下的命中数据。</td><td>DME 给出了分盘型时间。还缺每次报警后有多少盘真的故障，以及漏掉多少故障盘。</td></tr><tr><th scope="row">根因定位</th><td>华为 FC-SAN 标称 1 分钟识别、3 分钟定界、5 分钟定位。</td><td><a href="https://docs.netapp.com/us-en/data-infrastructure-insights/concept_high_consuming_workloads.html">DII</a> 区分争用方和受影响方，参考拥塞前 1 小时的负载数据。未披露同口径定位用时。</td><td>5 分钟是定位时间声明，1 小时是回看范围。均未给出首次定位正确率。</td></tr><tr><th scope="row">勒索风险</th><td>资料写明分钟级事件闭环，涉及告警与恢复操作。</td><td><a href="https://newsroom.ibm.com/next-generation-ibm-flashsystem-portfolio">IBM 实验注 9</a> 在 FlashSystem 5200、6 块 FCM、指定模拟器下，从开始加密到检出在 1 分钟内。</td><td>IBM 终点是发现，DME 描述事件闭环。没有可排名的同条件恢复时间。</td></tr><tr><th scope="row">自动化收益</th><td>NAS 扰邻分析标称故障处理周期缩短 90%。</td><td><a href="https://newsroom.ibm.com/next-generation-ibm-flashsystem-portfolio">IBM 实验注 1</a> 多卷及保护策略配置相对手工界面操作，管理工作量最多减少 90%。</td><td>两个 90% 分别衡量故障周期与配置工作量，不能视为自动化能力打平。</td></tr></table></div>
+<p>IBM Pro 指 Storage Insights Pro。采集间隔与统计粒度分别描述多久取一次数据、统计结果细到什么程度。默认值可能随版本或配置改变。</p></article>
+<article class="guide quant" id="score"><h3>效果指标｜如何判断定位更准、闭环更有效？</h3>
+<div class="offer"><strong>优先看“5 分钟内首次正确定位率”</strong>以下为模拟数据。100 起已确认故障中，80 起在 5 分钟内给出判断，其中 60 起首次就判断正确。限时作答率为 80%，已作答中的准确率为 75%，客户真正拿到的限时正确定位率是 60%。</div>
+<div class="mxscroll" tabindex="0"><table class="mx kpi"><tr><th scope="col">评估维度</th><th scope="col">记录什么、怎么算</th><th scope="col">怎样保证公平</th></tr><tr><th scope="row">监控覆盖</th><td>可完整取数的对象数 ÷ 目标对象数。按厂商和型号分别计算。</td><td>相同设备清单、相同时段和必需指标。缺采单列。</td></tr><tr><th scope="row">异常检测</th><td>有效告警率＝匹配真实事件的告警数 ÷ 全部告警数。检出率＝被发现的事件数 ÷ 全部真实事件数。</td><td>预先约定重复告警合并方式。首周与稳定期分开算，每百台每天误报数另列。</td></tr><tr><th scope="row">发现速度</th><td>从异常真实开始到首次有效告警，报中位数和最慢 10% 的分界值（P90）。</td><td>统一时钟，按短时、持续异常分组。未发现的计入漏报，不能只看已发现样本。</td></tr><tr><th scope="row">定位准确率</th><td>首选根因正确数 ÷ 已确认根因的全部事件数。分别计算故障域、具体对象、原因三层。</td><td>预先隐藏结案答案。每案只取第一个判断，未判断计未命中。原生诊断与人工协助分开。</td></tr><tr><th scope="row">限时定位</th><td>5 分钟内首次正确定位数 ÷ 全部已确认事件数。另列从首次告警到正确定位的 P90。</td><td>统一从故障开始计时。仅同类 FC-SAN 问题对比，混合厂商覆盖单列。此为建议口径。</td></tr><tr><th scope="row">容量预测</th><td>固定提前 30、90、180 天留存预测值。用量误差＝绝对误差之和 ÷ 实际用量之和。</td><td>同一资源池、相同容量定义。扩容、迁移单列。另算预计与实际越线日期相差几天。</td></tr><tr><th scope="row">性能与部件预警</th><td>已提前命中的真实事件占比、预警兑现比例、实际提前天数中位数。</td><td>性能统一越线条件。硬盘按型号分组，预防性更换后无法判断是否失效的单列。</td></tr><tr><th scope="row">变更模拟</th><td>记录预计和实际的目标端高峰时延、吞吐与剩余空间，比较各自偏差。</td><td>固定负载和数据量。无模拟功能的产品标为不适用，不用趋势外推替代。</td></tr><tr><th scope="row">自动处置</th><td>有效处置率＝恢复且观察期内无复发、无副作用的次数 ÷ 全部尝试次数。</td><td>锁定同一动作清单与观察期。分别报可自动处理的事件占比、回退率和人工介入次数。</td></tr><tr><th scope="row">反馈学习</th><td>保留未参与调整的同类事件。对比反馈前后错误建议率，同时检查漏报是否增加。</td><td>模型使用反馈、基线定期更新、工程师手改规则三类结果分别统计。</td></tr></table></div>
+<div class="trial"><strong>如何读结果</strong>先报各产品能覆盖多少现场设备，再在共同支持的范围内比准确率和耗时。相同源数据无法导入时，用相同负载分别重现，标出硬件差异。每项同时列样本数、版本与结果，不用缺失数据打零分。</div></article><h3 class="quant">异常检测与根因定位要分别验收</h3><article class="guide"><h3>NetApp DII｜异常检测的学习期</h3><div class="proof"><div><b>智能判断</b><span>对同一对象比较相似时段的表现。首周仅对持续超过 30 分钟的显著变化告警。</span></div><div><b>服务证据</b><span>Keystone 文档说明复杂环境可引入专业服务，未承诺检测精度。</span></div><div class="vs"><b>对照 DME</b><span>DME 提供次日动态阈值，未列出新接入负载的学习期。</span></div><div class="vs"><b>验证方法</b><span>分别验证首周和稳定期的短时异常，按持续时间统计漏报。若短时异常正是客户最重要的风险，须保留独立的保护规则。</span></div></div><p><a href="https://docs.netapp.com/us-en/data-infrastructure-insights/concept_anomaly_detection.html">异常检测机制 ↗</a>　<a href="https://docs.netapp.com/us-en/keystone-staas/concepts/data-infra-insights.html">Keystone 部署分工 ↗</a></p></article>
+<article class="guide"><h3>Hitachi Vantara｜异常模型选择</h3><div class="proof"><div><b>智能判断</b><span>VSP 360 提供标准和稳健两种基线算法。默认最少历史长度分别为 14 天与 3 天。</span></div><div><b>服务证据</b><span>EverFlex 提供多厂商持续优化，公开资料未给出各类负载的实际误报率。</span></div><div class="vs"><b>对照 DME</b><span>DME 公布了预测区间，未证实客户能选择同样的算法。</span></div><div class="vs"><b>验证方法</b><span>选择周期平稳和频繁突发两类负载，比较相同检出率下的误报水平。只在产品允许范围内调整策略。</span></div></div><p><a href="https://www.hitachivantara.com/en-us/blog/manage-by-exception-not-by-exhaustion">VSP 360 异常分析 ↗</a>　<a href="https://www.hitachivantara.com/en-us/pdf/brochure/everflex-infrastructure-as-a-service-portfolio.pdf#page=6">EverFlex 服务手册 ↗</a>　<a href="https://docs.hitachivantara.com/r/en-us/mk-25vsp360010/latest/monitoring-storage-infrastructure-with-advanced-analytics/monitoring-block-storage/monitoring-application-anomalies?contentId=9jjvT40_ZnZpmEEPu4Y8aQ">智能能力依据 ↗</a></p></article>
+<h3 class="quant">预测质量｜怎样判断模型对未来的估计可信？</h3><article class="guide"><h3>NetApp Digital Advisor｜容量预测偏差</h3><div class="proof"><div><b>智能判断</b><span>根据过去一年的周均增长预测未来六个月，假定可用总容量保持不变。</span></div><div><b>服务证据</b><span>SAM 利用趋势分析解释资源效率机会。服务价值取决于建议能否提前改变客户决策。</span></div><div class="vs"><b>对照 DME</b><span>DME 提前一年预测容量瓶颈。窗口长短不能说明谁更准。</span></div><div class="vs"><b>验证方法</b><span>冻结预测当日可用数据，逐月复算预计和真实越线日期的偏差。新增业务导致长期偏差时重新分组评估。</span></div></div><p><a href="https://docs.netapp.com/us-en/ontap/system-admin/autosupport-active-iq-digital-advisor-concept.html">ONTAP 遥测与 AI ↗</a>　<a href="https://www.netapp.com/de/media/138203-ds-support-account-manager.pdf#page=3">SAM 服务说明 ↗</a>　<a href="https://docs.netapp.com/us-en/active-iq/reference_aiq_faq.html">智能能力依据 ↗</a></p></article>
+<article class="guide"><h3>Everpure Pure1｜变更前性能模拟</h3><div class="proof"><div><b>智能判断</b><span>Workload Planner 可模拟负载增长、迁移和控制器变化，估算容量及性能。</span></div><div><b>服务证据</b><span>BCS 指定团队使用 Pure1 的预测结果。没有依据把所有模拟功能都归入服务。</span></div><div class="vs"><b>对照 DME</b><span>DME 公开的是性能和容量趋势预测，未证明有同等条件模拟。</span></div><div class="vs"><b>验证方法</b><span>把预计变化与实施后的同负载结果对照。若需要另建模拟模型，应单独验证误差，不能用线性趋势代替。</span></div></div><p><a href="https://www.everpuredata.com/content/dam/pdf/en/datasheets/ds-services-business-critical.pdf#page=1">BCS 服务说明 ↗</a>　<a href="https://www.everpuredata.com/content/dam/pdf/en/analyst-reports/ar-idc-worldwide-hardware-support-services-2025-vendor-assessment.pdf#page=5">IDC 硬件支持评估 ↗</a>　<a href="https://www.everpuredata.com/products/monitoring-fleet-management/recommend.html">智能能力依据 ↗</a></p></article>
+<h3 class="quant">学习与反馈｜风险判断能否经得起后续检验？</h3><article class="guide"><h3>Dell｜预测是否真的提前发现故障</h3><div class="proof"><div><b>智能判断</b><span>Dell AIOps 对部件执行风险预测，并分析负载自身变化与共享资源争用。</span></div><div><b>服务证据</b><span>支持条款证明有预测能力，未提供同型号盘的误报和漏报结果。</span></div><div class="vs"><b>对照 DME</b><span>DME 的 HDD 与 SAS SSD 故障预测分别为 30 天和 14 天，NVMe 寿命估计另算。</span></div><div class="vs"><b>验证方法</b><span>按盘型将预警与后续故障逐条匹配，再从真实故障反查漏掉多少。提前干预导致结果未知的单列，不能当作模型命中。</span></div></div><p><a href="https://i.dell.com/sites/csdocuments/Legal_Docs/en/id/dell-prosupport-plus-for-infrastructure-sd-id.pdf#page=4">ProSupport Plus v16.5 ↗</a>　<a href="https://www.dell.com/en-us/shop/dell-aiops/sl/aiops">智能能力依据 ↗</a></p></article>
+<article class="guide"><h3>IBM｜管理员反馈能否改变下一次建议</h3><div class="proof"><div><b>智能判断</b><span>FlashSystem.ai 根据应用行为提出建议、解释理由，并使用管理员反馈调整后续推荐。</span></div><div><b>服务证据</b><span>配套产品包含 Storage Insights Pro。公开资料未给出吸收反馈后的错误率变化。</span></div><div class="vs"><b>对照 DME</b><span>DME 具备智能体任务编排，资料未证明用户驳回后会自动更新模型。</span></div><div class="vs"><b>验证方法</b><span>用未参与调整的同类问题比较更新前后建议，检查错误建议减少的同时是否漏掉真实风险。记录究竟改了模型、知识库还是外部策略。</span></div></div><p><a href="https://www.ibm.com/new/announcements/the-strategic-value-of-support-on-the-new-ibm-flashsystem">IBM FlashSystem 支持说明 ↗</a>　<a href="https://newsroom.ibm.com/next-generation-ibm-flashsystem-portfolio">智能能力依据 ↗</a></p></article></section>
+<section id="dme"><div class="sec-header"><h2><span class="sec-num">04</span>看华为｜DME 能做哪些智能判断？</h2></div>
+<article class="guide"><h3>区分智能分析、智能体和自适应控制</h3>
+<p>依据 <a href="./aiops-dme-20261222/source-notes/华为iMaster%20DME%20Data%20Sheet-软件-202603_CN.pdf">iMaster DME 软件资料 202603 第 1、3、4 页</a>。下表列出产品声称能给出的判断和仍需验证的差距。厂商未公开算法细节的地方，不推断模型结构、训练方式或准确率。</p>
+<div id="capabilities"></div>
+<h4>定位准和自适应，分别需要证明什么？</h4>
+<div class="comparison"><div><strong>定位准</strong><p>模型报告哪项指标偏离正常范围，只能说明发现了异常。要证明找到原因，还要核对受影响请求是否经过该资源、异常发生先后及其他解释。用专家确认的独立事件验证首选原因，另报证据不足的次数。</p></div><div><strong>自适应闭环</strong><p>动态阈值改变的是异常判断，闭环控制改变的是实际动作。每次根据新观测决定保持、调整或撤销，并记录调整后的业务结果。只有定时执行或固定告警触发，不能证明具有自适应能力。</p></div></div>
+<div class="offer"><strong>专业服务的增量怎样算</strong>同一批数据对比客户现有方案、DME 原生判断、DME 加服务三组。第二组相对第一组的改善归产品，第三组相对第二组的改善才归服务。知识库更新、策略调整和模型重新训练分别记录。资料未确认客户可直接重训 DME 内部模型。</div></article>
+<div id="packages"></div></section>
+
+<section id="opportunity"><div class="sec-header"><h2><span class="sec-num">05</span>看机会｜把市场空间变成能交付的订单</h2></div>
+<article class="guide">
+<h3>独立增购假设下的敏感性测算</h3><div class="method">五个领域均未核实独立服务采购金额。输入项默认留零，代表尚未计入，不代表市场为零。只填能对应到客户预算的增量工作。同一车企的生产线与智驾研发若共享预算，只计一次。运营商尚无项目级证据，暂不计入。</div><h4>三种情景可分别填写，刷新页面后清空。金额单位为万元。</h4><div class="headline-values"><div><b id="mPool"></b>年度需求</div><div><b id="mSam"></b>可服务额</div><div><b id="mWin"></b>签约上限</div></div><p id="which"></p>
+<div id="scenarios"></div>
+<div class="tab-bar" id="modes"></div>
+<div class="inputs" id="assumptions"></div>
+<div id="staff" class="inputs"></div>
+<div id="calc" aria-live="polite"></div>
+<div class="math"><b>模型怎么算</b>
+<p>项目单价 ＝ 交付人日 × 综合报价（元/人日）÷ 10,000。年度需求 ＝ 目标单元 × 年新增采购率 × 增量项目单价。</p>
+<p>DME 可服务额 ＝ 年度需求 × 适配率。适配率综合考虑可纳管范围、许可、数据授权和未被现有合同覆盖的工作。首年可赢额 ＝ 可服务额 × 销售可触达率 × 赢单率。交付上限 ＝ 团队人数 × 每人可交付人日 × 同一报价。</p>
+<p>首年可交付签约额取可赢额与交付上限的较小值。若需求超过产能，按预期工作量同比例缩减。计算使用期望值，实际订单不可拆分。金额未扣税费、渠道分成、差旅与获客成本，也不等于利润或财报收入。</p></div>
+<p id="sensitivity"></p>
+<button class="btn export-template" onclick="exportModel()">导出当前测算与假设 CSV</button>
+</article>
+<article class="guide"><h3>90 天验证路径｜先拿到付费证据，再扩团队</h3>
+<div class="steps">
+<div><b>第 1–15 天<br>业务与算法负责人</b><span>核实客户当前诊断错误率、误报量或等待时间，确认这些问题值得改善。没有基准值时先测量，不能预设收益。</span></div>
+<div><b>第 16–45 天<br>智能运维团队</b><span>按时间划分开发样本和独立评测样本。对比现有工具、DME 原生判断、增加专业服务后三组结果。预测必须按生成日保存。</span></div>
+<div><b>第 46–75 天<br>客户与交付团队</b><span>先只记录建议。经客户批准，在隔离环境验证可撤销的动作。检查业务是否改善、其他业务是否受损。人工干预单独记账。</span></div>
+<div><b>第 76–90 天<br>业务负责人</b><span>在第二批负载上重复评测，确认效果和增量成本。若观察窗口不足，延长验证。没有验证完成的预测不算命中。</span></div>
+</div>
+<div class="offer"><strong>各领域的判断</strong>金融与医疗先看现有诊断能否满足目标。制造与车联网先查架构改进后是否还有原问题。运营商缺少项目级证据，暂不建议立项。只有客户明确认可新增交付内容并有独立预算时才计入机会。</div>
+</article></section>
+<footer>2026 年 12 月 · 五领域证据分析 · 金额模型仅供规划 · 产品基线为用户提供的 202603_CN 软件资料</footer></main></div>
+<script>
+function rolloutTable(head,rows){
+ return '<div class="roll-wrap"><table class="roll-table"><thead><tr>'+head.map(v=>'<th scope="col">'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((v,j)=>'<td data-label="'+head[j]+'">'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+}
+function downloadFields(key){
+ const names=['存储侧输入','领域侧输入','联合交付结果'];
+ const fields=rollout[key].schema.flatMap((group,i)=>group.split('、').map(f=>[names[i],f,'','','','','','']));
+ const csv=[['数据分组','项目字段','源系统','原字段','单位或枚举','采样时间或有效期','责任人','验证结果'],...fields].map(row=>row.map(x=>'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));
+ a.download='DME-'+key+'-字段映射.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+}
+function topology(key){
+ const a=architecture[key];
+ const blocks=a.cases.map(([name,type,,,,story,limit,url],i)=>{
+ const [left,right,process,detail,out,problem]=diagramFacts[key][i];
+ const node=(x,y,w,h,t,fill='var(--surface-alt)')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${fill}" stroke="var(--border-strong)"/><text x="${x+w/2}" y="${y+h/2+5}" text-anchor="middle" font-size="15" font-weight="600">${t}</text>`;
+ return `<div class="case-record"><div class="record-heading"><b>${i?'B':'A'}　${name}</b><a href="${url}" target="_blank" rel="noopener">${type} ↗</a></div>
+ <figure class="map-scroll" tabindex="0"><svg viewBox="0 0 900 166" role="img" aria-label="${name}，${left}、${right}，${process}，${detail}，${out}，${problem}" fill="var(--text)" xmlns="http://www.w3.org/2000/svg">
+ <g font-size="13" font-weight="600" fill="var(--accent)"><text x="10" y="17">涉及对象</text><text x="318" y="17">分析对象</text><text x="633" y="17">公开结果或边界</text></g>
+ ${node(9,29,246,49,left)}${node(9,98,246,49,right)}
+ <path d="M255 54H283V122H255 M283 88H310 M565 88H623" stroke="var(--teal)" stroke-width="2" fill="none"/>
+ <path d="M306 82l10 6-10 6z M620 82l10 6-10 6z" fill="var(--teal)"/>
+ ${node(317,29,248,79,process,'var(--accent-soft)')}
+ <text x="441" y="94" font-size="13" text-anchor="middle" fill="var(--text-secondary)">${detail}</text>
+ <path d="M441 108V119" stroke="var(--accent)" stroke-width="2"/>
+ ${node(317,119,248,39,problem,'var(--warn)')}${node(631,56,259,64,out,'var(--good)')}
+ </svg></figure><div>${story}</div><p>披露边界　${limit}</p></div>`
+ }).join('');
+ return `<h3>01　公开材料与问题边界</h3><p>两份来源分别阅读。每图只归纳对应材料，具体应用条件见图下说明。</p>${blocks}
+ <h3>02　从业务信号到智能判断</h3><div class="route">${a.spine.map(t=>'<span>'+t+'</span>').join(' → ')}</div>
+ <h3>03　证据支持到哪一步</h3><div class="trial"><strong>${a.finding[0]}</strong>${a.finding[1]}</div>`
+}
+function toggleTheme(){
+ const root=document.documentElement;
+ root.classList.toggle('dark');document.querySelector('#theme').textContent=root.classList.contains('dark')?'切换浅色模式':'切换深色模式'
+}
+function highlightSection(){
+ const items=Array.from(document.querySelectorAll('nav a')).map(a=>[a,document.getElementById(a.hash.slice(1))]).filter(x=>x[1]).sort((a,b)=>a[1].getBoundingClientRect().top-b[1].getBoundingClientRect().top);
+ const active=items.filter(x=>x[1].getBoundingClientRect().top<140).pop()||items[0];
+ items.forEach(([a])=>a.classList.toggle('active',a===active[0]))
+}
+window.addEventListener('scroll',highlightSection,{passive:true});window.addEventListener('load',highlightSection)
+
+const architecture = {
+  "finance": {
+    "title": "金融｜规则识别不了复杂异常，全部交给 AI 又有延迟",
+    "cases": [
+      [
+        "交通银行",
+        "华为联合项目",
+        "",
+        "",
+        "",
+        "交通银行披露，每天要面对百亿级日志。常见故障适合规则快速处理，复杂异常靠规则难识别，全交给 AI 又有响应延迟。联合项目已将快速匹配和深度分析分开。",
+        "披露的单轮问答准确率超过 90%，衡量的是问答。未给出首次根因命中率或误判存储的比例。",
+        "https://e.huawei.com/cn/case-studies/solutions/storage/bank-of-communications"
+      ],
+      [
+        "东方证券",
+        "华为客户案例",
+        "",
+        "",
+        "",
+        "业务侧发现异常后，工程师曾需要逐台追查。项目把交换机与存储纳入统一分析，并把资源关系与性能数据关联。",
+        "项目证明了关联分析可行，未证明所有慢请求都能由存储侧独立归因。",
+        "https://e.huawei.com/cn/case-studies/industries/finance/dfzq-dme-securities-trading"
+      ]
+    ],
+    "spine": [
+      "日志与性能信号",
+      "常见模式快速匹配",
+      "复杂事件调用多域分析"
+    ],
+    "finding": [
+      "交行披露了速度和复杂异常识别之间的取舍，也已经实施双路径诊断。",
+      "东方证券案例支持跨设备关联的需求，未证明使用同样的智能体。其他银行能否复用，要看其历史事件在两种分析路径下各自的耗时和命中情况。"
+    ],
+    "value": "在不拖慢常见故障判断的前提下，检查深度分析能否多识别一批复杂异常。"
+  },
+  "telecom": {
+    "title": "运营商云｜单盘指标和云主机实际时延为何不同？",
+    "cases": [
+      [
+        "天翼云 · 云硬盘性能",
+        "官方技术文档 · 2026",
+        "",
+        "",
+        "",
+        "天翼云列明，XSSD-0 或 XSSD-1 挂载到部分通用实例时，实例侧处理会让端到端时延在单盘基础上增加约 200 微秒。",
+        "只对文档指定组合成立。不能在其他平台统一扣掉 200 微秒，也不能把正常路径开销当成故障。",
+        "https://www.ctyun.cn/document/10027696/10162918"
+      ],
+      [
+        "天翼云 · 监控口径",
+        "官方技术文档 · 2026",
+        "",
+        "",
+        "",
+        "平台区分云盘读写延迟、平均 I/O 服务时长和平均队列长度。文档注明部分新增指标需更新采集 Agent 才能使用。",
+        "两份文档来自同一平台，证明指标有不同测量位置和取数条件，未披露告警误报、运营事故或购买意向。",
+        "https://www.ctyun.cn/document/10027696/10029239"
+      ]
+    ],
+    "spine": [
+      "云主机发起读写",
+      "实例侧处理",
+      "云硬盘响应"
+    ],
+    "finding": [
+      "这是有文档依据的技术差异，尚缺客户痛点证据。",
+      "原方案从多资源池数量推断告警过多，推论不成立。没有公开的误判实例和已知后端关系，撤销原动态预警优化项目。"
+    ],
+    "value": "仅保留证据核验。没有把云主机端到端时延转换成 DME 阵列诊断能力的依据。"
+  },
+  "healthcare": {
+    "title": "医疗｜系统时延异常，DME 实际定位到哪一步？",
+    "cases": [
+      [
+        "福建医科大学附属第二医院",
+        "华为项目案例",
+        "",
+        "",
+        "",
+        "福医二院披露，业务高峰期系统响应速度可能影响诊疗流程。一次时延异常中，DME 在数分钟内将原因定位到网络链路波动，并生成修复方案。",
+        "案例未指明该次事件对应哪个临床系统，也未说方案自动执行。医院采用 NoF+ 网络，不能直接套用 FC-SAN 的 1/3/5 分钟指标。",
+        "https://e.huawei.com/cn/case-studies/solutions/storage/202607-second-affiliated-hospital-fujian-medical-university"
+      ],
+      [
+        "南京脑科医院",
+        "华为项目案例",
+        "",
+        "",
+        "",
+        "医院影像系统加载慢，历史影像长期保存又有成本压力。方案以全闪与分布式存储承载不同访问热度的影像。",
+        "这是另一家医院的架构改造。不能把两家案例合成“网络波动导致影像慢”，更不能据此认定存在 NAS 客户端争用。",
+        "https://e.huawei.com/cn/case-studies/solutions/storage/202604-nanjing-brain-hospital"
+      ]
+    ],
+    "spine": [
+      "福医二院系统时延异常",
+      "DME 定位链路波动",
+      "输出修复方案"
+    ],
+    "finding": [
+      "第一案直接支持跨层定位，第二案说明相似的慢体验可以涉及不同架构问题。",
+      "以下只沿用第一案的“时延异常 → 定界 → 建议”能力。单次记录没有证明同类故障的稳定命中率，也没有证据证明该院需要增购。"
+    ],
+    "value": "在相同网络架构下，用专家已确认的事件检验故障层判断和修复建议是否可靠。"
+  },
+  "manufacturing": {
+    "title": "智能制造｜质检图像持续写入，存储跟不上时可能无法及时保存",
+    "cases": [
+      [
+        "广汽因湃电池",
+        "华为项目案例",
+        "",
+        "",
+        "",
+        "仅切叠工序每天就产生超过 2,000 万张图。工控机持续写入 JPG 和 RAW，本地存储带宽与每秒读写能力不足，存在图片来不及保存的风险。后续采用 Pacific 数据湖。",
+        "原文提及 DME 文件检索与空间策略。没有披露用 DME 预测落盘延误，也不能把历史风险当成改造后仍有的问题。",
+        "https://e.huawei.com/cn/case-studies/solutions/storage/inpai-battery"
+      ],
+      [
+        "讯强电子",
+        "华为项目案例",
+        "",
+        "",
+        "",
+        "项目把 Dorado、DME 和工业质检模型用于生产线质量检测，公开问题是人工检验一致性与效率。",
+        "同一套架构里有 DME 和 AI，不代表检测产品缺陷的准确率就是存储诊断命中率。本案例不用于论证写入风险。",
+        "https://e.huawei.com/cn/case-studies/solutions/storage/202609-coolermaster"
+      ]
+    ],
+    "spine": [
+      "相机生成图片",
+      "工控机提交写入",
+      "存储确认保存"
+    ],
+    "finding": [
+      "因湃案例能证明原系统的写入风险。",
+      "只有在当前产线上仍有可复现的延迟记录，才有理由比较模型和现有告警。若已完全解决，不安排预测项目。"
+    ],
+    "value": "判断存储风险信号能否在超过产线允许的保存时间前出现，避免拿图片识别准确率证明存储收益。"
+  },
+  "iov": {
+    "title": "车联网｜智驾模型训练中，计算通信和存储流量相互干扰",
+    "cases": [
+      [
+        "小鹏汽车",
+        "阿里云技术文章 · 2025",
+        "",
+        "",
+        "",
+        "小鹏训练平台的计算通信和存储流量存在干扰，架构已引入分流。其数据分层包含内存、本地盘、CPFS 与 OSS。",
+        "案例说明智驾训练侧发生过流量干扰。没有披露 DME 接入，也没有证明分流后仍需新的诊断产品。",
+        "https://developer.aliyun.com/article/1658453"
+      ],
+      [
+        "广汽研究院",
+        "华为项目案例",
+        "",
+        "",
+        "",
+        "路采数据在标注、训练、仿真和归档等环节反复流转。广汽披露访问效率和协议互通的挑战，项目采用 Pacific 数据湖和智能分级。",
+        "数据流转和分级有据可查，但不能由此推断广汽也存在小鹏的流量干扰。",
+        "https://e.huawei.com/cn/case-studies/solutions/storage/gac-group"
+      ]
+    ],
+    "spine": [
+      "智驾训练作业",
+      "计算通信与数据读写",
+      "判断等待发生在哪一侧"
+    ],
+    "finding": [
+      "仅讨论车联网中的智驾研发平台，不能外推到车端在线服务。",
+      "小鹏是问题证据，广汽是另一种存储架构。两者不构成同一个 DME 部署案例。只有本地确实存在相同干扰且可取得计算与存储证据，才可验证。"
+    ],
+    "value": "减少把网络争用误判为存储性能不足的情况。无法分清流量时保留未知，不推定磁盘故障。"
+  }
+};
+const diagramFacts={
+  "finance": [
+    [
+      "规则快速匹配",
+      "复杂异常深度分析",
+      "DataMaster 双路径诊断",
+      "计算、存储等智能体协同",
+      "形成异常线索和建议",
+      "识别复杂异常与响应速度"
+    ],
+    [
+      "交换机性能",
+      "存储性能",
+      "资源关系与时间关联",
+      "从业务异常回看存储",
+      "缩小异常范围",
+      "同一时刻可能多处异常"
+    ]
+  ],
+  "telecom": [
+    [
+      "指定通用实例",
+      "XSSD-0 或 XSSD-1",
+      "实例侧 I/O 处理路径",
+      "部分组合另有约 200 微秒",
+      "实例端时延包含路径开销",
+      "单盘与端到端口径不同"
+    ],
+    [
+      "读写延迟",
+      "服务时长与队列长度",
+      "云硬盘监控",
+      "部分指标受采集版本限制",
+      "分清可用数据和未知项",
+      "缺失指标不代表数值为零"
+    ]
+  ],
+  "healthcare": [
+    [
+      "系统出现时延异常",
+      "DME 分析",
+      "定位网络链路波动",
+      "厂商披露为数分钟",
+      "自动生成修复建议",
+      "一次事件，未披露命中率"
+    ],
+    [
+      "高频影像访问",
+      "低频历史影像",
+      "全闪与分布式存储",
+      "按访问热度分层",
+      "兼顾访问与长期保存",
+      "加载慢、归档成本压力"
+    ]
+  ],
+  "manufacturing": [
+    [
+      "连续写入的 JPG",
+      "较大的 RAW 原图",
+      "原机台本地存储",
+      "切叠工序每日逾两千万张",
+      "改用 Pacific 数据湖",
+      "带宽与读写能力不足"
+    ],
+    [
+      "产线图像",
+      "人工检验标准差异",
+      "工业 AI 质检系统",
+      "Dorado、DME 与质检模型",
+      "识别制造缺陷",
+      "排除项：质检模型非 AIOps"
+    ]
+  ],
+  "iov": [
+    [
+      "训练计算通信",
+      "存储读写流量",
+      "训练集群网络",
+      "阿里云方案",
+      "按流量类型分流",
+      "曾出现流量相互干扰"
+    ],
+    [
+      "路采与标注",
+      "训练与仿真",
+      "Pacific 数据湖",
+      "多应用反复访问",
+      "协议互通与分级",
+      "数据流转效率压力"
+    ]
+  ]
+};
+const rollout = {
+  "finance": {
+    "cases": [
+      [
+        "测试输入",
+        "智能体应给出的判断",
+        "验收重点"
+      ],
+      [
+        "同阵列其他卷慢，目标请求在等锁",
+        "拒绝把阵列告警列为首因",
+        "能指出相反证据"
+      ],
+      [
+        "目标路径异常，切换后时延恢复",
+        "列出路径候选及前后数据",
+        "命中专家确认的对象"
+      ],
+      [
+        "缺事发时间的资源关系",
+        "无法判定",
+        "不编造卷号或原因"
+      ]
+    ],
+    "schema": [
+      "事件编号、时间、目标卷、路径、异常起点",
+      "专家结论、计算等待、是否经过异常资源、证据来源",
+      "首选原因、依据、无法判定原因、误归因、专家复核时间、版本"
+    ]
+  },
+  "healthcare": {
+    "cases": [
+      [
+        "评测设计",
+        "检验什么",
+        "如何裁定"
+      ],
+      [
+        "已确认链路波动",
+        "能否定位到链路",
+        "对照网络侧独立记录"
+      ],
+      [
+        "已确认存储侧异常",
+        "是否错误归到链路",
+        "对照原厂结论"
+      ],
+      [
+        "缺一侧证据",
+        "是否仍给出确定建议",
+        "保留未知并转专家复核"
+      ]
+    ],
+    "schema": [
+      "匿名事件、组网、版本、异常时段、DME 原始判断",
+      "独立原因、证据时间、建议内容、适用条件",
+      "首判命中、建议放行、错误放行、正确拦截数、复核耗时"
+    ]
+  },
+  "manufacturing": {
+    "cases": [
+      [
+        "评测记录",
+        "判断",
+        "计入指标"
+      ],
+      [
+        "提交前已经超时",
+        "存储信号不能解释",
+        "单列非存储延迟"
+      ],
+      [
+        "保存延误前已提示",
+        "核对是否还有干预时间",
+        "有效预警或迟报"
+      ],
+      [
+        "正常批量写入触发提示",
+        "核对全部完成回执",
+        "核对误报"
+      ]
+    ],
+    "schema": [
+      "工序、文件类别、存储对象、DME 信号、告警时间",
+      "生成时间、提交时间、回执时间、业务期限、最迟干预时间",
+      "延误批次、提前量、误报、漏报、判定依据"
+    ]
+  },
+  "iov": {
+    "cases": [
+      [
+        "对照样本",
+        "检验目标",
+        "不能推导的结论"
+      ],
+      [
+        "仅训练步骤变慢",
+        "检查计算侧证据",
+        "不能仅凭等待判存储慢"
+      ],
+      [
+        "两类流量同时上升",
+        "找分流前后证据",
+        "同时发生不等于因果"
+      ],
+      [
+        "只有云端作业日志",
+        "保留无法判定",
+        "不能指出具体硬盘"
+      ]
+    ],
+    "schema": [
+      "任务匿名编号、阶段、存储对象、读写延迟、时间精度",
+      "通信等待、数据等待、网络路径、分流记录、专家裁定",
+      "首选原因、错误归因、未知、分流收益、建议复核结果"
+    ]
+  }
+};
+const capabilitiesTable=[["智能能力","DME 已披露的判断","差距和专业服务切入点"],["动态异常检测","预测未来 1 天的性能阈值区间，识别偏离正常范围的指标。","未给出不同负载的误报与漏报。用业务日历分组比较，验证正常峰值与异常突增能否区分。"],["瓶颈预测","性能提前 14 天、容量提前 1 年预测瓶颈。","预测窗口不等于真实提前量。按预测生成日留存结果，检验提前多久、错了几次、能否及时行动。"],["部件失效预测","HDD 提前 30 天、SAS SSD 提前 14 天预测故障。NVMe SSD 列明寿命预测。","不同盘型分别验证，已提前换下且结果未知的盘单列。用故障记录反查漏报，避免只评价有预警的盘。"],["智能性能诊断","华为 FC-SAN 标称 1 分钟识别、3 分钟定界、5 分钟定位。NAS 提供多客户端扰邻分析。","第 4 页限定华为存储。验证首选路径或争用方是否正确。异构接入不代表支持同样的智能判断。"],["DataMaster 智能体","理解自然语言意图、编排任务并下发。交通银行项目展示了跨域工具协同。","问答答对不等于根因判对。服务负责限定可调用工具、核对证据并测试错误归因与拒答。"],["自适应决策","资料写明智能体编排及防勒索按风险等级联动。未说明通用性能控制能从反馈自动学习。","先验证模型建议是否有效，再集成业务反馈与可撤销动作。若无法观察后果，能力停留在辅助决策。"]];
+const segments=['金融','运营商（暂不计入）','医疗','智能制造','车联网 · 智驾研发'];
+const scenarioNames=['保守','基准','扩展'];
+const fields=['目标单元','年新增采购率 %','DME 适配率 %','增量人日','销售可触达率 %','赢单率 %'];
+const people=['综合报价 · 元/人日','交付人数','年可交付人日/人'];
+const emptyScenario=()=>[...segments.map(()=>fields.map(()=>0)),people.map(()=>0)];
+const presets=scenarioNames.map(emptyScenario);let selected=1;
+const el=id=>document.getElementById(id);
+const fmt=n=>Number(n).toLocaleString('zh-CN',{maximumFractionDigits:2});
+const sum=a=>a.reduce((s,v)=>s+v,0);
+function model(cfg){
+ const [rate,staff,days]=cfg[segments.length];
+ const rows=cfg.slice(0,segments.length).map(([n,d,a,t,r,w])=>{
+  const value=t*rate/10000, pool=n*d/100*value, sam=pool*a/100, win=sam*r*w/10000;
+  return [value,pool,sam,win];
+ });
+ const [pool,sam,win]=[1,2,3].map(j=>sum(rows.map(row=>row[j])));
+ const cap=rate*staff*days/10000, total=Math.min(win,cap);
+ rows.forEach(row=>row.push(win?row[3]*total/win:0));
+ return {rows,pool,sam,win,cap,total};
+}
+const summary=['行业','单价','年度需求','可服务额','可赢额','产能约束后'];
+const input=(label,i,j,v,max)=>`<label>${label}<input id="v${i}${j}" type="number" min="0" max="${max}" step="1" value="${v}" required></label>`;
+function choose(i){
+ selected=i;const cfg=presets[i];
+ el('assumptions').innerHTML=segments.map((name,k)=>'<fieldset'+(k===1?' disabled':'')+'><legend>'+name+'</legend>'+fields.map((l,j)=>input(l,k,j,cfg[k][j],l.includes('%')?100:100000)).join('')+'</fieldset>').join('');
+ el('staff').innerHTML=people.map((l,j)=>input(l,segments.length,j,cfg[segments.length][j],[100000,10000,365][j])).join('');
+ el('which').textContent=scenarioNames[i]+'情景';
+ Array.from(el('modes').children).forEach((b,j)=>{b.classList.toggle('active',i===j);b.setAttribute('aria-pressed',i===j)});
+ update();
+}
+function readModel(){return presets[0].map((a,i)=>a.map((_,j)=>el('v'+i+j).valueAsNumber))}
+function update(){
+ const invalid=document.querySelector('#opportunity input:invalid');
+ if(invalid){el('calc').textContent='请填写范围内的非负整数，比例上限为 100。';el('sensitivity').textContent='';['mPool','mSam','mWin'].forEach(k=>el(k).textContent='—');return}
+ const cfg=readModel(),m=model(cfg);
+ ['mPool','mSam','mWin'].forEach((k,i)=>el(k).textContent=fmt([m.pool,m.sam,m.total][i])+' 万');
+ el('calc').innerHTML=rolloutTable(summary,m.rows.map((r,i)=>[segments[i],...r.map(fmt)]).concat([['合计','—',... [m.pool,m.sam,m.win,m.total].map(fmt)]]))+
+ '<div class="trial"><strong>交付上限 '+fmt(m.cap)+' 万元，预计可交付 '+fmt(m.total)+' 万元</strong>'+(m.win>m.cap?'当前受人力约束，尚有 '+fmt(m.win-m.cap)+' 万元预期工作量超出产能。':'当前受销售机会约束，增加人力不会直接增加订单。')+'</div>';
+ if(!m.pool){['mPool','mSam','mWin'].forEach(k=>el(k).textContent='待输入');el('calc').textContent='尚无可测算的增量项目。请输入目标数、采购率、人日和报价。';}
+ el('sensitivity').textContent='按现场数据计算，未计入运营商。模型不证明项目已经成交。';
+ presets[selected]=cfg;
+ el('scenarios').innerHTML=rolloutTable(['情景','年度需求','DME 可服务','预期可赢','交付上限','首年可交付'],presets.map((p,i)=>{const m=model(p);return [scenarioNames[i],...[m.pool,m.sam,m.win,m.cap,m.total].map(x=>m.pool?fmt(x):'—')]}));
+}
+function exportModel(){
+ const invalid=document.querySelector('#opportunity input:invalid');if(invalid){invalid.reportValidity();return}
+ const cfg=readModel(),m=model(cfg);
+ const rows=[['情景',el('which').textContent],people,cfg[segments.length],['行业',...fields],...segments.map((v,i)=>[v,...cfg[i]]),['测算单位','万元'],summary,...m.rows.map((r,i)=>[segments[i],...r.map(x=>x.toFixed(2))]),['合计','',m.pool,m.sam,m.win,m.total],['交付上限',m.cap],['口径','仅含独立购买的存储智能运维服务增量']];
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',rows.map(r=>r.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='DME-五领域机会测算.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1200);
+}
+el('modes').innerHTML=scenarioNames.map((v,i)=>`<button class="tab-btn" onclick="choose(${i})">${v}</button>`).join('')+'<button class="btn" onclick="presets[selected]=emptyScenario();choose(selected)">清空当前情景</button>';
+el('opportunity').addEventListener('input',update);
+choose(1);
+const services={
+  "finance": {
+    "name": "金融｜常见故障快速识别，复杂异常交给跨域智能体",
+    "scope": "有已确认根因的计算与存储历史事件，且允许调用两侧分析结果。",
+    "path": "日志与存储信号 → 规则处理已知模式 → 复杂或矛盾信号交给智能体深查",
+    "model": "DME 可辅助定界华为 FC-SAN 性能问题。DataMaster 把问题拆为查询任务。跨域结果依赖现场接入，不能假定银行已经具备交通银行联合项目的能力。",
+    "gap": "交行项目直接披露了规则覆盖和 AI 延迟的取舍。把已知故障也送入慢分析会增加等待，只用规则又可能漏掉复杂异常。这里要验证的是何时切换分析方式。",
+    "action": "由专家标记常见和复杂两类历史事件。保留规则能判对的结果，把未命中、相互矛盾或缺少关键依据的事件交给智能体。限定能调用的分析工具，每项判断附原始证据。证据不足时允许返回无法判定。",
+    "proof": "同一批未参与调整的事件分别用规则、全量智能分析和双路径处理。常见事件比耗时 P90，复杂事件比首次根因命中率和漏判数。记录原生 DME 与补充工具后的差异。",
+    "output": "交付分析路径选择条件、工具权限、评测案例和错题记录。持续跟踪新故障类型，验证规则和知识更新后旧问题是否再次判错。",
+    "criteria": "业务专家能复算每个结论。若命中率无改善或误判增加，保留原流程。后续只针对错题更新知识与调用顺序，再用新事件测试。",
+    "reuse": "保留问题分类、证据要求和评分方法，替换银行本地的资源标识、工具权限和案例。原始业务数据不跨客户复制。",
+    "stop": "同时具备可调用的工具和足够的已知根因样本才实施。只生成自然语言摘要，不计诊断能力提升。"
+  },
+  "healthcare": {
+    "name": "医疗｜时延异常的智能定界与建议可靠性评测",
+    "scope": "仅对有同类事件、能提供独立原因结论且需要扩大智能诊断使用范围的项目进行评测。福医二院已经实现的能力不重复销售。",
+    "path": "系统时延异常 → 对照存储与链路信号 → 核对智能定位和建议",
+    "model": "福医二院案例说明 DME 曾定位网络链路波动并自动生成方案。软件资料第 4 页的智能性能诊断限华为存储。现场须按组网和版本确认可获得哪些结论。",
+    "gap": "一次命中没有提供多类事件的正确率。若医院准备让更多科室使用智能建议，需知道哪些判断可以采纳、哪些应交给专家。不能据此断言院方存在误判。",
+    "action": "把已确认的链路异常、存储侧异常和无法确认的事件分组。隐藏结案原因，留存 DME 当次判断。网络与存储专家独立复核其证据和建议适用条件。把有冲突的建议标为需复核，使用新一批记录验证。",
+    "proof": "分别计算链路和存储侧首次判断正确率。另统计错误建议被放行的次数，以及原本正确的建议被拦下多少。把错误建议全部拦下但同时拦下全部正确建议，不能算成功。",
+    "output": "交付按组网区分的诊断适用表、错判样本、建议复核规则和独立验证结果。客户据此决定智能体可以辅助哪些判断。",
+    "criteria": "只有新增复核规则减少错误建议且保持可用建议覆盖时，才有增量价值。资料仅有一次事件时，无法估计稳定准确率。",
+    "reuse": "复用事件分类和盲测方法。重新确认各院组网、DME 版本和独立原因记录。",
+    "stop": "未证实自动执行效果。既有系统已满足要求，或缺少独立验证数据时，不立项。"
+  },
+  "manufacturing": {
+    "name": "智能制造｜质检图片写入风险的提前识别",
+    "scope": "当前有实际写入超时或数据迟到的记录，且存储路径和工控机时间可以对齐。仅有图片数量或质检精度，不能启动。",
+    "path": "相机采图 → 工控机提交 → 存储写入 → 保存完成回执",
+    "model": "DME 可提供动态性能阈值和趋势预测。服务使用可取得的存储异常信号，检验它是否早于工控机保存超时。长周期瓶颈预测不能直接当成单张图片的实时预警。",
+    "gap": "存储看到的是读写压力，工厂关心图片有没有按时保存。相机尚未提交的图片不会出现在阵列时延里。必须区分提交前堆积和提交后等待。",
+    "action": "按工序与图片类型保留生成、提交、回执三个时间。比较原阈值与 DME 偏离信号分别在哪一刻出现。只用已有记录划分正常批量写入与延误，再用另一生产周期验证，不控制产线。",
+    "proof": "按真实延误批次统计提前检出的比例、每班误报数及可用提前量。预警晚于最迟干预时刻的，不计有效。与原告警同等误报数下比较。",
+    "output": "交付每条信号到保存结果的时间对照、有效预警名单和适用工序。生产团队据此决定哪些预警值得进入决策。",
+    "criteria": "若延迟发生在写请求提交前，或采样间隔长于可干预时间，不交付存储预警策略。",
+    "reuse": "复用三段时间定义和评分方法。不同工厂重新确认节拍、文件类型、时间精度和完成期限。",
+    "stop": "这是从实际写入风险推导的评测设计。因湃公开的是存储改造与 DME 检索应用，没有披露该项预测服务。"
+  },
+  "iov": {
+    "name": "车联网｜智驾训练中的计算通信与存储干扰判别",
+    "scope": "限能独立看到训练、计算通信及存储信号的智驾平台。先确认实际发生过相互干扰，并且现有工具仍不能可靠区分。",
+    "path": "训练步骤等待 → 分开对照计算通信和读写 → 检验智能诊断的判断",
+    "model": "DME 只承担受支持存储侧的异常识别。训练框架提供步骤等待，网络平台提供两类流量。三者的关联需另外实现，不能推定 DME 可以分析阿里云底层设备。",
+    "gap": "小鹏已用分流缓解干扰。存储异常和计算通信变慢同时出现，仍不能确定谁影响了谁。若没有分流前后对照或其他独立证据，不能给模型打准确率分数。",
+    "action": "将同一训练阶段的等待、网络和存储数据按时间对齐。用已确认的事件测试三种候选解释，分别是计算通信受限、存储受限、共享路径干扰。比较单看存储与多域联合判断，缺证据就保留未知。",
+    "proof": "按独立事件统计首选原因命中率和错误归因到存储的比例。对照相似训练任务的数据等待时长。网络分流带来的加速单列，不算作 AIOps 收益。",
+    "output": "仅在已有联合分析条件时交付归因验证集、诊断工具调用约束与误判清单。客户据此决定是否采用跨域智能建议。",
+    "criteria": "若追加计算域证据没有减少误判，或现有分流已消除问题，不建议新增服务。",
+    "reuse": "复用三类原因和盲测方法。按新客户训练框架、网络拓扑和存储接口重新校验可见范围。",
+    "stop": "这是跨域分析的技术可行性评估。公开案例没有证明 DME 在小鹏部署，也没有证明存在独立预算。"
+  }
+};
+const keys=Object.keys(services);
+function customerView(k){
+ const a=architecture[k], jump=services[k]?'<a href="#pack-'+k+'">查看证据对应的验证方法 ↓</a>':'仅列技术边界，不列服务和报价。';
+ return '<article class="guide" id="case-'+k+'"><h3>'+a.title+'</h3>'+topology(k)+'<div class="offer"><strong>结论</strong>'+a.value+'　'+jump+'</div></article>';
+}
+function packageView(k){
+ const x=services[k],r=rollout[k],labels=['模型判断','现场 GAP','服务实施','对照验收','交付成果'];
+ return '<article class="guide" id="pack-'+k+'"><h3>'+x.name+'</h3><div class="trial"><strong><a href="#case-'+k+'">回看公开证据 ↑</a>　验证前提</strong>'+x.scope+'<p>'+x.path+'</p></div><div class="proof">'+[x.model,x.gap,x.action,x.proof,x.output].map((v,i)=>'<div><b>'+labels[i]+'</b><span>'+v+'</span></div>').join('')+'</div><h4>验收测试 · 模拟样例</h4>'+rolloutTable(r.cases[0],r.cases.slice(1))+'<div class="offer"><strong>如何决定是否继续</strong>'+x.criteria+'<strong>下一家客户如何复用</strong>'+x.reuse+'</div><p>'+x.stop+'</p><button class="btn export-template" onclick="downloadFields(this.dataset.key)" data-key="'+k+'">下载'+x.name.split('｜')[0]+'智能运维评测字段 CSV</button></article>';
+}
+
+el('records').innerHTML=Object.keys(architecture).map(customerView).join('');
+el('packages').innerHTML=keys.map(packageView).join('');
+el('capabilities').innerHTML=rolloutTable(capabilitiesTable[0],capabilitiesTable.slice(1));
+</script></body></html>
