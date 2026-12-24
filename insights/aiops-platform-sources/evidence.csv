@@ -1,0 +1,54 @@
+﻿编号,资料,日期或版本,证据状态,指标或事项,数据或能力,边界,定位,原文,核对日期
+R01,交通银行 · 孙磊，《中国金融电脑》,2025-06,行方披露,全行运维平台,三层七域运维数据模型与配置关系,行方建设，未披露全部软件采购分工,第二部分 AI for DC,https://www.fcc.com.cn/magazine/financial-computer-of-china/2506/13244.shtml,2026-12-24
+R01,交通银行 · 孙磊，《中国金融电脑》,2025-06,行方披露,网络变更 AI 审核覆盖率,超过 80%,覆盖率与准确率不同,第二部分 AI for DC,https://www.fcc.com.cn/magazine/financial-computer-of-china/2506/13244.shtml,2026-12-24
+R01,交通银行 · 孙磊，《中国金融电脑》,2025-06,预计,运维工单效率提升,约 20%,非上线实绩,第二部分 AI for DC,https://www.fcc.com.cn/magazine/financial-computer-of-china/2506/13244.shtml,2026-12-24
+R02,华为 · 交通银行与 DataMaster,2025 项目,厂商联合实践,存储分析,决策、编排和多领域智能体协作,未披露存储生产变更自动回滚率,双路径诊断、多智能体架构,https://e.huawei.com/cn/case-studies/solutions/storage/bank-of-communications,2026-12-24
+R02,华为 · 交通银行与 DataMaster,2025 项目,联合实践,单轮问答准确率,超 90%,非故障诊断准确率,双路径诊断、多智能体架构,https://e.huawei.com/cn/case-studies/solutions/storage/bank-of-communications,2026-12-24
+R02,华为 · 交通银行与 DataMaster,2025 项目,联合实践,多轮对话理解融合度,85% 以上,原文指标,双路径诊断、多智能体架构,https://e.huawei.com/cn/case-studies/solutions/storage/bank-of-communications,2026-12-24
+R02,华为 · 交通银行与 DataMaster,2025 项目,联合实践,锁定异常线索,分钟级,未给出恢复耗时,双路径诊断、多智能体架构,https://e.huawei.com/cn/case-studies/solutions/storage/bank-of-communications,2026-12-24
+R03,移动支付网 · 工商银行智能运维体系建设,2024-10-17,历史案例,投产风险,配置差异和投产前后波形检查,媒体披露的历史实践,图 3 至图 5,https://www.mpaypass.com.cn/news/202410/17120222.html,2026-12-24
+R04,云智慧 · 东南亚银行 Castrel AI 项目,2026-11-30,中标与验证,跨域根因分析,智能体提出路径，银行团队确认原因,匿名客户，按厂商披露记录,支付系统故障分析和项目预估,https://cloudwise.com/cn/about/news/407.html,2026-12-24
+R04,云智慧 · 东南亚银行 Castrel AI 项目,2026-11-30,项目预估,关键故障平均恢复时间,180–240 分钟预计降至 100–140 分钟,没有长期实绩,支付系统故障分析和项目预估,https://cloudwise.com/cn/about/news/407.html,2026-12-24
+R05,TM Forum · China Mobile 智能运营中心,2025-09-03,行业组织案例,省级推广,广东与浙江分别验证不同场景,与中兴通讯传输网案例分开统计,Key results，Guangdong Mobile,https://inform.tmforum.org/research-and-analysis/case-studies/china-mobile-achieves-level-4-an-in-network-operation-center-with-intelligent-agents,2026-12-24
+R05,TM Forum · China Mobile 智能运营中心,2025-09-03,案例结果,广东 IP 回传故障平均修复时间,降低 25%,限该场景,Key results，Guangdong Mobile,https://inform.tmforum.org/research-and-analysis/case-studies/china-mobile-achieves-level-4-an-in-network-operation-center-with-intelligent-agents,2026-12-24
+R06,中兴通讯 · 浙江移动传输网多层智能体,2025-08-20,现网案例,传输网协作,主工作台分派任务，厂家诊断和执行,软故障有人决策，物理故障需要到场,工作台与厂家 OMC 分工、故障诊断阶段,https://www.zte.com.cn/china/solutions_latest/optical_network_cn/2025/_multi-agent_.html,2026-12-24
+R06,中兴通讯 · 浙江移动传输网多层智能体,2025-08-20,厂商披露,浙江传输故障诊断时间,原平均 30 分钟以上降至 5 分钟以内,不含现场修理时间,工作台与厂家 OMC 分工、故障诊断阶段,https://www.zte.com.cn/china/solutions_latest/optical_network_cn/2025/_multi-agent_.html,2026-12-24
+R07,TM Forum · Telefónica 路标访谈,2025-12-04,行业组织访谈,集团治理,统一评价和架构，属地实施,按采访披露时间记录,年中评估、Global AI COE,https://inform.tmforum.org/features-and-opinion/how-telef%C3%B3nica-plans-to-achieve-level-4-an-by-2030,2026-12-24
+R07,TM Forum · Telefónica 路标访谈,2025-12-04,2025 年中评估,网络平均自智等级,3.05,集团口径,年中评估、Global AI COE,https://inform.tmforum.org/features-and-opinion/how-telef%C3%B3nica-plans-to-achieve-level-4-an-by-2030,2026-12-24
+R07,TM Forum · Telefónica 路标访谈,2025-12-04,采访披露,已达到 L4 的用例,9 个,勿与年底数字相加,年中评估、Global AI COE,https://inform.tmforum.org/features-and-opinion/how-telef%C3%B3nica-plans-to-achieve-level-4-an-by-2030,2026-12-24
+R08,Telefónica · ANJ 里程碑,2026-02-18,客户正式公告,ANJ 演进,2021 年启动，按国家和用例演进,实际投运和未来目标分开统计,PDF 第 1–2 页,https://www.telefonica.com/en/wp-content/uploads/sites/5/2026/02/pr_telefonica_autonomous_networks-.pdf,2026-12-24
+R08,Telefónica · ANJ 里程碑,2026-02-18,2025 年底已运行,三个国家的 L4 用例,12 个,非集团平均等级,PDF 第 1–2 页,https://www.telefonica.com/en/wp-content/uploads/sites/5/2026/02/pr_telefonica_autonomous_networks-.pdf,2026-12-24
+R08,Telefónica · ANJ 里程碑,2026-02-18,2028 年目标,平均网络自智等级,3.75,未来目标,PDF 第 1–2 页,https://www.telefonica.com/en/wp-content/uploads/sites/5/2026/02/pr_telefonica_autonomous_networks-.pdf,2026-12-24
+R08,Telefónica · ANJ 里程碑,2026-02-18,2030 年目标,平均网络自智等级,4,未来目标,PDF 第 1–2 页,https://www.telefonica.com/en/wp-content/uploads/sites/5/2026/02/pr_telefonica_autonomous_networks-.pdf,2026-12-24
+R09,Telefónica · NetCheck,2025-12-22,客户技术文章,变更决策,前后状态比较，聚类辅助继续或阻断,当时将业务影响检查列为后续能力,Sanity Check、Network Check、Service Check,https://www.telefonica.com/en/communication-room/blog/netcheck-towards-more-autonomous-secure-ip-network/,2026-12-24
+R10,Telefónica · Q3 2026 Financial Results,2026 年第三季度,集团进展,运营模式,多智能体、按服务组织运营、受治理的闭环,未据此更新集团评级,PDF 第 6 页，ANJ,https://www.telefonica.com/en/wp-content/uploads/sites/5/2026/10/rdos26t3-eng.pdf,2026-12-24
+R11,Meta Engineering · DrP,2025-12-19,客户技术文章,跨团队复用,诊断程序接入告警与事件管理,扩大自动化调查为后续方向,Key components、What’s Next,https://engineering.fb.com/2025/12/19/data-infrastructure/drp-metas-root-cause-analysis-platform-at-scale/,2026-12-24
+R11,Meta Engineering · DrP,2025-12-19,客户披露,使用团队,超过 300 个,非外部客户,Key components、What’s Next,https://engineering.fb.com/2025/12/19/data-infrastructure/drp-metas-root-cause-analysis-platform-at-scale/,2026-12-24
+R11,Meta Engineering · DrP,2025-12-19,客户披露,每日分析次数,约 5 万次,非独立故障数,Key components、What’s Next,https://engineering.fb.com/2025/12/19/data-infrastructure/drp-metas-root-cause-analysis-platform-at-scale/,2026-12-24
+R11,Meta Engineering · DrP,2025-12-19,客户披露,平均修复时间下降幅度,20%–80%,不取中点外推存储收益,Key components、What’s Next,https://engineering.fb.com/2025/12/19/data-infrastructure/drp-metas-root-cause-analysis-platform-at-scale/,2026-12-24
+R12,AWS · DevOps Agent 正式发布,2026-03-31,正式可用,跨环境调查,支持本地、其他云和自定义技能,不代表支持具体阵列的写操作,发布正文,https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/,2026-12-24
+R13,AWS Ops Agent 更新日志,2026-11 至 12,版本记录,风险和执行,代码风险评审与故障处置分别发布,两项能力不可相互替代,11 月 17 日、12 月 2 日,https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html,2026-12-24
+R13,AWS Ops Agent 更新日志,2026-11 至 12,2026-11-17 预览,代码变更风险分析,可评审生产风险,限代码场景,11 月 17 日、12 月 2 日,https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html,2026-12-24
+R13,AWS Ops Agent 更新日志,2026-11 至 12,2026-12-02 更新,在对话中运行处置计划,逐阶段批准,非任意生产变更自主执行,11 月 17 日、12 月 2 日,https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html,2026-12-24
+R14,AWS Ops Agent · Mitigation plans,滚动文档,产品手册,分阶段执行,每一阶段获批后执行前检和验证,权限外操作转人工,处置计划组成与执行说明,https://docs.aws.amazon.com/devopsagent/latest/userguide/production-operations-mitigation-plans-index.html,2026-12-24
+R15,ServiceNow Zurich · 生成变更风险评估答案,2026-07-10,产品手册,变更风险问卷,基于记录和政策生成答案与理由,支持人工修改，不能证明可计算具体存储依赖,Generate change risk assessment answers,https://www.servicenow.com/docs/r/zurich/it-service-management/now-assist-for-it-service-management-itsm/generate-change-risk-assessment-answers-now-assist.html?contentId=d8Pu_PtWcCTlV9ltdKLkEg,2026-12-24
+R16,工行金融科技研究院云计算实验室 · 火警图建设实践,2025-07-07,已应用,火警图诊断,一键检查和应急操作，升级到多维诊断树,升级顺序按文章描述，未标明每版日期,第一至三部分，图 3、图 4 及未来展望,https://www.cebnet.com.cn/20250707/102991589.html,2026-12-24
+R16,工行金融科技研究院云计算实验室 · 火警图建设实践,2025-07-07,截至 2025 年 3 月,火警图接入,50 多个高敏应用的核心场景,应用数不是自动化操作数,第一至三部分，图 3、图 4 及未来展望,https://www.cebnet.com.cn/20250707/102991589.html,2026-12-24
+R16,工行金融科技研究院云计算实验室 · 火警图建设实践,2025-07-07,截至 2025 年 3 月,协助发现生产问题,累计 20 余次,不能换算准确率,第一至三部分，图 3、图 4 及未来展望,https://www.cebnet.com.cn/20250707/102991589.html,2026-12-24
+R16,工行金融科技研究院云计算实验室 · 火警图建设实践,2025-07-07,明示方向,智能应急,隔离、扩容、切换园区向智能体演进,没有自动执行投产时间,第一至三部分，图 3、图 4 及未来展望,https://www.cebnet.com.cn/20250707/102991589.html,2026-12-24
+R17,工商银行数据中心总经理王雍 · 智算数据中心建设与运营,2026-05-27,探索,工行数据中心,一个运维领域智能体协调多个专业智能体,不能认定为火警图新版本,第二部分，数据驱动运维与智能体协同,https://finance.sina.com.cn/wm/2026-05-27/doc-inhzivfn0772581.shtml,2026-12-24
+R18,经济参考报 · 中国移动自智网络发展路径,2026-06-23,历史阶段,中国移动,2019–2020 年建立架构和分级,按报道回顾,三阶段与白皮书年度目标,https://www.jjckb.cn/20260623/b5fcdce8dbb64411a86251beac105c1b/c.html,2026-12-24
+R18,经济参考报 · 中国移动自智网络发展路径,2026-06-23,历史阶段,中国移动,2021–2024 年部署超过 800 项功能,不是端到端场景数,三阶段与白皮书年度目标,https://www.jjckb.cn/20260623/b5fcdce8dbb64411a86251beac105c1b/c.html,2026-12-24
+R18,经济参考报 · 中国移动自智网络发展路径,2026-06-23,历史阶段,中国移动,2025 年起按高价值场景组织,能力按任务评价,三阶段与白皮书年度目标,https://www.jjckb.cn/20260623/b5fcdce8dbb64411a86251beac105c1b/c.html,2026-12-24
+R18,经济参考报 · 中国移动自智网络发展路径,2026-06-23,原规划,中国移动,2027 年 38 个场景全网覆盖,媒体转述 2025 白皮书,三阶段与白皮书年度目标,https://www.jjckb.cn/20260623/b5fcdce8dbb64411a86251beac105c1b/c.html,2026-12-24
+R19,中国移动有限公司 · 2026 年半年度报告,2026-08-14 披露,公司披露,中国移动 2026 年上半年,21 个高价值场景具备 L4 能力,按场景统计,PDF 第 8 页，自智网络,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472195.PDF,2026-12-24
+R20,C114 · 2026 移动网络大会报道,2026-11-06,会议报道,中国移动 2026 年 11 月,21 个全网推广，17 个试点突破,推广程度不同,三化、全网推广与试点目标,https://www.c114.com.cn/news/118/a1320675.html,2026-12-24
+R20,C114 · 2026 移动网络大会报道,2026-11-06,目标,中国移动 2026 年底,推动 38 个场景达到 L4,没有 38 个全网完成的证明,三化、全网推广与试点目标,https://www.c114.com.cn/news/118/a1320675.html,2026-12-24
+R21,Meta · DrP 技术论文,2025-12,论文披露,DrP 诊断程序,超过 2000 个,不代表故障种类,PDF 第 3 页、第 8 页，analyzers 和 backtesting,https://arxiv.org/pdf/2512.04250,2026-12-24
+R21,Meta · DrP 技术论文,2025-12,方法演进,DrP 诊断程序回归,手工联调改为默认 30 天数据的合入前检查,不证明新故障准确率,PDF 第 3 页、第 8 页，analyzers 和 backtesting,https://arxiv.org/pdf/2512.04250,2026-12-24
+R22,AWS · DevOps Agent 预览发布,2025-12-02,预览发布,AWS DevOps Agent,关联代码、部署和运行数据调查事件,2025-12-02,发布正文，调查及处置引导,https://aws.amazon.com/about-aws/whats-new/2025/12/devops-agent-preview-frontier-agent-operational-excellence/,2026-12-24
+R23,移动支付网 · 工商银行 XOps 建设与实践,2023-03-13,历史回顾,工行 AIOps,2019 年开始建设，2023 年披露日志诊断等进展,组织级历史,起步时间及第五部分 AIOps 实践,https://www.mpaypass.com.cn/news/202303/13131541.html,2026-12-24
+R13,AWS Ops Agent 更新日志,2026-11 至 12,预览,调查结果复核,2026-11-16 增加自动抽样复核，11-22 说明抽样比例 1%–10%,正式可用后允许提高比例，未披露日期,2026 年 11 月 16、22 日及 12 月 2 日更新,https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html,2026-12-24
+R13,AWS Ops Agent 更新日志,2026-11 至 12,版本更新,领域智能体,2026-12-02 更名 Ops Agent，网络专业智能体预览,不推定存储智能体已发布,2026 年 11 月 16、22 日及 12 月 2 日更新,https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html,2026-12-24
+R01,交通银行 · 孙磊，《中国金融电脑》,2025-06,发展方向,交行数字员工,助手逐步具备独立判断和处理能力,未给出存储专项时间,第二部分 AI for DC,https://www.fcc.com.cn/magazine/financial-computer-of-china/2506/13244.shtml,2026-12-24
+R11,Meta Engineering · DrP,2025-12-19,发展方向,Meta DrP,简化诊断程序开发并扩大自动调查,未公布发布日期,Key components、What’s Next,https://engineering.fb.com/2025/12/19/data-infrastructure/drp-metas-root-cause-analysis-platform-at-scale/,2026-12-24
